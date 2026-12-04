@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Please cite the Letter and this repository."
 type: software
-title: "Odd-Order Overtone Resonances in Black Hole Ringdown — code and data"
+title: "Odd-Order Nonlinear Overtone Resonances in Black Hole Ringdown — code and data"
 authors:
   - family-names: Zhang
     given-names: Alan
@@ -10,7 +10,7 @@ license: MIT
 repository-code: "https://github.com/Ailun-Zhang/odd-order-overtone-resonances"
 preferred-citation:
   type: article
-  title: "Odd-Order Overtone Resonances in Black Hole Ringdown"
+  title: "Odd-Order Nonlinear Overtone Resonances in Black Hole Ringdown"
   authors:
     - family-names: Zhang
       given-names: Alan

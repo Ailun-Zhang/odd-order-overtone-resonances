@@ -80,4 +80,4 @@ Run these commands from the checkout root with the pinned requirements installed
 | `python -B pair_and_models/pair/work/digitize/extract.py` | 11c1 +0.03220807-0.01480745i spline abs error 2.118e-06; linear 0.0001465 |
 | `python -B figures/fig3_kerr_coupling.py` | Plot in generated/figures/ (Fig. 3 also needs the comparison curve). |
 
-The five quick-start commands took 0.39 seconds in the offline test environment.
+The five quick-start commands took 0.41 seconds in the offline test environment.

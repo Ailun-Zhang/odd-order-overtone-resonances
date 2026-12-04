@@ -1,4 +1,4 @@
-# Odd-Order Overtone Resonances in Black Hole Ringdown
+# Odd-Order Nonlinear Overtone Resonances in Black Hole Ringdown
 
 Code and numerical results for the Letter by **Alan Zhang**.
 
@@ -97,5 +97,5 @@ spin range. The modules and CSV columns are described in
 The original code and numerical results are released under the [MIT License](LICENSE).
 Waveforms, population catalogs and external comparison inputs keep the terms of their archives.
 
-Please cite Alan Zhang, *Odd-Order Overtone Resonances in Black Hole Ringdown* (2026); the arXiv identifier will be added here.
+Please cite Alan Zhang, *Odd-Order Nonlinear Overtone Resonances in Black Hole Ringdown* (2026); the arXiv identifier will be added here.
 The preferred citation is in [CITATION.cff](CITATION.cff).
