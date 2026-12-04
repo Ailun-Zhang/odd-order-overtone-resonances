@@ -1,0 +1,96 @@
+# Odd-Order Overtone Resonances in Black Hole Ringdown
+
+Code and numerical results for the Letter by **Alan Zhang**.
+
+The damping rates of the overtones of a Kerr black hole are nearly proportional to
+half-integers. A nonlinear product of modes of one family can therefore land on an
+overtone of that family only at odd order; even orders fall between overtones.
+The cubic product of the dominant (2,2) mode with itself and its conjugate lies
+0.0475 linewidths from the first overtone at spin 0.7, and its third-order coupling
+grows as the spin brings it closer to that pole. In a ringdown this cubic tone has a
+tenth of the overtone's amplitude, and a fit absorbs it as a 0.2% shift of the
+overtone frequency.
+
+The cube of the dominant mode without a conjugate has no overtone to hide in and
+appears in the (6,6) harmonic. In four equal-mass, equal-spin mergers with remnant
+spins 0.69 to 0.86, the coefficient of the cube of the measured (2,2) strain in the
+(6,6) strain equals the third-order Kerr coupling to 2% in modulus and 2 degrees in phase.
+
+This repository holds the calculations behind the numbers, tables and figures of the
+Letter and its Supplemental Material, and three small interfaces for reuse: the coupling
+tables, a well-conditioned basis for a near-degenerate pair of tones, and the regression
+that measures a product coefficient in strain data.
+
+## Where to look
+
+| Folder | Contents | Where in the paper |
+|---|---|---|
+| [spectrum/](spectrum/) | Kerr frequencies, signed mode products, eikonal action and the far-zone floor | Figs. 1–2 · S1–S4 |
+| [pair_and_models/](pair_and_models/) | Causal pair, Pöschl-Teller evolution and cubic scalar on Kerr | Eq. (5) · S5–S7 · Figs. S1, S3 |
+| [third_order_schwarzschild/](third_order_schwarzschild/) | Regge-Wheeler-Zerilli fields, Bondi extraction and time evolution | Eq. (6) · S8 · Tables S4–S5 |
+| [third_order_kerr/](third_order_kerr/) | Second-order metrics and the mixed and same-sign third-order strain | Fig. 3 · S9, S11 · Tables S6–S7, S9–S10 |
+| [overtone_fits/](overtone_fits/) | Dressed amplitudes, frequency shifts and detector-weighted fits | S10 · Table S8 |
+| [nr_product_test/](nr_product_test/) | Remnant-frame preparation, constrained regressions, variants and injection controls | Fig. 4 · Eq. (7) · S12 · Fig. S2 · Table S11 |
+| [lisa/](lisa/) | Harmonic detection thresholds and population-weighted rates | S13 · Tables S12–S13 |
+| [near_horizon/](near_horizon/) | Primary overlaps, neutral charges, the mouth clock and subleading matching | Eq. (8) · S14 · Fig. S3 |
+| [figures/](figures/) | Seven placed figures and the scripts that draw them | Figs. 1–4, S1–S3 |
+| [couplings/](couplings/) | Complex spin tables, stable pair basis and a reusable strain regression | Eqs. (5)–(7) · S5, S9, S11–S12 |
+
+## Requirements
+
+Python 3.12 with the packages in `requirements.txt`:
+
+```sh
+python -m venv .venv
+. .venv/bin/activate          # Git Bash on Windows: . .venv/Scripts/activate
+python -m pip install -r requirements.txt
+```
+
+The reusable interfaces need only NumPy and SciPy. Optional software for the full
+calculations (compiled continued fractions, symbolic checks, waveform preparation)
+is listed in [REPRODUCING.md](REPRODUCING.md).
+
+## Quick start
+
+Run these five commands from the repository root. They use the stored spectrum and
+couplings, recover an injected complex product, and print the merger and throat results.
+
+```sh
+python -B -m couplings.pair_basis
+python -B -m couplings.kerr_couplings
+python -B -m couplings.product_test
+python -B results.py nr
+python -B near_horizon/clock/p5_final.py
+```
+
+The first command prints 0.101716 and 0.047452 linewidths. The second gives
+the complex couplings and their numerical errors. The injection returns
+0.032 − 0.003i from 21 fits. Timings and sample output are in [SMOKE_TESTS.md](SMOKE_TESTS.md).
+
+## Reproducing a result
+
+[REPRODUCING.md](REPRODUCING.md) lists, for every table and figure, the script that
+produces it, the stored records it reads and the expected output. For example,
+`python -B results.py schwarzschild` rebuilds the third-order Schwarzschild coupling
+from its seven contributions. `python -I make_manifest.py --check` verifies the files
+of the release against their SHA-256 sums.
+
+## Using the couplings
+
+```python
+from couplings.kerr_couplings import coupling
+z = coupling("z", 0.692085)
+print(z.value, z.absolute_error)
+```
+
+Values between computed spins are interpolated linearly, and each channel has its own
+spin range. The modules and CSV columns are described in
+[couplings/README.md](couplings/README.md).
+
+## License and citation
+
+The original code and numerical results are released under the [MIT License](LICENSE).
+Waveforms, population catalogs and external comparison inputs keep the terms of their archives.
+
+Please cite Alan Zhang, *Odd-Order Overtone Resonances in Black Hole Ringdown* (2026); the arXiv identifier will be added here.
+The preferred citation is in [CITATION.cff](CITATION.cff).

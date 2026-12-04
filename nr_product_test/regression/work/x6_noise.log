@@ -1,0 +1,4 @@
+extrap N4 superrest - CCE superrest: dt -0.0056 M, dphi -0.00203; rms difference [relative]: (2,2) 3.2e-05 [2.4e-04]  (4,4) 9.0e-05 [1.1e-02]  (6,6) 1.6e-05 [1.8e-02]  (5,4) 5.4e-05 [5.1e-02]  (7,6) 7.5e-06 [5.6e-02]
+extrap N4 raw       - CCE superrest: dt -0.0236 M, dphi -0.00182; rms difference [relative]: (2,2) 1.7e-04 [1.3e-03]  (4,4) 1.1e-04 [1.4e-02]  (6,6) 2.0e-05 [2.3e-02]  (5,4) 6.7e-05 [6.2e-02]  (7,6) 8.4e-06 [6.2e-02]
+extrap N3 superrest - extrap N4 superrest: dt +0.0115 M, dphi +0.01089; rms difference [relative]: (2,2) 2.3e-04 [1.7e-03]  (4,4) 8.8e-05 [1.1e-02]  (6,6) 2.3e-05 [2.7e-02]  (5,4) 1.3e-05 [1.3e-02]  (7,6) 3.8e-06 [2.9e-02]
+CCE second radius   - CCE primary     : dt +0.0002 M, dphi +0.00001; rms difference [relative]: (2,2) 2.8e-07 [2.0e-06]  (4,4) 7.6e-08 [9.5e-06]  (6,6) 2.0e-08 [2.3e-05]  (5,4) 2.0e-08 [1.9e-05]  (7,6) 3.6e-08 [2.7e-04]

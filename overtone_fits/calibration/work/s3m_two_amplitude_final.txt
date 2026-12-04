@@ -1,0 +1,66 @@
+K_pred (direct Z22) = 0.00058-0.00234j; mu3_221 = 0.06767-0.03210j; pQ3 direct (0.11221-0.06998j), KY (0.21551-0.01284j)
+columns: a_S, a_X free; K_22 = a_S, K_32 = a_X D/(mu1 - pQ3_direct), both / K_pred at +3 M_i; pq_eff = mu1 - a_X D/a_S
+
+ t0=3 n32=5: drive-free residual 3.7742e-03
+   Omega   drop S  11.4% | X  36.2% | S+X  64.5% | joint direct  50.5% | joint KY  37.8% || K_22/Kp  4.28@  -12  K_32/Kp  1.67@  -34  pq_eff +0.078-0.052i
+   Re0.50  drop S  10.1% | X  37.2% | S+X  65.1% | joint direct  23.1% | joint KY  35.8% || K_22/Kp  4.29@  -44  K_32/Kp  1.98@ +107  pq_eff +0.059-0.007i
+   Re0.555 drop S  12.4% | X  35.0% | S+X  63.6% | joint direct  48.2% | joint KY  33.4% || K_22/Kp  4.09@  +15  K_32/Kp  6.65@  -19  pq_eff +0.094-0.124i
+   Re0.58  drop S  13.0% | X  33.6% | S+X  62.2% | joint direct  28.7% | joint KY  23.3% || K_22/Kp  3.79@  +40  K_32/Kp 14.05@   +1  pq_eff +0.106-0.246i
+   g0.20   drop S   9.5% | X  35.4% | S+X  60.3% | joint direct  29.6% | joint KY  54.4% || K_22/Kp  1.94@  -18  K_32/Kp  3.34@  +53  pq_eff +0.154+0.019i
+   g0.29   drop S  14.8% | X  36.2% | S+X  67.0% | joint direct   7.2% | joint KY  19.3% || K_22/Kp 11.10@   -5  K_32/Kp 12.22@ -144  pq_eff +0.003-0.033i
+
+ t0=3 n32=6: drive-free residual 2.9591e-03
+   Omega   drop S  28.2% | X  22.0% | S+X  65.8% | joint direct  46.7% | joint KY  27.8% || K_22/Kp  4.47@  -14  K_32/Kp  1.67@  -13  pq_eff +0.085-0.046i
+   Re0.50  drop S  26.0% | X  22.2% | S+X  63.5% | joint direct   5.4% | joint KY  18.6% || K_22/Kp  4.46@  -45  K_32/Kp  1.95@ +124  pq_eff +0.051-0.012i
+   Re0.555 drop S  30.0% | X  21.7% | S+X  67.5% | joint direct  61.7% | joint KY  40.8% || K_22/Kp  4.27@  +12  K_32/Kp  6.65@   +5  pq_eff +0.129-0.099i
+   Re0.58  drop S  31.6% | X  21.4% | S+X  68.7% | joint direct  46.9% | joint KY  44.8% || K_22/Kp  3.94@  +38  K_32/Kp 14.08@  +29  pq_eff +0.203-0.191i
+   g0.20   drop S  25.1% | X  21.5% | S+X  60.8% | joint direct  25.0% | joint KY  43.6% || K_22/Kp  2.05@  -19  K_32/Kp  3.06@  +73  pq_eff +0.122+0.037i
+   g0.29   drop S  31.7% | X  22.0% | S+X  68.5% | joint direct  12.4% | joint KY   2.2% || K_22/Kp 11.50@   -8  K_32/Kp 13.43@ -122  pq_eff +0.006-0.062i
+
+ t0=4 n32=5: drive-free residual 2.7162e-03
+   Omega   drop S   9.8% | X  37.0% | S+X  64.4% | joint direct  53.0% | joint KY  41.1% || K_22/Kp  3.88@  -24  K_32/Kp  1.59@  -24  pq_eff +0.086-0.048i
+   Re0.50  drop S   8.3% | X  37.6% | S+X  64.2% | joint direct  21.5% | joint KY  33.5% || K_22/Kp  3.90@  -57  K_32/Kp  1.87@ +115  pq_eff +0.049-0.011i
+   Re0.555 drop S  11.1% | X  36.3% | S+X  64.0% | joint direct  54.6% | joint KY  43.9% || K_22/Kp  3.70@   +5  K_32/Kp  6.30@   -7  pq_eff +0.129-0.110i
+   Re0.58  drop S  12.1% | X  35.5% | S+X  63.2% | joint direct  31.6% | joint KY  35.1% || K_22/Kp  3.41@  +32  K_32/Kp 13.31@  +15  pq_eff +0.191-0.224i
+   g0.20   drop S   8.7% | X  36.5% | S+X  61.2% | joint direct  19.3% | joint KY  48.6% || K_22/Kp  1.70@  -30  K_32/Kp  3.01@  +63  pq_eff +0.131+0.050i
+   g0.29   drop S  12.2% | X  36.6% | S+X  65.4% | joint direct  13.8% | joint KY  19.7% || K_22/Kp 10.54@  -17  K_32/Kp 12.26@ -133  pq_eff +0.005-0.059i
+
+ t0=4 n32=6: drive-free residual 2.1612e-03
+   Omega   drop S  24.0% | X  22.8% | S+X  62.6% | joint direct  45.7% | joint KY  30.6% || K_22/Kp  4.05@  -25  K_32/Kp  1.65@   -7  pq_eff +0.090-0.041i
+   Re0.50  drop S  21.7% | X  22.6% | S+X  59.8% | joint direct   4.8% | joint KY  16.7% || K_22/Kp  4.05@  -58  K_32/Kp  1.92@ +129  pq_eff +0.045-0.017i
+   Re0.555 drop S  25.9% | X  23.0% | S+X  64.9% | joint direct  56.9% | joint KY  49.6% || K_22/Kp  3.88@   +3  K_32/Kp  6.62@  +13  pq_eff +0.154-0.082i
+   Re0.58  drop S  27.6% | X  23.2% | S+X  66.9% | joint direct  42.5% | joint KY  50.7% || K_22/Kp  3.58@  +30  K_32/Kp 14.07@  +38  pq_eff +0.263-0.154i
+   g0.20   drop S  21.8% | X  22.2% | S+X  58.4% | joint direct  16.5% | joint KY  35.9% || K_22/Kp  1.78@  -30  K_32/Kp  2.86@  +79  pq_eff +0.102+0.055i
+   g0.29   drop S  26.2% | X  22.7% | S+X  64.7% | joint direct  17.6% | joint KY   4.1% || K_22/Kp 10.96@  -19  K_32/Kp 14.22@ -115  pq_eff +0.013-0.084i
+
+ t0=6 n32=5: drive-free residual 1.6596e-03
+   Omega   drop S  10.1% | X  33.2% | S+X  57.8% | joint direct  43.9% | joint KY  38.8% || K_22/Kp  3.96@  -44  K_32/Kp  1.55@   -9  pq_eff +0.090-0.034i
+   Re0.50  drop S   8.4% | X  32.3% | S+X  55.3% | joint direct  19.4% | joint KY  26.5% || K_22/Kp  3.97@  -80  K_32/Kp  1.81@ +126  pq_eff +0.042-0.025i
+   Re0.555 drop S  11.7% | X  33.8% | S+X  59.7% | joint direct  49.1% | joint KY  53.3% || K_22/Kp  3.77@  -13  K_32/Kp  6.21@  +12  pq_eff +0.160-0.059i
+   Re0.58  drop S  13.1% | X  34.5% | S+X  61.3% | joint direct  31.7% | joint KY  51.7% || K_22/Kp  3.47@  +17  K_32/Kp 13.22@  +37  pq_eff +0.276-0.110i
+   g0.20   drop S   9.8% | X  32.3% | S+X  54.6% | joint direct   6.2% | joint KY  31.1% || K_22/Kp  1.58@  -50  K_32/Kp  2.65@  +77  pq_eff +0.074+0.065i
+   g0.29   drop S  10.7% | X  33.1% | S+X  59.3% | joint direct  27.8% | joint KY  22.0% || K_22/Kp 11.87@  -36  K_32/Kp 13.57@ -116  pq_eff +0.034-0.090i
+
+ t0=6 n32=6: drive-free residual 1.3303e-03
+   Omega   drop S  20.2% | X  16.9% | S+X  47.4% | joint direct  31.9% | joint KY  24.0% || K_22/Kp  3.97@  -44  K_32/Kp  1.53@   -8  pq_eff +0.090-0.034i
+   Re0.50  drop S  18.1% | X  16.2% | S+X  44.4% | joint direct   3.4% | joint KY  10.5% || K_22/Kp  3.94@  -79  K_32/Kp  1.77@ +124  pq_eff +0.043-0.024i
+   Re0.555 drop S  22.2% | X  17.5% | S+X  50.0% | joint direct  42.5% | joint KY  44.1% || K_22/Kp  3.81@  -13  K_32/Kp  6.21@  +16  pq_eff +0.161-0.052i
+   Re0.58  drop S  24.0% | X  18.2% | S+X  52.5% | joint direct  34.8% | joint KY  47.3% || K_22/Kp  3.53@  +17  K_32/Kp 13.32@  +44  pq_eff +0.282-0.084i
+   g0.20   drop S  18.5% | X  16.4% | S+X  44.0% | joint direct   8.9% | joint KY  21.8% || K_22/Kp  1.58@  -49  K_32/Kp  2.40@  +76  pq_eff +0.075+0.056i
+   g0.29   drop S  21.8% | X  16.9% | S+X  49.7% | joint direct  22.4% | joint KY   5.6% || K_22/Kp 11.96@  -36  K_32/Kp 14.87@ -114  pq_eff +0.034-0.096i
+
+ t0=8 n32=5: drive-free residual 1.0590e-03
+   Omega   drop S   7.6% | X  24.3% | S+X  38.3% | joint direct  28.5% | joint KY  28.0% || K_22/Kp  3.58@  -64  K_32/Kp  1.43@  -10  pq_eff +0.090-0.027i
+   Re0.50  drop S   6.0% | X  23.0% | S+X  35.3% | joint direct  16.1% | joint KY  19.1% || K_22/Kp  3.48@ -102  K_32/Kp  1.64@ +121  pq_eff +0.040-0.033i
+   Re0.555 drop S   9.2% | X  25.5% | S+X  40.9% | joint direct  30.3% | joint KY  39.0% || K_22/Kp  3.49@  -30  K_32/Kp  5.80@  +13  pq_eff +0.165-0.027i
+   Re0.58  drop S  10.7% | X  26.6% | S+X  43.3% | joint direct  22.1% | joint KY  40.7% || K_22/Kp  3.27@   +3  K_32/Kp 12.48@  +42  pq_eff +0.291-0.037i
+   g0.20   drop S   7.9% | X  23.5% | S+X  36.6% | joint direct   2.0% | joint KY  18.0% || K_22/Kp  1.32@  -73  K_32/Kp  2.20@  +74  pq_eff +0.040+0.062i
+   g0.29   drop S   7.5% | X  24.5% | S+X  39.6% | joint direct  26.2% | joint KY  19.5% || K_22/Kp 11.88@  -53  K_32/Kp 14.04@ -116  pq_eff +0.051-0.099i
+
+ t0=8 n32=6: drive-free residual 8.5525e-04
+   Omega   drop S  12.0% | X  12.1% | S+X  28.0% | joint direct  21.2% | joint KY  16.3% || K_22/Kp  3.36@  -64  K_32/Kp  1.39@  -33  pq_eff +0.091-0.036i
+   Re0.50  drop S   9.9% | X  11.7% | S+X  25.5% | joint direct   2.9% | joint KY   8.3% || K_22/Kp  3.22@ -103  K_32/Kp  1.59@  +94  pq_eff +0.041-0.021i
+   Re0.555 drop S  13.9% | X  12.4% | S+X  30.2% | joint direct  26.6% | joint KY  27.0% || K_22/Kp  3.31@  -30  K_32/Kp  5.61@   -6  pq_eff +0.163-0.060i
+   Re0.58  drop S  15.8% | X  12.7% | S+X  32.3% | joint direct  22.7% | joint KY  29.0% || K_22/Kp  3.14@   +3  K_32/Kp 12.02@  +26  pq_eff +0.281-0.100i
+   g0.20   drop S  10.9% | X  12.1% | S+X  27.0% | joint direct   5.7% | joint KY  15.1% || K_22/Kp  1.23@  -73  K_32/Kp  2.02@  +52  pq_eff +0.078+0.063i
+   g0.29   drop S  13.5% | X  11.7% | S+X  28.9% | joint direct  12.0% | joint KY   3.1% || K_22/Kp 11.22@  -54  K_32/Kp 14.46@ -139  pq_eff +0.024-0.093i

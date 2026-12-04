@@ -1,0 +1,2 @@
+file	rows	sha256	numeric_sha256
+atlas_products.csv.gz	308356	cbad50be79671ccd4e709b76bc8ba6c5885fe5e5405434322e0193201585ee47	6e74ddac4087ed4cabad61a2ca8cab5fd388d1baf192369c811f00e0ae07eeb1

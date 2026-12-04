@@ -1,0 +1,44 @@
+populations S7: LISA events per yr in which the resonant drive is measured at 1 sigma / 3 sigma (event by event, public
+catalogs, isotropic orientation, exact A/E response, chi* direct coupling; central [pessimistic x1.2 thresholds -
+optimistic x0.85]; 'q<=1.5' = comparable masses only; drive fraction scaled as eta^2 for other mass ratios).
+
+== D4: 00c0 drive, both polarizations, (3,2) tower n32=4
+   model                                      mergers/yr |               1 sigma, all q |              1 sigma, q<=1.5 |               3 sigma, all q
+   B+20 heavy seeds, no delays, no SN               4085 |     0.00083 [0.00051-0.0012] |   0.000431 [0.00026-0.00064] |    3.8e-05 [2.4e-05-6.3e-05]
+   B+20 heavy seeds, no delays, SN                  4170 |   0.000373 [0.00026-0.00052] |    0.000228 [0.00016-0.0003] |   4.86e-05 [3.3e-05-6.9e-05]
+   B+23 heavy seeds, no delays, high accr.          2361 |    0.000318 [0.0002-0.00041] |   0.000226 [0.00013-0.00029] |   1.35e-05 [8.8e-06-1.8e-05]
+   K+16 Q3, no delays                              119.1 |      0.00129 [0.00082-0.002] |     0.000665 [0.00044-0.001] |   0.000122 [8.9e-05-0.00017]
+   K+16 Q3, delays                                 8.087 |      0.00266 [0.0014-0.0048] |     0.00159 [0.00076-0.0031] |    0.000166 [0.0001-0.00025]
+   K+16 popIII (light), delays                     171.2 |      0.00226 [0.0015-0.0031] |     0.00128 [0.00088-0.0018] |   0.000228 [0.00015-0.00033]
+   B+20 light seeds, no delays, no SN              322.5 |      0.00112 [0.0007-0.0017] |     0.000716 [0.00045-0.001] |     7.52e-05 [5e-05-0.00011]
+   B+20 light seeds, no delays, SN                 317.9 |    0.000137 [8.9e-05-0.0002] |   7.71e-05 [4.9e-05-0.00011] |     1.63e-05 [1.2e-05-2e-05]
+== D3: 00c0 drive, shallower model n32=3
+   model                                      mergers/yr |               1 sigma, all q |              1 sigma, q<=1.5 |               3 sigma, all q
+   B+20 heavy seeds, no delays, no SN               4085 |      0.00296 [0.0019-0.0046] |     0.00153 [0.00097-0.0023] |    0.00018 [0.00011-0.00026]
+   B+20 heavy seeds, no delays, SN                  4170 |    0.000994 [0.00069-0.0014] |    0.000545 [0.0004-0.00079] |   0.000119 [8.8e-05-0.00015]
+   B+23 heavy seeds, no delays, high accr.          2361 |     0.00124 [0.00069-0.0021] |     0.00101 [0.00054-0.0017] |    5.59e-05 [3.3e-05-0.0001]
+   K+16 Q3, no delays                              119.1 |      0.00498 [0.0031-0.0076] |      0.00246 [0.0015-0.0039] |   0.000328 [0.00023-0.00047]
+   K+16 Q3, delays                                 8.087 |         0.0169 [0.009-0.029] |        0.0124 [0.0063-0.021] |   0.000524 [0.00036-0.00073]
+   K+16 popIII (light), delays                     171.2 |      0.00646 [0.0044-0.0088] |       0.00373 [0.0026-0.005] |   0.000669 [0.00046-0.00094]
+   B+20 light seeds, no delays, no SN              322.5 |       0.00358 [0.0024-0.005] |      0.00209 [0.0015-0.0029] |   0.000259 [0.00017-0.00038]
+   B+20 light seeds, no delays, SN                 317.9 |    0.00028 [0.00023-0.00036] |   0.000147 [0.00012-0.00019] |   3.97e-05 [2.8e-05-5.2e-05]
+== F4: family kappa (six channels), n32=4
+   model                                      mergers/yr |               1 sigma, all q |              1 sigma, q<=1.5 |               3 sigma, all q
+   B+20 heavy seeds, no delays, no SN               4085 |       0.00781 [0.0049-0.012] |       0.00387 [0.0025-0.006] |   0.000502 [0.00032-0.00078]
+   B+20 heavy seeds, no delays, SN                  4170 |      0.00198 [0.0014-0.0031] |    0.000986 [0.00065-0.0017] |   0.000294 [0.00021-0.00038]
+   B+23 heavy seeds, no delays, high accr.          2361 |       0.00224 [0.0011-0.004] |     0.00163 [0.00071-0.0029] |   9.35e-05 [6.7e-05-0.00015]
+   K+16 Q3, no delays                              119.1 |        0.0126 [0.0081-0.018] |       0.00624 [0.004-0.0092] |    0.000858 [0.00056-0.0013]
+   K+16 Q3, delays                                 8.087 |         0.0425 [0.025-0.065] |         0.0309 [0.018-0.047] |     0.00126 [0.00073-0.0023]
+   K+16 popIII (light), delays                     171.2 |        0.0123 [0.0092-0.016] |      0.00681 [0.0052-0.0085] |      0.00158 [0.0011-0.0022]
+   B+20 light seeds, no delays, no SN              322.5 |        0.00762 [0.0053-0.01] |      0.00407 [0.0029-0.0054] |    0.000691 [0.00044-0.0011]
+   B+20 light seeds, no delays, SN                 317.9 |   0.000592 [0.00051-0.00067] |    0.000275 [0.00024-0.0003] |     0.000147 [9e-05-0.00019]
+== H: h22-only two-mode drive in isolation (threshold 516)
+   model                                      mergers/yr |               1 sigma, all q |              1 sigma, q<=1.5 |               3 sigma, all q
+   B+20 heavy seeds, no delays, no SN               4085 |                 18.4 [10-30] |                  12 [6.7-19] |            0.344 [0.19-0.61]
+   B+20 heavy seeds, no delays, SN                  4170 |                18.3 [9.8-30] |                  12 [6.6-19] |             0.26 [0.12-0.51]
+   B+23 heavy seeds, no delays, high accr.          2361 |                13.5 [7.6-21] |                   8.6 [5-13] |            0.319 [0.17-0.57]
+   K+16 Q3, no delays                              119.1 |               3.29 [2.3-4.5] |                1.7 [1.2-2.2] |            0.278 [0.18-0.41]
+   K+16 Q3, delays                                 8.087 |               3.04 [2.6-3.4] |               1.93 [1.7-2.1] |              0.831 [0.6-1.1]
+   K+16 popIII (light), delays                     171.2 |              0.23 [0.2-0.26] |          0.079 [0.072-0.086] |           0.0875 [0.071-0.1]
+   B+20 light seeds, no delays, no SN              322.5 |             0.245 [0.2-0.28] |         0.0858 [0.075-0.097] |         0.0696 [0.054-0.086]
+   B+20 light seeds, no delays, SN                 317.9 |      0.00225 [0.0021-0.0024] |   0.000736 [0.00072-0.00075] |      0.00154 [0.0014-0.0016]

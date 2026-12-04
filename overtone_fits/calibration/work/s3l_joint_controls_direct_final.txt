@@ -1,0 +1,73 @@
+direct Z22 (0.398327+0.0899917j), pQ3 (0.11221-0.06998j); predicted |K| = 2.413e-03; |pQ3 - mu3_221|: direct 0.0585, KY 0.1491
+
+ t0=3 n32=5: drive-free residual norm 3.7742e-03
+   Omega   w=0.529-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 50.52%   1.77 | KY pattern 37.85%   0.63 | no angular excess (h22 secular only) 11.43%
+   Re0.40  w=0.400-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern  2.55%   0.98 | KY pattern 19.05%   1.47 | no angular excess (h22 secular only)  4.83%
+   Re0.44  w=0.440-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern  5.83%   1.49 | KY pattern 25.98%   1.55 | no angular excess (h22 secular only)  6.79%
+   Re0.48  w=0.480-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 13.93%   1.80 | KY pattern 32.82%   1.19 | no angular excess (h22 secular only)  9.04%
+   Re0.50  w=0.500-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 23.14%   1.40 | KY pattern 35.76%   0.70 | no angular excess (h22 secular only) 10.10%
+   Re0.56  w=0.555-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 48.21%   5.00 | KY pattern 33.44%   2.28 | no angular excess (h22 secular only) 12.35%
+   Re0.58  w=0.580-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 28.70%   4.62 | KY pattern 23.32%   3.19 | no angular excess (h22 secular only) 13.03%
+   Re0.62  w=0.620-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 18.12%   3.27 | KY pattern 15.01%   2.84 | no angular excess (h22 secular only) 13.79%
+   Re0.66  w=0.660-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 15.62%   2.48 | KY pattern 14.36%   2.34 | no angular excess (h22 secular only) 14.26%
+   g0.16   w=0.529-0.160i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 11.45%   0.84 | KY pattern 40.14%   0.99 | no angular excess (h22 secular only)  7.65%
+   g0.20   w=0.529-0.200i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 29.55%   1.96 | KY pattern 54.40%   1.35 | no angular excess (h22 secular only)  9.47%
+   g0.29   w=0.529-0.290i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern  7.16%   4.65 | KY pattern 19.26%   3.38 | no angular excess (h22 secular only) 14.82%
+   g0.33   w=0.529-0.330i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern  1.57%   6.31 | KY pattern 22.57%  10.91 | no angular excess (h22 secular only) 20.91%
+   (c) K-hat at Omega: direct pattern 4.272e-03@-109, KY pattern 1.525e-03@-157; ratio 2.80 vs |pQ_KY-mu|/|pQ_D-mu| = 2.55
+   (b) free frequency of the joint drive column from 0.5291-0.2433j: w = 0.54042-0.23395i (Omega 0.52912-0.24326j)
+   (b) free frequency of the joint drive column from 0.5214-0.2472j: w = 0.54042-0.23395i (Omega 0.52912-0.24326j)
+
+ t0=3 n32=6: drive-free residual norm 2.9591e-03
+   Omega   w=0.529-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 46.70%   2.06 | KY pattern 27.83%   0.71 | no angular excess (h22 secular only) 28.23%
+   Re0.40  w=0.400-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern  2.86%   1.01 | KY pattern  5.94%   0.96 | no angular excess (h22 secular only) 18.84%
+   Re0.44  w=0.440-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern  1.46%   0.78 | KY pattern  9.97%   1.17 | no angular excess (h22 secular only) 21.46%
+   Re0.48  w=0.480-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern  1.16%   0.61 | KY pattern 15.03%   1.03 | no angular excess (h22 secular only) 24.47%
+   Re0.50  w=0.500-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern  5.43%   0.87 | KY pattern 18.56%   0.66 | no angular excess (h22 secular only) 26.02%
+   Re0.56  w=0.555-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 61.70%   4.85 | KY pattern 40.84%   2.87 | no angular excess (h22 secular only) 30.05%
+   Re0.58  w=0.580-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 46.93%   4.50 | KY pattern 44.79%   3.99 | no angular excess (h22 secular only) 31.64%
+   Re0.62  w=0.620-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 38.72%   3.55 | KY pattern 40.05%   3.54 | no angular excess (h22 secular only) 33.75%
+   Re0.66  w=0.660-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 36.94%   2.83 | KY pattern 37.81%   2.82 | no angular excess (h22 secular only) 35.26%
+   g0.16   w=0.529-0.160i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 14.36%   0.78 | KY pattern 30.58%   0.82 | no angular excess (h22 secular only) 21.42%
+   g0.20   w=0.529-0.200i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 24.99%   1.62 | KY pattern 43.64%   1.29 | no angular excess (h22 secular only) 25.08%
+   g0.29   w=0.529-0.290i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 12.35%   6.65 | KY pattern  2.21%   1.62 | no angular excess (h22 secular only) 31.68%
+   g0.33   w=0.529-0.330i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern  8.63%  15.02 | KY pattern  5.63%   7.64 | no angular excess (h22 secular only) 36.07%
+   (c) K-hat at Omega: direct pattern 4.980e-03@-92, KY pattern 1.722e-03@-136; ratio 2.89 vs |pQ_KY-mu|/|pQ_D-mu| = 2.55
+   (b) free frequency of the joint drive column from 0.5291-0.2433j: w = 0.54476-0.24197i (Omega 0.52912-0.24326j)
+   (b) free frequency of the joint drive column from 0.5214-0.2472j: w = 0.54476-0.24197i (Omega 0.52912-0.24326j)
+
+ t0=6 n32=5: drive-free residual norm 1.6596e-03
+   Omega   w=0.529-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 43.93%   1.60 | KY pattern 38.81%   0.60 | no angular excess (h22 secular only) 10.12%
+   Re0.40  w=0.400-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern  9.23%   1.73 | KY pattern 11.01%   1.08 | no angular excess (h22 secular only)  5.96%
+   Re0.44  w=0.440-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern  9.00%   1.74 | KY pattern 14.73%   1.14 | no angular excess (h22 secular only)  6.20%
+   Re0.48  w=0.480-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 12.74%   1.64 | KY pattern 21.29%   0.94 | no angular excess (h22 secular only)  7.45%
+   Re0.50  w=0.500-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 19.37%   1.22 | KY pattern 26.54%   0.58 | no angular excess (h22 secular only)  8.42%
+   Re0.56  w=0.555-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 49.09%   4.77 | KY pattern 53.28%   2.56 | no angular excess (h22 secular only) 11.70%
+   Re0.58  w=0.580-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 31.72%   4.56 | KY pattern 51.73%   4.12 | no angular excess (h22 secular only) 13.12%
+   Re0.62  w=0.620-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 20.73%   3.29 | KY pattern 29.62%   3.63 | no angular excess (h22 secular only) 14.93%
+   Re0.66  w=0.660-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 18.02%   2.50 | KY pattern 20.91%   2.62 | no angular excess (h22 secular only) 16.11%
+   g0.16   w=0.529-0.160i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern  0.28%   0.10 | KY pattern 15.26%   0.48 | no angular excess (h22 secular only)  9.26%
+   g0.20   w=0.529-0.200i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern  6.19%   0.79 | KY pattern 31.06%   0.91 | no angular excess (h22 secular only)  9.84%
+   g0.29   w=0.529-0.290i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 27.84%   9.50 | KY pattern 22.01%   3.94 | no angular excess (h22 secular only) 10.75%
+   g0.33   w=0.529-0.330i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern  9.37%  18.82 | KY pattern 14.30%  11.06 | no angular excess (h22 secular only) 13.50%
+   (c) K-hat at Omega: direct pattern 1.792e-03@+176, KY pattern 6.777e-04@+134; ratio 2.64 vs |pQ_KY-mu|/|pQ_D-mu| = 2.55
+   (b) free frequency of the joint drive column from 0.5291-0.2433j: w = 0.54406-0.25316i (Omega 0.52912-0.24326j)
+   (b) free frequency of the joint drive column from 0.5214-0.2472j: w = 0.54406-0.25316i (Omega 0.52912-0.24326j)
+
+ t0=8 n32=5: drive-free residual norm 1.0590e-03
+   Omega   w=0.529-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 28.54%   1.44 | KY pattern 27.96%   0.56 | no angular excess (h22 secular only)  7.60%
+   Re0.40  w=0.400-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern  8.67%   1.79 | KY pattern  8.97%   1.05 | no angular excess (h22 secular only)  3.71%
+   Re0.44  w=0.440-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern  9.45%   1.90 | KY pattern 11.26%   1.07 | no angular excess (h22 secular only)  4.13%
+   Re0.48  w=0.480-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 12.15%   1.71 | KY pattern 15.48%   0.86 | no angular excess (h22 secular only)  5.20%
+   Re0.50  w=0.500-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 16.08%   1.20 | KY pattern 19.10%   0.54 | no angular excess (h22 secular only)  6.04%
+   Re0.56  w=0.555-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 30.26%   4.23 | KY pattern 39.02%   2.44 | no angular excess (h22 secular only)  9.17%
+   Re0.58  w=0.580-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 22.07%   4.17 | KY pattern 40.68%   4.04 | no angular excess (h22 secular only) 10.72%
+   Re0.62  w=0.620-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 16.82%   3.19 | KY pattern 26.01%   3.67 | no angular excess (h22 secular only) 12.95%
+   Re0.66  w=0.660-0.243i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 16.07%   2.53 | KY pattern 19.27%   2.70 | no angular excess (h22 secular only) 14.73%
+   g0.16   w=0.529-0.160i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern  0.27%   0.09 | KY pattern  7.25%   0.30 | no angular excess (h22 secular only)  8.06%
+   g0.20   w=0.529-0.200i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern  1.97%   0.44 | KY pattern 18.00%   0.70 | no angular excess (h22 secular only)  7.87%
+   g0.29   w=0.529-0.290i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 26.18%  10.89 | KY pattern 19.49%   4.38 | no angular excess (h22 secular only)  7.48%
+   g0.33   w=0.529-0.330i: residual drop / |K-hat(+3M)|/|K_pred|: direct pattern 11.67%  26.69 | KY pattern 12.33%  13.18 | no angular excess (h22 secular only)  8.68%
+   (c) K-hat at Omega: direct pattern 9.661e-04@+110, KY pattern 3.791e-04@+68; ratio 2.55 vs |pQ_KY-mu|/|pQ_D-mu| = 2.55
+   (b) free frequency of the joint drive column from 0.5291-0.2433j: w = 0.54358-0.25981i (Omega 0.52912-0.24326j)
+   (b) free frequency of the joint drive column from 0.5214-0.2472j: w = 0.54358-0.25981i (Omega 0.52912-0.24326j)

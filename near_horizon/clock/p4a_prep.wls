@@ -1,0 +1,33 @@
+(* P4a: symbolic IRG amplitude a_ab and its x,th derivatives, reduced to (R,R',S,S') with the separated ODEs *)
+{g0, g1} = Get["g0g1.m"];
+{lu, nu, mu, mbu, ll, nl, ml, mbl, sc} = Get["tetrad_nhek.m"];
+{kap, sig, lam, nuc, eps, rho, muc, gam, bet, pic, tau, alp} = sc;
+X = {t, x, th, ph};
+cj[e_] := ComplexExpand[Conjugate[e]];
+Dl[f_] := Sum[lu[[a]] D[f, X[[a]]], {a, 4}]; Dm[f_] := Sum[mu[[a]] D[f, X[[a]]], {a, 4}];
+alpb = Simplify[cj[alp]]; pib = Simplify[cj[pic]];
+Psi = Exp[-s t + I m ph] R[x] S[th];
+op1 = Dm[Psi] + (4 bet + 3 tau) Psi;
+cLL = Dm[op1] + (alpb + 3 bet - tau) op1;
+cMM = Dl[Dl[Psi]];
+cLM = Dl[op1] + (Dm[#] + (3 bet - alpb - pib - tau) #) &[Dl[Psi]];
+sym[u_, v_] := Table[(u[[a]] v[[b]] + u[[b]] v[[a]])/2, {a, 4}, {b, 4}];
+hP = -(Outer[Times, ll, ll] cLL + Outer[Times, ml, ml] cMM - sym[ll, ml] cLM);
+amp = Simplify[-hP Exp[s t - I m ph]];
+toSym = {Derivative[n_][R][x] :> rr[n], R[x] -> rr[0], Derivative[n_][S][th] :> sS[n], S[th] -> sS[0]};
+fx = (m^2 (x^2 - 1) + 8 (x^2 - 1 - 4 s x) - 4 I m (3 x^2 - 8 x + 5))/(4 (x^2 - 1));
+ksep = Aa - m^2 - 2; ss = -2; cc = m/2;
+swsph = cc^2 Cos[th]^2 - m^2/Sin[th]^2 - 2 cc ss Cos[th] - 2 m ss Cos[th]/Sin[th]^2 - ss^2 Cot[th]^2 + ss;
+rD2 = (2 (s + x + I m (x - 1)) rr[1] + (fx + ksep) rr[0])/(x^2 - 1);
+sD2 = -Cot[th] sS[1] - (swsph + Aa) sS[0];
+aR = amp /. toSym /. {rr[2] -> rD2, sS[2] -> sD2};
+Print["max derivative orders left: ", Union[Cases[aR, rr[k_] :> k, Infinity]], Union[Cases[aR, sS[k_] :> k, Infinity]]];
+dX[F_] := D[F, x] + D[F, rr[0]] rr[1] + D[F, rr[1]] rD2;
+dT[F_] := D[F, th] + D[F, sS[0]] sS[1] + D[F, sS[1]] sD2;
+aX = dX /@ # & /@ aR; aT = dT /@ # & /@ aR;
+aXX = dX /@ # & /@ aX; aXT = dT /@ # & /@ aX; aTT = dT /@ # & /@ aT;
+Put[{aR, aX, aT, aXX, aXT, aTT}, "amp_reduced.m"];
+Print["saved; LeafCount = ", LeafCount[{aR, aX, aT, aXX, aXT, aTT}]];
+(* background metric derivatives *)
+dg0 = Table[D[g0, X[[c]]], {c, 4}]; ddg0 = Table[D[g0, X[[c]], X[[d]]], {c, 4}, {d, 4}];
+Put[{g0, dg0, ddg0}, "g0_derivs.m"];

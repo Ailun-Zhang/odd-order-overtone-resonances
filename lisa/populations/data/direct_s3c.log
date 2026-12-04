@@ -1,0 +1,21 @@
+digitized face-on N(>=rho)/yr at rho = 500, 1000, 2000, 3000, 4900:
+  HS-noSN-shortDelays    13.3 3.22 0.352 0.104 0.0384
+  HS-SN-shortDelays      15 2.26 0.111 0.0377 0.0094
+  HS-noSN-Delays         0.905 0.562 0.159 0.0525 0.0224
+  HS-SN-Delays           1.74 0.426 0.0822 0.0239 0.0127
+  LS-noSN-shortDelays    0.371 0.157 0.0546 0.0273 0.0111
+
+LISA rates per yr above k-sigma drive thresholds (pattern ky_direct; c = [2.43, 2.56]; lower-upper over c and beyond-axis rule)
+ [00c0] t0=3 N=5 n32=3: median face-on-equivalent rho* by iota: 0:160806, 40:32150, 50:23830, 60:14538, 70:11570, 80:13915, 90:2357479
+    k=1: HS-noSN-sD 0.013-0.045; HS-SN-sD 0.0028-0.011; HS-noSN-D 0.0071-0.026; HS-SN-D 0.004-0.015; LS-noSN-sD 0.0026-0.012
+    k=3: HS-noSN-sD 0-0.038; HS-SN-sD 0-0.0094; HS-noSN-D 0-0.022; HS-SN-D 0-0.013; LS-noSN-sD 0-0.011
+ [00c0] t0=3 N=5 n32=4: median face-on-equivalent rho* by iota: 0:361333, 40:54566, 50:37216, 60:26932, 70:21485, 80:22193, 90:9088662
+    k=1: HS-noSN-sD 0-0.038; HS-SN-sD 0-0.0094; HS-noSN-D 0-0.022; HS-SN-D 0-0.013; LS-noSN-sD 0-0.011
+    k=3: HS-noSN-sD 0-0.038; HS-SN-sD 0-0.0094; HS-noSN-D 0-0.022; HS-SN-D 0-0.013; LS-noSN-sD 0-0.011
+ [fam] t0=3 N=5 n32=3: median face-on-equivalent rho* by iota: 0:276507, 40:12863, 50:7400, 60:4483, 70:3569, 80:4170, 90:2429657
+    k=1: HS-noSN-sD 0.53-0.63; HS-SN-sD 0.33-0.39; HS-noSN-D 0.13-0.15; HS-SN-D 0.093-0.11; LS-noSN-sD 0.043-0.05
+    k=3: HS-noSN-sD 0.017-0.049; HS-SN-sD 0.004-0.012; HS-noSN-D 0.009-0.028; HS-SN-D 0.0051-0.016; LS-noSN-sD 0.0034-0.012
+ [fam] t0=3 N=5 n32=4: median face-on-equivalent rho* by iota: 0:397748, 40:42884, 50:25805, 60:17021, 70:13090, 80:13126, 90:9394659
+    k=1: HS-noSN-sD 0.011-0.044; HS-SN-sD 0.0025-0.011; HS-noSN-D 0.0063-0.025; HS-SN-D 0.0035-0.014; LS-noSN-sD 0.0022-0.012
+    k=3: HS-noSN-sD 0-0.038; HS-SN-sD 0-0.0094; HS-noSN-D 0-0.022; HS-SN-D 0-0.013; LS-noSN-sD 0-0.011
+written data/s3c_rates_ky_direct.csv

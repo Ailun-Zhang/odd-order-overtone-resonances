@@ -1,0 +1,26 @@
+z = 0.398327+0.089992i  |z| = 0.40837  arg = 12.73 deg;  |z|/|z_KY| = 1.6836, /|z_ratio| = 0.9187, /|z_fixed| = 1.2745
+K(+3M_i) = 0.00058420-0.00234156i  |K| = 2.4133e-03;  C/B = -0.07129+0.06375j  |C/B| = 0.0956
+iK/B_d = -0.00097803+0.00072203i -> -0.189% in frequency, -0.295% in damping rate
+
+Free-omega_221 1-sigma rho_RD (tab:frequency; 221 only / 220+221 / 220-224), fixed remnant:
+  white        224        447       7561
+  O5           242        486       8593
+  ET-D         246        493       8735
+  CE           237        475       8342
+  LISA         257        516       9300
+
+LISA regular-basis K fit, rho_RD for |K|/sigma = 1 (fixed remnant / remnant mass and spin free):
+  N=1:       518 /      1290
+  N=4:      9320 /     20219
+
+Noiseless SXS:BBH:0305 fits (LISA): |shift from untracked content| / |drive shift| (linear, at Kerr):
+  t0= 3 N=1:    46.21   (drive 1 sigma at rho_RD =      518; content at     11.2)
+  t0= 3 N=3:    15.74   (drive 1 sigma at rho_RD =     4736; content at    300.9)
+  t0= 3 N=4:     2.29   (drive 1 sigma at rho_RD =     9323; content at   4067.5)
+  t0= 4 N=4:     1.15   (drive 1 sigma at rho_RD =    12045; content at  10513.6)
+  t0= 6 N=1:    41.59   (drive 1 sigma at rho_RD =     1115; content at     26.8)
+  t0= 6 N=3:     2.27   (drive 1 sigma at rho_RD =    10207; content at   4491.0)
+  t0=10 N=2:     4.10   (drive 1 sigma at rho_RD =    11839; content at   2891.1)
+
+GW250114: predicted delta f221 = -0.189%; 90% interval [-0.2, 0.4] bounds the drive's frequency quadrature at 106x the prediction (one-sided), 212x (two-sided |delta f221| < 0.4); damping quadrature unbounded.
+Stacking (SM, O5, rho_RD = 30, 100 events): Z = 0.617 (two modes), 0.0349 (five); events for Z = 3: 2363 and 738444

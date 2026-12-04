@@ -1,0 +1,20 @@
+background Ricci of g0+e g1 through O(e) at 2 exact points (all zero?):      2                6           12        18     2                22           44        66
+    e  (326 + 143 Cos[-] + 42 Cos[--] + Cos[--])  e  (326 + 143 Cos[--] + 42 Cos[--] + Cos[--])
+                      5           5         5                       5            5         5
+{0, --------------------------------------------, ---------------------------------------------}
+                              6  2                                          22  2
+                  32 (3 + Cos[-])                               32 (3 + Cos[--])
+                              5                                             5
+regular=True x=1 K+ flux:                          -23
+-7.4161192640331933801 10   H flux (control): -55.283202383123436785
+regular=True x=5
+-
+2 K+ flux:                         -22
+3.5405131301425809457 10   H flux (control): -227.63033426091039140
+regular=True x=7 K+ flux:                         -47
+6.2167945988844300794 10   H flux (control): -12163.514860022940905
+regular=False x=1 K+ flux: 42.000000000000000000   H flux (control): 27.813569046997480958
+regular=False x=5
+-
+2 K+ flux: 231.00000000000000000   H flux (control): 419.45531303292125921
+regular=False x=7 K+ flux: 2904.0000000000000000   H flux (control): 25530.123569109455195

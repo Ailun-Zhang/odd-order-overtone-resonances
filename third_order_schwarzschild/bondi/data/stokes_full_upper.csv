@@ -1,0 +1,2 @@
+choice,angle,degree,full_re,full_im,from_linear_probe_re,from_linear_probe_im,abs_difference,max_quadratic_shear_error
+upper,56.0,18,0.1344392172916351,0.01856377888751623,0.13443922428813213,0.01856381884254399,4.0562978363853554e-08,2.4119150587557094e-09

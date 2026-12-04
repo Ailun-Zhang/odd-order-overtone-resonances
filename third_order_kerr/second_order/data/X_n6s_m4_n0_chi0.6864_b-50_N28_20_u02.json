@@ -1,0 +1,81 @@
+{
+ "chi": 0.6864,
+ "sector": "m4",
+ "n3": 0,
+ "beta": -50.0,
+ "W": [
+  1.0533546645634326,
+  -0.16258106918551796
+ ],
+ "m": 4,
+ "Nt": 28,
+ "Nth": 20,
+ "q": [
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1
+ ],
+ "spin": [
+  0,
+  1,
+  -1,
+  2,
+  -2,
+  0
+ ],
+ "ph": [
+  2,
+  1,
+  1,
+  0,
+  0,
+  0
+ ],
+ "cset": "n6",
+ "pairs": [
+  [
+   "U+",
+   "U+"
+  ],
+  [
+   "U+",
+   "B+"
+  ],
+  [
+   "B+",
+   "B+"
+  ]
+ ],
+ "lsres": [
+  3.0955591888334466e-11,
+  2.927604161632224e-11,
+  3.129585767652197e-11
+ ],
+ "rank": 3360,
+ "ncol": 3360,
+ "nrow": 8970,
+ "Mt": 39,
+ "Mth": 23,
+ "tc": 0.012775,
+ "ucut": 0.02,
+ "normalization": "G'[h~_xy] = -G''[x,y] (symmetric bilinear G'' of scoping second.py); E E = UU + 2 UB + BB",
+ "gauge": "h.n=0 (Kinnersley n)",
+ "height": "exp(i W (r + 2 log r)) factored out; use kerr_np.Kerr(..., height=True)",
+ "t_build": 644.0334119796753,
+ "t_nodes": 632.286190032959,
+ "t_solve": 41.526031732559204,
+ "lsres_full6": [
+  3.082865918706301e-11,
+  2.927604161632224e-11,
+  3.120429245948451e-11
+ ],
+ "structured": "UU restricted to tetrad comps (ll, lmb, mbmb), BB to (ll, lm, mm) [zero-padded n6 layout]; UB = full 6-component solve; all 10 Einstein equations as LS rows",
+ "rank_struct": {
+  "0": 1680,
+  "2": 1680
+ },
+ "source_build": "n6_m4_n0_chi0.6864_b-50_N28_20_u02"
+}

@@ -1,0 +1,41 @@
+[HSnodB20SN_Q15] threshold grid masses: 1e+05, 3e+05, 5e+05, 1e+06, 2e+06, 3e+06, 5e+06, 7e+06, 1e+07, 2e+07, 3e+07, 1e+08
+[HSnodB20SN_Q15] rows 3908038; total merger rate 4170/yr; N(rho_fo >= 1e3) 8.997/yr, N(rho_fo >= 1e4) 0.00674/yr (our convention, face-on, sky-rms); Yi+24-like N(rho22 > 8, q < 10) per 4 yr = 7523
+[HSnodB20SN_Q15] (6,6) per yr, isotropic orientation [q <= 2 only]: a (whole h66 SNR 5) 69.37 [24.83]; b (NL part SNR 5) 0.6688 [0.3519]; c3 (Z66 3 sigma, quad fixed) 0.1992 [0.171]; q3 (quad free) 0.001866 [0.0007751]
+[HSnodB20SN_Q15] M_z distribution of a-detections: 7e+05-3e+06: 0.02, 3e+06-1e+07: 0.92, 1e+07-6e+07: 0.06
+[HSnodB20SN_Q15] M_z distribution of c3-detections: 7e+05-3e+06: 0.02, 3e+06-1e+07: 0.85, 1e+07-6e+07: 0.13
+hreshold grid masses: 1e+05, 3e+05, 5e+05, 1e+06, 2e+06, 3e+06, 5e+06, 7e+06, 1e+07, 2e+07, 3e+07, 1e+08
+[Q3nod_K16_Q15] rows 103735; total merger rate 119.1/yr; N(rho_fo >= 1e3) 4.387/yr, N(rho_fo >= 1e4) 0.02227/yr (our convention, face-on, sky-rms); Yi+24-like N(rho22 > 8, q < 10) per 4 yr = 287.5
+[Q3nod_K16_Q15] (6,6) per yr, isotropic orientation [q <= 2 only]: a (whole h66 SNR 5) 6.471 [1.891]; b (NL part SNR 5) 0.5981 [0.1551]; c3 (Z66 3 sigma, quad fixed) 0.2191 [0.1087]; q3 (quad free) 0.01128 [0.005297]
+[Q3nod_K16_Q15] M_z distribution of a-detections: 7e+05-3e+06: 0.10, 3e+06-1e+07: 0.85, 1e+07-6e+07: 0.06
+[Q3nod_K16_Q15] M_z distribution of c3-detections: 7e+05-3e+06: 0.03, 3e+06-1e+07: 0.74, 1e+07-6e+07: 0.23
+[popIII_K16_Q15] threshold grid masses: 1e+05, 3e+05, 5e+05, 1e+06, 2e+06, 3e+06, 5e+06, 7e+06, 1e+07, 2e+07, 3e+07, 1e+08
+[popIII_K16_Q15] rows 727881; total merger rate 171.2/yr; N(rho_fo >= 1e3) 0.4876/yr, N(rho_fo >= 1e4) 0.02558/yr (our convention, face-on, sky-rms); Yi+24-like N(rho22 > 8, q < 10) per 4 yr = 5.363
+[popIII_K16_Q15] (6,6) per yr, isotropic orientation [q <= 2 only]: a (whole h66 SNR 5) 0.3376 [0.05978]; b (NL part SNR 5) 0.1459 [0.03338]; c3 (Z66 3 sigma, quad fixed) 0.07526 [0.03064]; q3 (quad free) 0.0125 [0.007207]
+[popIII_K16_Q15] M_z distribution of a-detections: 7e+05-3e+06: 0.23, 3e+06-1e+07: 0.53, 1e+07-6e+07: 0.23, 6e+07-2e+08: 0.01
+[popIII_K16_Q15] M_z distribution of c3-detections: 7e+05-3e+06: 0.07, 3e+06-1e+07: 0.59, 1e+07-6e+07: 0.33, 6e+07-2e+08: 0.02
+[LSnodB20noSN_Q15] threshold grid masses: 1e+05, 3e+05, 5e+05, 1e+06, 2e+06, 3e+06, 5e+06, 7e+06, 1e+07, 2e+07, 3e+07, 1e+08
+[LSnodB20noSN_Q15] rows 2260303; total merger rate 322.5/yr; N(rho_fo >= 1e3) 0.5761/yr, N(rho_fo >= 1e4) 0.01336/yr (our convention, face-on, sky-rms); Yi+24-like N(rho22 > 8, q < 10) per 4 yr = 10.18
+[LSnodB20noSN_Q15] (6,6) per yr, isotropic orientation [q <= 2 only]: a (whole h66 SNR 5) 0.4827 [0.06044]; b (NL part SNR 5) 0.1635 [0.0284]; c3 (Z66 3 sigma, quad fixed) 0.06876 [0.0251]; q3 (quad free) 0.007438 [0.003945]
+[LSnodB20noSN_Q15] M_z distribution of a-detections: 7e+05-3e+06: 0.18, 3e+06-1e+07: 0.55, 1e+07-6e+07: 0.26, 6e+07-2e+08: 0.01
+[LSnodB20noSN_Q15] M_z distribution of c3-detections: 7e+05-3e+06: 0.03, 3e+06-1e+07: 0.61, 1e+07-6e+07: 0.36, 6e+07-2e+08: 0.01
+[HSnodB20noSN_Q15] threshold grid masses: 1e+05, 3e+05, 5e+05, 1e+06, 2e+06, 3e+06, 5e+06, 7e+06, 1e+07, 2e+07, 3e+07, 1e+08
+[HSnodB20noSN_Q15] rows 3384946; total merger rate 4085/yr; N(rho_fo >= 1e3) 9.708/yr, N(rho_fo >= 1e4) 0.01551/yr (our convention, face-on, sky-rms); Yi+24-like N(rho22 > 8, q < 10) per 4 yr = 7342
+[HSnodB20noSN_Q15] (6,6) per yr, isotropic orientation [q <= 2 only]: a (whole h66 SNR 5) 69.07 [23.96]; b (NL part SNR 5) 0.8806 [0.3716]; c3 (Z66 3 sigma, quad fixed) 0.2804 [0.1963]; q3 (quad free) 0.006979 [0.003466]
+[HSnodB20noSN_Q15] M_z distribution of a-detections: 7e+05-3e+06: 0.02, 3e+06-1e+07: 0.93, 1e+07-6e+07: 0.05
+[HSnodB20noSN_Q15] M_z distribution of c3-detections: 7e+05-3e+06: 0.03, 3e+06-1e+07: 0.82, 1e+07-6e+07: 0.16
+e+06-1e+07: 0.84, 1e+07-6e+07: 0.11
+[LSnodB20SN_Q15] threshold grid masses: 1e+05, 3e+05, 5e+05, 1e+06, 2e+06, 3e+06, 5e+06, 7e+06, 1e+07, 2e+07, 3e+07, 1e+08
+[LSnodB20SN_Q15] rows 1977587; total merger rate 317.9/yr; N(rho_fo >= 1e3) 0.0307/yr, N(rho_fo >= 1e4) 0.004574/yr (our convention, face-on, sky-rms); Yi+24-like N(rho22 > 8, q < 10) per 4 yr = 0.1321
+[LSnodB20SN_Q15] (6,6) per yr, isotropic orientation [q <= 2 only]: a (whole h66 SNR 5) 0.003172 [0.000653]; b (NL part SNR 5) 0.002228 [0.000559]; c3 (Z66 3 sigma, quad fixed) 0.001483 [0.0005436]; q3 (quad free) 0.0008642 [0.0003872]
+[LSnodB20SN_Q15] M_z distribution of a-detections: 7e+05-3e+06: 0.02, 3e+06-1e+07: 0.23, 1e+07-6e+07: 0.69, 6e+07-2e+08: 0.05
+[LSnodB20SN_Q15] M_z distribution of c3-detections: 3e+06-1e+07: 0.07, 1e+07-6e+07: 0.83, 6e+07-2e+08: 0.10
+[Q3d_K16_Q15] threshold grid masses: 1e+05, 3e+05, 5e+05, 1e+06, 2e+06, 3e+06, 5e+06, 7e+06, 1e+07, 2e+07, 3e+07, 1e+08
+[Q3d_K16_Q15] rows 36822; total merger rate 8.087/yr; N(rho_fo >= 1e3) 4.201/yr, N(rho_fo >= 1e4) 0.03455/yr (our convention, face-on, sky-rms); Yi+24-like N(rho22 > 8, q < 10) per 4 yr = 27.36
+[Q3d_K16_Q15] (6,6) per yr, isotropic orientation [q <= 2 only]: a (whole h66 SNR 5) 3.006 [1.636]; b (NL part SNR 5) 0.8557 [0.4626]; c3 (Z66 3 sigma, quad fixed) 0.5396 [0.3803]; q3 (quad free) 0.01738 [0.01126]
+[Q3d_K16_Q15] M_z distribution of a-detections: 7e+05-3e+06: 0.26, 3e+06-1e+07: 0.70, 1e+07-6e+07: 0.04
+[Q3d_K16_Q15] M_z distribution of c3-detections: 7e+05-3e+06: 0.08, 3e+06-1e+07: 0.85, 1e+07-6e+07: 0.07
+[HS-nod-SN-high-accr_Q15] threshold grid masses: 1e+05, 3e+05, 5e+05, 1e+06, 2e+06, 3e+06, 5e+06, 7e+06, 1e+07, 2e+07, 3e+07, 1e+08
+[HS-nod-SN-high-accr_Q15] rows 1019175; total merger rate 2361/yr; N(rho_fo >= 1e3) 8.548/yr, N(rho_fo >= 1e4) 0.005486/yr (our convention, face-on, sky-rms); Yi+24-like N(rho22 > 8, q < 10) per 4 yr = 4303
+[HS-nod-SN-high-accr_Q15] (6,6) per yr, isotropic orientation [q <= 2 only]: a (whole h66 SNR 5) 46.15 [16.27]; b (NL part SNR 5) 0.6091 [0.3128]; c3 (Z66 3 sigma, quad fixed) 0.2002 [0.1624]; q3 (quad free) 0.000738 [0.0002973]
+[HS-nod-SN-high-accr_Q15] M_z distribution of a-detections: 7e+05-3e+06: 0.03, 3e+06-1e+07: 0.92, 1e+07-6e+07: 0.05
+[HS-nod-SN-high-accr_Q15] M_z distribution of c3-detections: 7e+05-3e+06: 0.05, 3e+06-1e+07: 0.84, 1e+07-6e+07: 0.11

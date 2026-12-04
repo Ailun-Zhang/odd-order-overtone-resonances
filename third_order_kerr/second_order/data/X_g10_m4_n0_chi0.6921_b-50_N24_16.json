@@ -1,0 +1,82 @@
+{
+ "chi": 0.692085,
+ "sector": "m4",
+ "n3": 0,
+ "beta": -50.0,
+ "W": [
+  1.0582452110858906,
+  -0.16217377106139597
+ ],
+ "m": 4,
+ "Nt": 24,
+ "Nth": 16,
+ "q": [
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1
+ ],
+ "spin": [
+  0,
+  0,
+  0,
+  1,
+  -1,
+  1,
+  -1,
+  2,
+  -2,
+  0
+ ],
+ "ph": [
+  2,
+  0,
+  -2,
+  1,
+  1,
+  -1,
+  -1,
+  0,
+  0,
+  0
+ ],
+ "cset": "g10",
+ "pairs": [
+  [
+   "U+",
+   "U+"
+  ],
+  [
+   "U+",
+   "B+"
+  ],
+  [
+   "B+",
+   "B+"
+  ]
+ ],
+ "lsres": [
+  7.0941887605965926e-12,
+  7.696932862352013e-13,
+  7.1595618806241925e-12
+ ],
+ "rank": 3175,
+ "ncol": 3840,
+ "nrow": 6270,
+ "Mt": 33,
+ "Mth": 19,
+ "tc": 0.05165,
+ "ucut": 0.08,
+ "normalization": "G'[h~_xy] = -G''[x,y] (symmetric bilinear G'' of scoping second.py); E E = UU + 2 UB + BB",
+ "gauge": "none (10 components, LS min-norm in gauge directions)",
+ "height": "exp(i W (r + 2 log r)) factored out; use kerr_np.Kerr(..., height=True)",
+ "t_build": 470.2338922023773,
+ "t_nodes": 462.7395884990692,
+ "t_solve": 33.4771032333374
+}

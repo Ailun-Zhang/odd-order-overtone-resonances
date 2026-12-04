@@ -1,0 +1,15 @@
+{
+  "S1": "spectrum/ladder/data/eikonal_comparison.csv",
+  "S2": "spectrum/ladder/data/zdm_mst.csv",
+  "S3": "pair_and_models/scalar_kerr/data/physical_response.csv",
+  "S4": "third_order_schwarzschild/channels.csv",
+  "S5": "third_order_schwarzschild/bondi/data/contributions.csv",
+  "S6": "couplings/mixed.csv",
+  "S7": "third_order_kerr/helicity.csv",
+  "S8": "overtone_fits/calibration/work/plug_z_direct_mixed_final.txt",
+  "S9": "couplings/same_sign.csv",
+  "S10": "couplings/second_order.csv",
+  "S11": "nr_product_test/regression/figure_data/paper_table.csv",
+  "S12": "lisa/populations/data/s6_threshold_table.txt",
+  "S13": "lisa/rates.csv"
+}

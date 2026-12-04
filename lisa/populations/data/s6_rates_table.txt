@@ -1,0 +1,13 @@
+populations S6 LISA rates per yr for the (6,6) harmonic of near-equal-mass-like mergers (event by event, public catalogs).
+Columns: central [pessimistic - optimistic]; pessimistic = thresholds x1.2 and no unequal-mass boost of the whole
+harmonic; optimistic = thresholds x0.85. 'q<=2' = only mergers with mass ratio <= 2 (NR-calibrated, cubic content
+identifiable). Merger rate and N(rho_RD >= 1e3, ours: full NR from 3 M_i, face-on, sky-rms) for orientation.
+model                                                mergers/yr N(rho>=1e3) |           a: h66 SNR 5 |              a, q<=2 |     b: NL part SNR 5 | c3: Z66 3sig (quad fixed) |             c3, q<=2 | q3 (quad free)
+heavy seeds, no delays, no SN (B+20)                       4085        9.71 |       227 [49-2.8e+02] |         57.7 [29-70] |       16.9 [0.42-27] |           0.28 [0.13-0.6] |     0.238 [0.1-0.54] | 0.00698 [0.0048-0.0096]
+heavy seeds, no delays, SN (B+20)                          4170           9 |       232 [49-2.8e+02] |         58.8 [30-72] |       16.1 [0.24-26] |        0.199 [0.064-0.51] |   0.192 [0.059-0.49] | 0.00187 [0.0015-0.0022]
+heavy seeds, no delays, SN, high accretion (B+23)          2361        8.55 |       144 [33-1.7e+02] |         38.4 [20-46] |       11.3 [0.24-18] |          0.2 [0.075-0.46] |   0.194 [0.072-0.45] | 0.000738 [0.00043-0.00096]
+heavy seeds Q3, no delays (K+16)                          119.1        4.39 |            16.5 [5-19] |       4.38 [2.5-5.2] |      2.63 [0.43-3.5] |         0.219 [0.15-0.31] |     0.152 [0.1-0.22] | 0.0113 [0.0076-0.016]
+heavy seeds Q3, delays (K+16)                             8.087         4.2 |         3.62 [2.7-3.8] |         2.44 [2-2.6] |      1.44 [0.65-1.7] |           0.54 [0.39-0.7] |    0.476 [0.35-0.61] | 0.0174 [0.011-0.027]
+light seeds popIII, delays (K+16)                         171.2       0.488 |                  0.519 |                0.113 |                0.274 |                    0.0753 |               0.0471 |         0.0125
+light seeds, no delays, no SN (B+20)                      322.5       0.576 |       0.91 [0.42-0.99] |   0.114 [0.088-0.12] |    0.391 [0.14-0.44] |       0.0688 [0.057-0.08] | 0.0395 [0.034-0.045] | 0.00744 [0.0052-0.01]
+light seeds, no delays, SN (B+20)                         317.9      0.0307 |  0.00388 [0.003-0.004] | 0.000911 [0.00081-0.00094] | 0.00295 [0.0021-0.0031] |   0.00148 [0.0014-0.0016] | 0.000653 [0.00062-0.00068] | 0.000864 [0.00078-0.00096]

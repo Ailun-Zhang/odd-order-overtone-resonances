@@ -1,0 +1,6 @@
+cmp1d n6_m4_n0_chi0.6864_b-50_N28_20_u02 vs teuk1d_chi0.6864_b-50_N40.npz (34 nodes, t in [0.064, 1.000])  [305s]
+   l=4  UU max|f2D-f1D|/max|f1D| 9.3e-08 (max|f1D| 9.50e-01)   UB max|f2D-f1D|/max|f1D| 7.2e-08 (max|f1D| 7.71e-02)   BB max|f2D-f1D|/max|f1D| 2.1e+01 (max|f1D| 1.29e-13)
+   l=5  UU max|f2D-f1D|/max|f1D| 7.4e-07 (max|f1D| 5.73e-02)   UB max|f2D-f1D|/max|f1D| 2.6e-08 (max|f1D| 6.72e-03)   BB max|f2D-f1D|/max|f1D| 2.6e+01 (max|f1D| 8.33e-14)
+   l=6  UU max|f2D-f1D|/max|f1D| 2.7e-06 (max|f1D| 6.39e-03)   UB max|f2D-f1D|/max|f1D| 2.9e-07 (max|f1D| 5.27e-04)   BB max|f2D-f1D|/max|f1D| 3.2e+01 (max|f1D| 3.01e-14)
+   l=7  UU max|f2D-f1D|/max|f1D| 7.2e-06 (max|f1D| 9.37e-04)   UB max|f2D-f1D|/max|f1D| 1.1e-06 (max|f1D| 7.01e-05)   BB max|f2D-f1D|/max|f1D| 2.5e+01 (max|f1D| 3.14e-14)
+   l=8  UU max|f2D-f1D|/max|f1D| 1.4e-05 (max|f1D| 1.64e-04)   UB max|f2D-f1D|/max|f1D| 3.9e-06 (max|f1D| 1.03e-05)   BB max|f2D-f1D|/max|f1D| 5.0e+01 (max|f1D| 9.65e-15)

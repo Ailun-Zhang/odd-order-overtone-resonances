@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the Letter and this repository."
+type: software
+title: "Odd-Order Overtone Resonances in Black Hole Ringdown — code and data"
+authors:
+  - family-names: Zhang
+    given-names: Alan
+    orcid: "https://orcid.org/0009-0000-1187-0755"
+license: MIT
+repository-code: "https://github.com/Ailun-Zhang/odd-order-overtone-resonances"
+preferred-citation:
+  type: article
+  title: "Odd-Order Overtone Resonances in Black Hole Ringdown"
+  authors:
+    - family-names: Zhang
+      given-names: Alan
+  year: 2026

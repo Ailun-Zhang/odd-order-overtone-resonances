@@ -1,0 +1,44 @@
+direct couplings: {'00c0': ('direct(Z32,direct(Z22,ratio))', 0.398135, 0.090385, 0.1122, -0.07)}
+setup 3.9 s; mass 1e+06 Msun; f220 = 17.10 mHz; f* = 19.09 mHz; nsky 64; pattern ky
+ iota    0: done (22 s); median rho/rho_fo,avg = 0.916
+ iota   40: done (40 s); median rho/rho_fo,avg = 0.674
+ iota   50: done (62 s); median rho/rho_fo,avg = 0.566
+ iota   60: done (85 s); median rho/rho_fo,avg = 0.455
+ iota   70: done (103 s); median rho/rho_fo,avg = 0.354
+ iota   80: done (121 s); median rho/rho_fo,avg = 0.280
+ iota   90: done (143 s); median rho/rho_fo,avg = 0.250
+
+summary (medians over sky/psi; 16-84% in brackets): rho*_actual, rho*_face-on-equiv = rho*/(rho/rho_fo,avg), NR estimate, rho_sys
+ [00c0] t0=3 N=5 n32=3
+   iota   0: rho*    149184 [  146047,  154710]  face-on-eq    160806 [  113748,  238645]  est +3.28-2.16i  rho_sys     46692
+   iota  40: rho*     21887 [   21110,   23199]  face-on-eq     32150 [   22699,   49973]  est +1.87-1.95i  rho_sys      9648
+   iota  50: rho*     13527 [   12872,   17582]  face-on-eq     23830 [   16116,   45940]  est +0.92-1.64i  rho_sys      6044
+   iota  60: rho*      6738 [    6430,    9092]  face-on-eq     14538 [    9956,   29064]  est +0.38-1.52i  rho_sys      3372
+   iota  70: rho*      4209 [    4045,    5377]  face-on-eq     11570 [    8007,   22642]  est +0.30-1.57i  rho_sys      2129
+   iota  80: rho*      4016 [    3623,    5199]  face-on-eq     13915 [    9773,   26091]  est +0.11-1.58i  rho_sys      1932
+   iota  90: rho*    609645 [  558855,  659145]  face-on-eq   2357479 [ 1751966, 3835513]  est +20.87+6.70i  rho_sys     25442
+ [00c0] t0=3 N=5 n32=4
+   iota   0: rho*    335199 [  329004,  342791]  face-on-eq    361333 [  256752,  547197]  est -0.35+5.19i  rho_sys     61541
+   iota  40: rho*     36134 [   35582,   42237]  face-on-eq     54566 [   37486,   88953]  est +3.35-1.58i  rho_sys     10148
+   iota  50: rho*     20760 [   20521,   24716]  face-on-eq     37216 [   25668,   62362]  est +2.45-0.84i  rho_sys     10247
+   iota  60: rho*     11879 [   11601,   15207]  face-on-eq     26932 [   17963,   48257]  est +1.37-0.56i  rho_sys     12555
+   iota  70: rho*      7454 [    7233,    9657]  face-on-eq     21485 [   14255,   39445]  est +1.08-0.46i  rho_sys     12030
+   iota  80: rho*      6087 [    5840,    7686]  face-on-eq     22193 [   14836,   41688]  est +0.98-0.40i  rho_sys     12220
+   iota  90: rho*   2293573 [ 2217552, 2348897]  face-on-eq   9088662 [ 6386948,14811901]  est +23.80-57.11i  rho_sys     23868
+ [fam] t0=3 N=5 n32=3
+   iota   0: rho*    253994 [  252379,  262596]  face-on-eq    276507 [  195190,  408428]  est +4.29-2.00i  rho_sys     65635
+   iota  40: rho*      8691 [    8060,    9124]  face-on-eq     12863 [    8999,   20223]  est +0.52-0.84i  rho_sys      6161
+   iota  50: rho*      4255 [    4007,    5999]  face-on-eq      7400 [    5079,   16089]  est +0.15-0.65i  rho_sys      3489
+   iota  60: rho*      2065 [    1944,    2757]  face-on-eq      4483 [    3042,    8771]  est +0.19-0.59i  rho_sys      2077
+   iota  70: rho*      1295 [    1192,    1715]  face-on-eq      3569 [    2446,    6693]  est +0.22-0.59i  rho_sys      1406
+   iota  80: rho*      1210 [    1083,    1592]  face-on-eq      4170 [    2918,    7641]  est +0.20-0.61i  rho_sys      1361
+   iota  90: rho*    627590 [  579322,  671085]  face-on-eq   2429657 [ 1787917, 3948294]  est +24.34+4.83i  rho_sys     24374
+ [fam] t0=3 N=5 n32=4
+   iota   0: rho*    368930 [  361465,  377178]  face-on-eq    397748 [  282358,  602430]  est -0.25+5.83i  rho_sys     60834
+   iota  40: rho*     28532 [   27736,   35322]  face-on-eq     42884 [   29368,   72706]  est +1.59-1.79i  rho_sys      9573
+   iota  50: rho*     14539 [   14270,   17296]  face-on-eq     25805 [   17937,   41706]  est +1.52-0.78i  rho_sys     11010
+   iota  60: rho*      7593 [    7388,    9197]  face-on-eq     17021 [   11493,   29447]  est +0.75-0.42i  rho_sys     12280
+   iota  70: rho*      4608 [    4454,    5650]  face-on-eq     13090 [    8848,   23419]  est +0.56-0.33i  rho_sys      8121
+   iota  80: rho*      3675 [    3501,    4323]  face-on-eq     13126 [    8931,   23977]  est +0.49-0.29i  rho_sys      6181
+   iota  90: rho*   2372973 [ 2290593, 2433986]  face-on-eq   9394659 [ 6613220,15305577]  est +22.15-60.16i  rho_sys     23699
+written lisa/populations\data/s2c_lisa_incl_M1e+06_ky_direct_n64.csv

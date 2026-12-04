@@ -1,0 +1,39 @@
+populations S6a thresholds (medians over sky) for the (6,6) harmonic of an SXS:BBH:0305-like merger, exact LISA A/E response.
+Per M_z: actual rho_RD at iota = 45/60/75/90 deg | face-on equivalent (ours) | face-on equivalent in Bhagwat+22's
+convention as quoted (ours / (1.88 c)), c = bridge ours/Bhagwat-as-implemented (unreliable above ~2e7 Msun: leakage).
+ M_z  1.0e+05 (c  3.86) a  h66 SNR 5 : actual 4359/1854/1176/1015 | face-on-eq 6025/3389/2787/2663 | Bhagwat-quoted 830/467/384/367
+ M_z  1.0e+05 (c  3.86) c3 Z66 3sig  : actual 23882/10494/6781/7740 | face-on-eq 32044/18361/16073/20721 | Bhagwat-quoted 4414/2529/2214/2854
+ M_z  1.0e+05 (c  3.86) q3 quad free : actual 114530/51309/34627/30396 | face-on-eq 158404/89209/77873/80215 | Bhagwat-quoted 21821/12289/10727/11050
+ M_z  3.0e+05 (c  4.09) a  h66 SNR 5 : actual 3461/1447/895/798 | face-on-eq 5132/2865/2390/2273 | Bhagwat-quoted 667/372/311/295
+ M_z  3.0e+05 (c  4.09) c3 Z66 3sig  : actual 15585/6751/4431/4851 | face-on-eq 22643/12746/11714/14314 | Bhagwat-quoted 2942/1656/1522/1860
+ M_z  3.0e+05 (c  4.09) q3 quad free : actual 74859/31405/20513/19155 | face-on-eq 111829/62436/54158/57758 | Bhagwat-quoted 14532/8113/7038/7506
+ M_z  5.0e+05 (c  2.76) a  h66 SNR 5 : actual 3457/1458/898/750 | face-on-eq 4896/2825/2515/2790 | Bhagwat-quoted 944/545/485/538
+ M_z  5.0e+05 (c  2.76) c3 Z66 3sig  : actual 15555/6737/4382/4463 | face-on-eq 21127/12288/11549/15362 | Bhagwat-quoted 4075/2370/2228/2963
+ M_z  5.0e+05 (c  2.76) q3 quad free : actual 75919/32156/20227/17730 | face-on-eq 103338/60043/54245/62292 | Bhagwat-quoted 19932/11581/10463/12015
+ M_z  1.0e+06 (c  2.56) a  h66 SNR 5 : actual 2527/1064/647/554 | face-on-eq 3878/2198/1810/1901 | Bhagwat-quoted 807/457/377/395
+ M_z  1.0e+06 (c  2.56) c3 Z66 3sig  : actual 11332/4829/3080/3126 | face-on-eq 16994/9909/9054/10923 | Bhagwat-quoted 3536/2061/1884/2272
+ M_z  1.0e+06 (c  2.56) q3 quad free : actual 56444/23926/14902/13194 | face-on-eq 85688/49439/42378/44897 | Bhagwat-quoted 17827/10285/8816/9340
+ M_z  2.0e+06 (c  2.48) a  h66 SNR 5 : actual 1468/617/372/310 | face-on-eq 2329/1317/1115/1141 | Bhagwat-quoted 499/282/239/244
+ M_z  2.0e+06 (c  2.48) c3 Z66 3sig  : actual 6536/2755/1703/1613 | face-on-eq 10293/5848/5119/5891 | Bhagwat-quoted 2204/1252/1096/1261
+ M_z  2.0e+06 (c  2.48) q3 quad free : actual 29806/12561/7623/6885 | face-on-eq 46997/26664/22964/25309 | Bhagwat-quoted 10062/5708/4916/5418
+ M_z  3.0e+06 (c  2.40) a  h66 SNR 5 : actual 1277/535/320/263 | face-on-eq 2012/1139/968/989 | Bhagwat-quoted 445/252/214/219
+ M_z  3.0e+06 (c  2.40) c3 Z66 3sig  : actual 5546/2323/1402/1229 | face-on-eq 8674/4916/4245/4612 | Bhagwat-quoted 1920/1088/939/1021
+ M_z  3.0e+06 (c  2.40) q3 quad free : actual 25268/10627/6468/5885 | face-on-eq 39504/22460/19562/22093 | Bhagwat-quoted 8742/4971/4329/4889
+ M_z  5.0e+06 (c  2.26) a  h66 SNR 5 : actual 912/380/223/179 | face-on-eq 1428/809/690/705 | Bhagwat-quoted 336/190/162/166
+ M_z  5.0e+06 (c  2.26) c3 Z66 3sig  : actual 3973/1646/961/787 | face-on-eq 6187/3495/2978/3105 | Bhagwat-quoted 1455/822/700/730
+ M_z  5.0e+06 (c  2.26) q3 quad free : actual 18106/7568/4543/4058 | face-on-eq 28290/16114/14133/16011 | Bhagwat-quoted 6654/3790/3324/3766
+ M_z  7.0e+06 (c  2.25) a  h66 SNR 5 : actual 580/240/138/106 | face-on-eq 905/513/438/448 | Bhagwat-quoted 214/121/104/106
+ M_z  7.0e+06 (c  2.25) c3 Z66 3sig  : actual 2588/1064/602/468 | face-on-eq 4016/2265/1919/1966 | Bhagwat-quoted 949/536/454/465
+ M_z  7.0e+06 (c  2.25) q3 quad free : actual 11736/4872/2854/2462 | face-on-eq 18339/10447/9169/10354 | Bhagwat-quoted 4335/2470/2168/2448
+ M_z  1.0e+07 (c  2.81) a  h66 SNR 5 : actual 326/134/73/52 | face-on-eq 501/284/243/248 | Bhagwat-quoted 95/54/46/47
+ M_z  1.0e+07 (c  2.81) c3 Z66 3sig  : actual 1510/616/333/235 | face-on-eq 2309/1302/1100/1119 | Bhagwat-quoted 437/246/208/212
+ M_z  1.0e+07 (c  2.81) q3 quad free : actual 6765/2784/1555/1220 | face-on-eq 10425/5931/5187/5807 | Bhagwat-quoted 1973/1122/982/1099
+ M_z  1.5e+07 (c  4.86) a  h66 SNR 5 : actual 259/106/55/34 | face-on-eq 394/224/191/196 | Bhagwat-quoted 43/24/21/21
+ M_z  1.5e+07 (c  4.86) c3 Z66 3sig  : actual 1245/506/262/165 | face-on-eq 1884/1067/914/947 | Bhagwat-quoted 206/117/100/104
+ M_z  1.5e+07 (c  4.86) q3 quad free : actual 5428/2208/1152/772 | face-on-eq 8233/4667/4037/4417 | Bhagwat-quoted 901/510/442/483
+ M_z  3.0e+07 (c  8.17) a  h66 SNR 5 : actual 563/230/117/66 | face-on-eq 860/491/426/441 | Bhagwat-quoted 56/32/28/29
+ M_z  3.0e+07 (c  8.17) c3 Z66 3sig  : actual 2325/949/496/316 | face-on-eq 3542/2029/1818/2103 | Bhagwat-quoted 231/132/118/137
+ M_z  3.0e+07 (c  8.17) q3 quad free : actual 9983/4060/2079/1213 | face-on-eq 15147/8638/7559/8067 | Bhagwat-quoted 986/562/492/525
+ M_z  1.0e+08 (c  8.68) a  h66 SNR 5 : actual 615/251/129/74 | face-on-eq 937/535/463/480 | Bhagwat-quoted 57/33/28/29
+ M_z  1.0e+08 (c  8.68) c3 Z66 3sig  : actual 2388/978/517/343 | face-on-eq 3637/2089/1886/2233 | Bhagwat-quoted 223/128/116/137
+ M_z  1.0e+08 (c  8.68) q3 quad free : actual 10824/4388/2222/1279 | face-on-eq 16348/9280/7993/8322 | Bhagwat-quoted 1002/569/490/510
