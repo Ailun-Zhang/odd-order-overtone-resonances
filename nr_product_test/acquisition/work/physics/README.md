@@ -1,7 +1,7 @@
 # Physics
 
-Remnant-frame preparation, constrained regressions, variants and injection controls. Fig. 4 · Eq. (7) · S12 · Fig. S2 · Table S11.
+Remnant-frame preparation, constrained regressions, variants and injection controls. Fig. 4 · Eq. (7) · S12 · Fig. S2 · Table S35.
 
 This directory includes `calibration.py`, `figure_phase.py`.
 
-From the release root, `python -B results.py nr` gives the result in seconds. The quoted equal-spin modulus ratios are 0.9897, 0.9874, 0.9987, 1.0132. Production parameters and related records appear in the [reproduction guide](../../../../REPRODUCING.md).
+From the release root, `python -B results.py nr` gives the result in seconds. The four equal-spin modulus ratios are about 0.990, 0.987, 0.999 and 1.013. Production parameters and related records appear in the [reproduction guide](../../../../REPRODUCING.md).

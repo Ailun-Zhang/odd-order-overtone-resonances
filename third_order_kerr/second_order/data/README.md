@@ -1,6 +1,6 @@
 # Data
 
-Independent second-order m=4 fields. Fig. 3 · S9, S11 · Tables S6–S7, S9–S10.
+Independent second-order m=4 fields. Fig. 3 · S9, S11 · Tables S23, S24, S30, S33.
 
 This directory includes `X_benchmarkcopy_m4_chi0.6921_b-90_N28_20_u02.json`, `X_g10_m4_n0_chi0.6921_b-50_N24_16.json`, `X_mixedcopy_m4_chi0.3000_b-50_N28_20_u02.json`.
 

@@ -16,14 +16,32 @@ import metric2d as MD
 from normalize_org import normalize
 
 
+def track(n, chi, guess, h0=0.005, hmin=1e-5):
+    """Leaver root of overtone n continued in spin with an adaptive step: a step is accepted only if w moves by less than
+    a few times the previous move (no branch jump); step 0.005 below 0.9, then <= 0.0005.  Fixed steps jumped to the
+    next overtone (0.05 at 0.95 for n=0; 0.005 at 0.99 for n=1 and at 0.995 for n=0)."""
+    if chi == 0:
+        return M.qnm(0.0, 2, 2, n, -2, guess)[0]
+    c, w = 0.0, M.qnm(0.0, 2, 2, n, -2, guess)[0]
+    dprev = None
+    while c < chi - 1e-15:
+        h = min(h0 if c < 0.9 else 0.0005, chi - c)
+        while True:
+            w1 = M.qnm(c + h, 2, 2, n, -2, w)[0]
+            d = abs(w1 - w) / h
+            if dprev is None or d < 3 * dprev + 0.5 or h < hmin:
+                break
+            h /= 2
+        c, w, dprev = c + h, w1, d
+    return w
+
+
 def compute(chi, nmax=0, steps=None):
     out = {}
     guesses = {0: 0.37367168441804 - 0.08896231568894j, 1: 0.34671099687916 - 0.27391487529123j}
     for n in range(nmax + 1):
-        w = guesses[n]
-        grid = np.linspace(0, chi, int(np.ceil(chi / 0.005)) + 1) if chi > 0 else [0.0]   # 0.05 jumped to n=1 at chi=0.95
-        for c in grid:
-            w, A, ls, b = M.qnm(c, 2, 2, n, -2, w)
+        w = track(n, chi, guesses[n])
+        w, A, ls, b = M.qnm(chi, 2, 2, n, -2, w)
         md = PA.Mode(chi, w)
         K4, K4p = normalize(md, chi)
         out[str(n)] = dict(w=[w.real, w.imag], A_m2=[complex(A).real, complex(A).imag], cU=[md.cU.real, md.cU.imag],

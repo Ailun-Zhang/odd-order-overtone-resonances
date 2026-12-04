@@ -1,6 +1,6 @@
 # Quadratic
 
-Above-critical contour correction for the 11c0 and 11c1 products. Eq. (6) · S8 · Tables S4–S5.
+Above-critical contour correction for the 11c0 and 11c1 products. Eq. (6) · S8 · Tables S21, S20.
 
 This directory includes `counterterms.wls`, `nollert.py`, `radial_fields.py`.
 

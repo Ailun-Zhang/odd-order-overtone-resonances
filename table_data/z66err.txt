@@ -1,0 +1,6 @@
+S31  Same-sign numerical variations
+Variation | Change
+Refinement of the third-order radial and angular resolution | 6e-10
+Two extrapolations of the source to the horizon | 2.2e-07
+Three solutions for h_{++} | 2e-08
+Change of the complex radial ray | 3.4e-07

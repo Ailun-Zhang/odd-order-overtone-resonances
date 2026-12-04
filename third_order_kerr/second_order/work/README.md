@@ -1,6 +1,6 @@
 # Work
 
-Independent second-order m=4 fields. Fig. 3 · S9, S11 · Tables S6–S7, S9–S10.
+Independent second-order m=4 fields. Fig. 3 · S9, S11 · Tables S23, S24, S30, S33.
 
 This directory includes `basis2d.py`, `cubic.py`, `example_eval.py`.
 

@@ -1,6 +1,6 @@
 # Quadratic
 
-Bondi contributions and contour continuations. Eq. (6) · S8 · Tables S4–S5.
+Bondi contributions and contour continuations. Eq. (6) · S8 · Tables S21, S20.
 
 This directory includes `counterterms.wls`, `cubic_disk.py`, `cubic_moments.py`.
 

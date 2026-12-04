@@ -6,34 +6,12 @@ Run commands from the repository root with the environment described in the READ
 |---|---|---|
 | Figs. 1–2 · S1–S4 | [spectrum](spectrum/) | `python -B results.py spectrum` | At spin 0.7 the dominant cubic is 0.04745 linewidths from the first overtone. |
 | Eq. (5) · S5–S7 · Figs. S1, S3 | [pair_and_models](pair_and_models/) | `python -B results.py models` | The odd cubic has a secular term. The scalar first-overtone pole supplies about 96–97% of the amplitude up to spin 0.9. |
-| Eq. (6) · S8 · Tables S4–S5 | [third_order_schwarzschild](third_order_schwarzschild/) | `python -B results.py schwarzschild` | The seven terms sum to 0.134972 + 0.017258i. The 15 time-domain fits give a median near 0.13432 + 0.01673i. |
-| Fig. 3 · S9, S11 · Tables S6–S7, S9–S10 | [third_order_kerr](third_order_kerr/) | `python -B -m couplings.kerr_couplings` | At spin 0.692085 the mixed coupling is 0.398327 + 0.089992i. |
-| S10 · Table S8 | [overtone_fits](overtone_fits/) | `python -B results.py fits` | At +3 initial masses the real frequency moves by −0.189%. The LISA two-mode threshold is 516. |
-| Fig. 4 · Eq. (7) · S12 · Fig. S2 · Table S11 | [nr_product_test](nr_product_test/) | `python -B results.py nr` | The quoted equal-spin modulus ratios are 0.9897, 0.9874, 0.9987, 1.0132. |
-| S13 · Tables S12–S13 | [lisa](lisa/) | `python -B results.py lisa` | For q ≤ 1.5 the seven rows include 1.64 and 24.83 harmonic detections per year for two heavy-seed models. |
+| Eq. (6) · S8 · Tables S21, S20 | [third_order_schwarzschild](third_order_schwarzschild/) | `python -B results.py schwarzschild` | The seven terms sum to 0.134972 + 0.017258i. The 15 time-domain fits give a median near 0.13432 + 0.01673i. |
+| Fig. 3 · S9, S11 · Tables S23, S24, S30, S33 | [third_order_kerr](third_order_kerr/) | `python -B -m couplings.kerr_couplings` | At spin 0.692085 the mixed coupling is 0.398327 + 0.089992i. |
+| S10 · Table S29 | [overtone_fits](overtone_fits/) | `python -B results.py fits` | At +3 initial masses the real frequency moves by −0.189%. The LISA two-mode threshold is 516. |
+| Fig. 4 · Eq. (7) · S12 · Fig. S2 · Table S35 | [nr_product_test](nr_product_test/) | `python -B results.py nr` | The four equal-spin modulus ratios are about 0.990, 0.987, 0.999 and 1.013. |
+| S13 · Tables S40, S41 | [lisa](lisa/) | `python -B results.py lisa` | For q ≤ 1.5 the seven rows include 1.64 and 24.83 harmonic detections per year for two heavy-seed models. |
 | Eq. (8) · S14 · Fig. S3 | [near_horizon](near_horizon/) | `python -B near_horizon/clock/p5_final.py` | The reflected leading coefficient has modulus at most 1.72 × 10⁻⁶. The subleading wave-zone term is open. |
-
-## Supplemental tables
-
-Commands beginning with paper_tables.py display the calculation records at their stored precision. A source-channel table can contain several controlled resolutions. For S4 the six selected channels include both above-critical contour corrections.
-
-| Table | Calculation | Command from release root | Expected |
-|---|---|---|---|
-| S1 | [Eikonal action and exact frequencies](spectrum/ladder/data/eikonal_comparison.csv) | `python -B results.py spectrum` | At spin 0.7, ell=2 gives d=0.04745. |
-| S2 | [Near-extremal detuning in units of 10⁻⁵](spectrum/ladder/data/zdm_mst.csv) | `python -B results.py spectrum` | At spin 0.99995, 10⁵d=0.614876. |
-| S3 | [Scalar frequency scans](pair_and_models/scalar_kerr/data/physical_response.csv) | `python -B results.py models` | The amplitude fraction starts at 0.9554. |
-| S4 | [Six Schwarzschild channels](third_order_schwarzschild/channels.csv) | `python -B paper_tables.py S4` | At the steeper admissible contour the 11c1 modulus ratio is 1.2438. |
-| S5 | [Bondi strain by source](third_order_schwarzschild/bondi/data/contributions.csv) | `python -B results.py schwarzschild` | Total 0.134972+0.017258i. |
-| S6 | [Mixed coupling and drive](couplings/mixed.csv) | `python -B -m couplings.kerr_couplings` | At spin 0.692085, z=0.3983+0.0900i. |
-| S7 | [Helicity contributions](third_order_kerr/helicity.csv) | `python -B paper_tables.py S7` | The weighted sum reproduces the full mixed coupling. |
-| S8 | [Isolated-drive Fisher thresholds](overtone_fits/calibration/work/plug_z_direct_mixed_final.txt) | `python -B results.py fits` | White noise gives 447 and LISA gives 516 for two modes. |
-| S9 | [Same-sign cubic coefficients](couplings/same_sign.csv) | `python -B paper_tables.py S9` | At spin 0.8578, |Z66|=0.028748. |
-| S10 | [Quadratic (4,4) couplings](couplings/second_order.csv) | `python -B paper_tables.py S10` | At zero spin R44_00=0.1531−0.0104i. |
-| S11 | [Regression coefficient and its uncertainty](nr_product_test/regression/figure_data/paper_table.csv) | `python -B results.py nr` | See the edition comparison below. |
-| S12 | [Detector thresholds on the redshifted mass grid](lisa/populations/data/s6_threshold_table.txt) | `python -B paper_tables.py S12` | The heading gives sky-median thresholds at inclinations 60 and 90 degrees. |
-| S13 | [Annual population rates for q ≤ 1.5](lisa/rates.csv) | `python -B results.py lisa` | Q3 with delays gives 1.64 detections and 0.38 cubic measurements per year. |
-
-The equal-spin ratios in manuscript Table S11 are 0.9897, 0.9874, 0.9987, 1.0132. The sensitivity test in S12, “Further overtone products,” gives 0.9969, 0.9973, 1.0001, 1.0161. The default Fig. 4 command uses the quoted table. Supply `--extended` to draw the separate sensitivity test.
 
 ## Optional full outputs
 
@@ -42,6 +20,68 @@ For the atlas counts and minimizing spins run `python -B spectrum/atlas.py check
 The 15-window Schwarzschild fit runs directly from the release. `python -B third_order_schwarzschild/evolution/rebuild.py primary` regenerates the full histories. The [evolution guide](third_order_schwarzschild/evolution/REGENERATING.md) lists the control sweeps and their checks.
 
 Optional first-party field grids, detailed scalar scans and fit-amplitude records are stored losslessly in per-study ZIP files. A repeated file within one study occupies one archive member. `intermediates.txt` maps every original public path to its member, size and SHA-256. Run `python -B intermediates.py --check` to verify all members or `python -B intermediates.py` to restore the original paths before running a production solver that reads them. The quick start, figures, table readouts, S2 evidence check and 15-window refit run in the compact checkout.
+
+## Numbered supplemental tables
+
+Use the command in the last column to display a numerical readout. For source-only entries the linked program or data file identifies the calculation.
+
+| Table | Quantity | Calculation record | Command |
+|---|---|---|---|
+| S1 | Synchronous angular spectrum | [extremal_angular.csv](spectrum/continued_fractions/data/extremal_angular.csv) | `python -B paper_tables.py S1` |
+| S2 | Two-family detuning | [qnm_200.csv](spectrum/continued_fractions/data/qnm_200.csv) | `python -B paper_tables.py S2` |
+| S3 | Even-order rung distances | [detuning_vs_spin.csv](spectrum/ladder/data/detuning_vs_spin.csv) | `python -B paper_tables.py S3` |
+| S4 | Cubic and quadratic targets | [qnm_220.csv](spectrum/continued_fractions/data/qnm_220.csv) | `python -B paper_tables.py S4` |
+| S5 | Supplementary exceptions | [selection_supplementary_finite.csv](spectrum/ladder/data/selection_supplementary_finite.csv) | `python -B paper_tables.py S5` |
+| S6 | Mixed-overtone distances | [qnm_220.csv](spectrum/continued_fractions/data/qnm_220.csv) | `python -B paper_tables.py S6` |
+| S7 | Photon-orbit estimate | [eikonal_comparison.csv](spectrum/ladder/data/eikonal_comparison.csv) | `python -B paper_tables.py S7` |
+| S8 | Near-extremal floors | [smooth_pole.py](spectrum/ladder/work/zdm/smooth_pole.py) | `python -B paper_tables.py S8` |
+| S9 | Channel reflection bounds | [matching_coefficients.csv](spectrum/continued_fractions/data/matching_coefficients.csv) | `python -B paper_tables.py S9` |
+| S10 | Smooth angular coefficient | [smooth_coefficients.csv](spectrum/ladder/data/smooth_coefficients.csv) | `python -B paper_tables.py S10` |
+| S11 | Near-extremal detuning | [zdm_mst.csv](spectrum/ladder/data/zdm_mst.csv) | `python -B paper_tables.py S11` |
+| S12 | Deep MST solution | [zdm_mst.csv](spectrum/ladder/data/zdm_mst.csv) | `python -B paper_tables.py S12` |
+| S13 | Template condition numbers | [multiple_overtone_basis.py](pair_and_models/pair/multiple_overtone_basis.py) | Indexed source |
+| S14 | Barrier detuning scan | [detuning_scan.csv](pair_and_models/barrier/data/detuning_scan.csv) | `python -B paper_tables.py S14` |
+| S15 | Scalar time-domain extraction | [observer_comparison.csv](pair_and_models/barrier/data/observer_comparison.csv) | `python -B paper_tables.py S15` |
+| S16 | Scalar Kerr pole fractions | [physical_response.csv](pair_and_models/scalar_kerr/data/physical_response.csv) | `python -B paper_tables.py S16` |
+| S17 | Laurent terms | [neighboring_poles.csv](pair_and_models/scalar_kerr/data/neighboring_poles.csv) | `python -B paper_tables.py S17` |
+| S18 | Photon-sphere parity | [eikonal_laws.py](pair_and_models/photon_sphere/work/eikonal_laws.py) | `python -B paper_tables.py S18` |
+| S19 | Schwarzschild validation | [cubic_same_sign_validation.csv](third_order_schwarzschild/radial/data/cubic_same_sign_validation.csv) | `python -B paper_tables.py S19` |
+| S20 | Bondi contributions | [contributions.csv](third_order_schwarzschild/bondi/data/contributions.csv) | `python -B paper_tables.py S20` |
+| S21 | Six Schwarzschild channels | [channels.csv](third_order_schwarzschild/channels.csv) | `python -B paper_tables.py S21` |
+| S22 | Off-cut Kerr benchmark | [strain_comparison.csv](third_order_kerr/benchmark/data/strain_comparison.csv) | `python -B paper_tables.py S22` |
+| S23 | Mixed Kerr coupling and drive | [mixed.csv](couplings/mixed.csv) | `python -B paper_tables.py S23` |
+| S24 | Helicity decomposition | [helicity.csv](third_order_kerr/helicity.csv) | `python -B paper_tables.py S24` |
+| S25 | Complex errors and resolution basis | [ladder.csv](third_order_kerr/resolution/ladder.csv) | `python -B paper_tables.py S25` |
+| S26 | Pole and background | [pole_table.py](third_order_kerr/pole_background/pole_table.py) | `python -B paper_tables.py S26` |
+| S27 | Overtone fit calibration | [plug_z_direct_mixed_final.txt](overtone_fits/calibration/work/plug_z_direct_mixed_final.txt) | `python -B paper_tables.py S27` |
+| S28 | Imaginary detuning | [pair_frequencies.csv](couplings/pair_frequencies.csv) | `python -B paper_tables.py S28` |
+| S29 | Frequency bias thresholds | [plug_z_direct_mixed_final.txt](overtone_fits/calibration/work/plug_z_direct_mixed_final.txt) | `python -B paper_tables.py S29` |
+| S30 | Same-sign cubic coupling | [same_sign.csv](couplings/same_sign.csv) | `python -B paper_tables.py S30` |
+| S31 | Same-sign numerical variations | [grid_variations.csv](third_order_kerr/same_sign/data/grid_variations.csv) | `python -B paper_tables.py S31` |
+| S32 | Single-overtone product | [same_sign.csv](couplings/same_sign.csv) | `python -B paper_tables.py S32` |
+| S33 | Quadratic fourth harmonic | [second_order.csv](couplings/second_order.csv) | `python -B paper_tables.py S33` |
+| S34 | Quadratic sixth harmonic | [second_order.csv](couplings/second_order.csv) | `python -B paper_tables.py S34` |
+| S35 | Cubic strain regression | [paper_table.csv](nr_product_test/regression/figure_data/paper_table.csv) | `python -B paper_tables.py S35` |
+| S36 | Start-time residuals | [residuals.csv](nr_product_test/residuals.csv) | `python -B paper_tables.py S36` |
+| S37 | Higher-overtone products | [same_sign.csv](couplings/same_sign.csv) | `python -B paper_tables.py S37` |
+| S38 | Extended strain regression | [final_table.csv](nr_product_test/regression/figure_data/final_table.csv) | `python -B paper_tables.py S38` |
+| S39 | Sixth-harmonic components | [components.csv](nr_product_test/components.csv) | `python -B paper_tables.py S39` |
+| S40 | LISA thresholds | [s6_threshold_table.txt](lisa/populations/data/s6_threshold_table.txt) | `python -B paper_tables.py S40` |
+| S41 | Population rates | [rates.csv](lisa/rates.csv) | `python -B paper_tables.py S41` |
+| S42 | Matched scalar residue | [matched_multidomain_l2m2.csv](pair_and_models/scalar_kerr/data/matched_multidomain_l2m2.csv) | `python -B paper_tables.py S42` |
+| S43 | Reflection scaling | [derivative_reflection.csv](near_horizon/overlaps/data/derivative_reflection.csv) | `python -B paper_tables.py S43` |
+
+## Kerr resolution, pole and throat checks
+
+From the checkout root run the following commands. The pole functional uses the standard exported source grids. The two throat continuation prescriptions use the same gravitational angular eigenvalue.
+
+```sh
+python -B third_order_kerr/resolution/check.py
+python -B third_order_kerr/pole_background/residue_functional.py
+python -B near_horizon/detuned_source/closed_form.py
+python -B near_horizon/detuned_source/continuation.py
+python -B near_horizon/detuned_source/profile_fit.py
+```
 
 ## Producer and output index
 
@@ -111,22 +151,22 @@ The producer links locate the equations, settings and independent checks. The co
 Run `python fetch_data.py --list` for the acquisition groups. Each download is checked against `external_inputs.csv` before installation. `python fetch_data.py sxs-0001 --check` checks existing files locally.
 
 * **CCE spin series.** Run `python fetch_data.py sxs-0001` (likewise for 0002–0007). This obtains the strain, all five Weyl scalars, sidecars and metadata at the archived radii and resolutions. The versioned ExtCCE records declare CC0-1.0. The fetcher also reads the rights from the selected record. The ExtCCE catalog documents the binary IDs and extraction conventions. [SXS ExtCCE documentation](https://data.black-holes.org/waveforms/extcce_catalog.html)
-* **Frame preparation.** Install the optional `sxs` and `scri` waveform packages with their dependencies. Run `python nr_product_test/prepare_frames.py 0001` to prepare the primary, lower-resolution and second-radius strains, then `python nr_product_test/regression/work/s11_lin66.py 0001`. Use the variants in the simulation registry for the full error estimate. To rebuild Table S11, prepare each primary and variant and run `python nr_product_test/regression/work/s12_final2.py`. Its central value is a componentwise median in the complex theory-normalized plane.
+* **Frame preparation.** Install the optional `sxs` and `scri` waveform packages with their dependencies. Run `python nr_product_test/prepare_frames.py 0001` to prepare the primary, lower-resolution and second-radius strains, then `python nr_product_test/regression/work/s11_lin66.py 0001`. Use the variants in the simulation registry for the full error estimate. To rebuild Table S35, prepare each primary and variant and run `python nr_product_test/regression/work/s12_final2.py`. Its central value is a componentwise median in the complex theory-normalized plane.
 * **0305.** Run `python fetch_data.py sxs-0305`. The GW150914.zip CCE members in the CaltechDATA record are CC0-1.0; the metadata and additional waveform products have their own versioned SXS records. Run `python nr_product_test/acquisition/work/acquisition/decode.py` followed by `python nr_product_test/acquisition/work/acquisition/superrest.py --help` for the available frame variants. The three variants can also be prepared together with `python nr_product_test/prepare_frames.py 0305`. The all-mode projection uses `python overtone_fits/calibration/work/s5_superrest_all_modes.py 6 R0267`. [CaltechDATA CCE release](https://data.caltech.edu/records/dg36q-8nm21)
 * **LISA.** Run `python fetch_data.py catalogs`. The public SISSA catalogs request citation of the model and catalog papers. No express redistribution license was located. For the comparable-mass rate row run `POPULATIONS_QNEAR=1.5 POPULATIONS_NOQBOOST=1 python lisa/populations/work/s6b_population.py external_data/catalogs/Q3d_K16.dat.bz2 Q3d_K16_Q15` in a POSIX shell. The stored sky and inclination grids are sufficient for the rate integral. [Catalog and citation instructions](https://people.sissa.it/~barausse/catalogs.html)
 * **Comparison curve.** Run `python fetch_data.py comparison`, then `python pair_and_models/pair/work/digitize/extract.py` before drawing Fig. 3. This identifies the vector paths in the cited PDF and checks their normalization against Table I. [Khera and Yang, version used in the Letter](https://arxiv.org/abs/2610.20547v1)
 * **Gravitational source algebra.** Run `python fetch_data.py quadratic` for the original MIT-licensed QuadraticQNM source files. A Wolfram Language kernel executes the optional symbolic reductions. The radial solvers can also read the first-party stored reduced coefficients. [Upstream source at the recorded revision](https://github.com/akuntz00/QuadraticQNM/tree/374d354ce276f49bcadec8c07dd657e5e6c54d54)
 * **Continued fractions.** Run `python spectrum/continued_fractions/work/solver/build.py` with GCC and libquadmath to build the precision kernels. On macOS select GNU GCC for the binary128 variant. The pure Python continued fractions and stored spectrum are sufficient for the quick start.
-* **Mixed Kerr strain (Table S6) and helicities (S7).** Run `python third_order_kerr/mixed/work/spin_table.py` to sum the stored native and jump solutions with their helicity multiplicities. To inspect the error estimate at high spin run `python third_order_kerr/mixed/work/hi_summary.py 0.8`. The latter prints both horizon fills and successive neutral-field resolutions.
-* **Same-sign Kerr strain (Table S9).** For spin 0.692085, run `CUBIC_WORKERS=1 python third_order_kerr/same_sign/work/run66.py 0.692085 -50 44 20 n6_m4_n0_chi0.6921_b-50_N28_20_u02 third_order_kerr/second_order/data`. The radial solve reads its stored cubic source. Expect Z66 about 0.0334905 − 0.0019453i. To regenerate the second-order metric on that grid, use `python third_order_kerr/second_order/work/m4solve.py 0.692085 -50 28 20 n6 1 0.02`. Full metric solves and refinements take minutes to hours.
-* **Quadratic pairs (Table S10).** Run `python third_order_kerr/same_sign/work/r44_1d.py 0.6864 -50 36 16` to compare both horizon fills. The fundamental pair gives 0.139869309 − 0.002777462i.
-* **Scalar pole fractions (Table S3).** Run `python pair_and_models/scalar_kerr/work/checks/verify.py`. This checks pole extraction and the physical-point reconstruction from the saved samples. The column `pole_fraction_amplitude` measures the pole modulus divided by the sum of the pole and regular-part moduli.
+* **Mixed Kerr strain (Table S23) and helicities (S7).** Run `python third_order_kerr/mixed/work/spin_table.py` to sum the stored native and jump solutions with their helicity multiplicities. To inspect the error estimate at high spin run `python third_order_kerr/mixed/work/hi_summary.py 0.8`. The latter prints both horizon fills and successive neutral-field resolutions.
+* **Same-sign Kerr strain (Table S30).** For spin 0.692085, run `CUBIC_WORKERS=1 python third_order_kerr/same_sign/work/run66.py 0.692085 -50 44 20 n6_m4_n0_chi0.6921_b-50_N28_20_u02 third_order_kerr/second_order/data`. The radial solve reads its stored cubic source. Expect Z66 about 0.0334905 − 0.0019453i. To regenerate the second-order metric on that grid, use `python third_order_kerr/second_order/work/m4solve.py 0.692085 -50 28 20 n6 1 0.02`. Full metric solves and refinements take minutes to hours.
+* **Quadratic pairs (Table S33).** Run `python third_order_kerr/same_sign/work/r44_1d.py 0.6864 -50 36 16` to compare both horizon fills. The fundamental pair gives 0.139869309 − 0.002777462i.
+* **Scalar pole fractions (Table S16).** Run `python pair_and_models/scalar_kerr/work/checks/verify.py`. This checks pole extraction and the physical-point reconstruction from the saved samples. The column `pole_fraction_amplitude` measures the pole modulus divided by the sum of the pole and regular-part moduli.
 * **S10 detector curves.** For the original time and frequency calibrations acquire `comparison` and `calibration` with the fetch script. Run `python spectrum/ladder/work/response/source_data.py` to construct the reference inputs, including the detector noise curves from their public archives. The SXS frame fits additionally need the prepared variants and `nr_product_test/acquisition/work/fit_0305.py`. The stored final Fisher readout runs offline.
 * **Time evolution.** Run `python third_order_schwarzschild/evolution/work/reproduce_primary.py` to refit the saved causal waveform. Its `--from-coefficients` option rebuilds the hierarchy. The full-size production calculations use substantially more time and memory than the quick checks.
 
 ## Numerical conventions
 
-The lateral average in the neutral Kerr sector includes both mirror contributions. At zero spin the mixed public value comes from the independent Schwarzschild calculation. Numerical coupling errors refer to distances in the complex plane. NR intervals describe a spread across fits. Table S11 additionally includes resolution, worldtube radius and the (7,6,2) variant.
+The lateral average in the neutral Kerr sector includes both mirror contributions. At zero spin the mixed public value comes from the independent Schwarzschild calculation. Numerical coupling errors refer to distances in the complex plane. NR intervals describe a spread across fits. Table S35 additionally includes resolution, worldtube radius and the (7,6,2) variant.
 
 The reflected leading clock coefficient and the fixed-radius cancellation do not settle the subleading integral in the wave zone. Its value and the fixed-Bondi-frame endpoint are open. See the matching, dilation and wave-zone calculations in near_horizon/.
 
@@ -141,5 +181,5 @@ Decimal MB are used throughout. Parent rows include their subfolders.
 | `spectrum/` | 8.99 | Continued-fraction tracks, angular data and interval refinements support both S2 checks and atlas regeneration. |
 | `spectrum/continued_fractions/` | 8.24 | The two search conventions use the original mode tracks, refinement records and independent radial checks. |
 | `spectrum/continued_fractions/data/` | 8.07 | Frequency tracks, validation nodes and all retained interval minima let readers check and reproduce the search. |
-| `third_order_kerr/` | 26.05 | The archived source grids and metric fields keep both cubic channels, their quadratic inputs and their error checks reproducible. |
+| `third_order_kerr/` | 10.60 | The channel records, resolution ladders, contour moments and spherical source samples support the published cubic and quadratic checks. |
 | `third_order_schwarzschild/` | 8.86 | Independent Bondi and time-domain calculations, fit inputs and lossless lower-order fields support the S8 cross-check. |

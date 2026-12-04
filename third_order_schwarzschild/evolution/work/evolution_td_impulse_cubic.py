@@ -3,7 +3,7 @@
 The nonlinear field starts at zero and the impulse jumps its velocity by
 -R/mass. Propagate freely thereafter. The known drive pole enters only the
 Laplace evaluation of the measured trace; reference amplitudes do not enter
-the fitting design or the blind held-out selection.
+the fitting design or the held-out selection.
 """
 
 import sys as _sys

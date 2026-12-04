@@ -1,6 +1,6 @@
 # Data
 
-Bondi contributions and contour continuations. Eq. (6) · S8 · Tables S4–S5.
+Bondi contributions and contour continuations. Eq. (6) · S8 · Tables S21, S20.
 
 This directory includes `bondi_parts_charges.csv`, `bondi_parts_checks.csv`, `bondi_parts_checks_alt.csv`.
 

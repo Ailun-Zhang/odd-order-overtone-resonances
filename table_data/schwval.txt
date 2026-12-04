@@ -1,0 +1,6 @@
+S19  Schwarzschild validation
+Quantity | This calculation | Comparison
+Quadratic (4,4) ratio | 0.153122626963-0.0104439110019i | 1.31561125532e-12
+(6,6) cubic strain | 0.0403443140262-0.00653401298012i | 0.040344314019-0.006534012981i
+Bondi charge |\omega_0|^2/(16\pi\gamma_0) | 0.0329949926879 | 
+Bondi charge 2\RE\omega_0/(16\pi\gamma_0) | 0.167126089311 |

@@ -12,7 +12,7 @@ The fixed coefficients and overtone correction are the ones used to produce
 the released NR table. Later measurements are available in kerr_couplings.
 The reference theory rotates the complex sample before the componentwise
 median. The returned 16th and 84th percentiles describe start time and
-overtone depth only. Table S11 also includes resolution, extraction radius
+overtone depth only. Table S35 also includes resolution, extraction radius
 and the change on adding a third (7,6) mode.
 """
 from dataclasses import dataclass

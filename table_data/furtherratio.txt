@@ -1,0 +1,3 @@
+S38  Extended strain regression
+Simulation | ExtCCE:0001 | ExtCCE:0002 | ExtCCE:0003 | ExtCCE:0004
+Ratio | 0.9969 | 0.9973 | 1.0001 | 1.0161

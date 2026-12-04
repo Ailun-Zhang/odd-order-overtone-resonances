@@ -1,6 +1,6 @@
 # Work
 
-Hyperboloidal time-domain check and impulse response. Eq. (6) · S8 · Tables S4–S5.
+Hyperboloidal time-domain check and impulse response. Eq. (6) · S8 · Tables S21, S20.
 
 This directory includes `causal_cascade_catalog.py`, `causal_cascade_cutcheck.py`, `causal_cascade_reduce.wls`.
 

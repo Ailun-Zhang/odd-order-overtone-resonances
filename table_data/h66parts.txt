@@ -1,0 +1,3 @@
+S39  Sixth-harmonic components
+& |h_{66}| | Quadratic | Cubic | Linear
+Magnitude | 2.1628858993 | 2.19432498755 | 1.15036915395 | 0.889641180537

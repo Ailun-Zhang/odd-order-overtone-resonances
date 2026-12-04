@@ -1,6 +1,6 @@
 # Resolvent
 
-Remaining overtone products. Eq. (6) · S8 · Tables S4–S5.
+Remaining overtone products. Eq. (6) · S8 · Tables S21, S20.
 
 This directory includes `cut_contour.py`, `multidomain.py`, `zerilli.py`.
 

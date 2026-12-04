@@ -1,6 +1,6 @@
 # Lisa
 
-Harmonic detection thresholds and population-weighted rates. S13 · Tables S12–S13.
+Harmonic detection thresholds and population-weighted rates. S13 · Tables S40, S41.
 
 From the repository root run
 

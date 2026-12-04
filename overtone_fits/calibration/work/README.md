@@ -1,6 +1,6 @@
 # Work
 
-0305 calibration, isolated frequency shifts and detector thresholds. Measured harmonics in the remnant superrest frame. S10 · Table S8.
+0305 calibration, isolated frequency shifts and detector thresholds. Measured harmonics in the remnant superrest frame. S10 · Table S29.
 
 This directory includes `common.py`, `mixing.py`, `plug_z.py`.
 

@@ -1,0 +1,7 @@
+# Resolution of the mixed Kerr coupling
+
+The adopted complex strain and its absolute error are in adopted.csv. Each row of ladder.csv identifies a neutral metric grid, the second-order fourth-harmonic grid, the curvature truncation, the cubic grid and horizon extrapolation. The mean of the two lateral solutions adds half the lip difference to the native solution. UBU and UBB count both orderings. At zero spin the adopted value is the radial Green-function strain on Schwarzschild. The independent decomposition into Bondi contributions has its own resolution.
+
+Run `python -B third_order_kerr/resolution/check.py` from the release root. It reads the complex channels, reconstructs every ladder value, and checks the adopted values at the precision of the coupling table. No metric arrays are needed. Assigned errors are complex distances, estimated from resolution, truncation and the horizon fills.
+
+The zero-spin Bondi summands are in records/spin0_bondi.json. differences.csv gives the absolute complex change between adjacent settings with the other listed parameters held fixed. Run `python -B third_order_kerr/resolution/accuracy.py --spin 0.99` to repeat this comparison. horizon_scan.csv gives the source-extrapolation tests. Where only the numerical summary survives, it identifies that evidence explicitly. The high-spin least-squares field solves require the full metric arrays. The postprocessing and error comparisons run directly from the JSONs.

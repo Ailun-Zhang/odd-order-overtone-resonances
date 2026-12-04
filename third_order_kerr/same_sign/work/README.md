@@ -1,6 +1,6 @@
 # Work
 
-Same-sign and overtone cubic coefficients. Second-order coefficients and parent normalization. Fig. 3 · S9, S11 · Tables S6–S7, S9–S10.
+Same-sign and overtone cubic coefficients. Second-order coefficients and parent normalization. Fig. 3 · S9, S11 · Tables S23, S24, S30, S33.
 
 This directory includes `basis2d.py`, `check_h2.py`, `compare_helicities.py`.
 

@@ -1,6 +1,6 @@
 # Data
 
-Remaining overtone products. Eq. (6) · S8 · Tables S4–S5.
+Remaining overtone products. Eq. (6) · S8 · Tables S21, S20.
 
 This directory includes `fields_01c1.csv`, `fields_11c0.csv`, `fields_11c1.csv`.
 

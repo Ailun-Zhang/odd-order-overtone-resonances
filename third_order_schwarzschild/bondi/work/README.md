@@ -1,6 +1,6 @@
 # Work
 
-Bondi contributions and contour continuations. Eq. (6) · S8 · Tables S4–S5.
+Bondi contributions and contour continuations. Eq. (6) · S8 · Tables S21, S20.
 
 This directory includes `assemble_results.py`, `check_conventions.wl`, `check_identities.wl`.
 

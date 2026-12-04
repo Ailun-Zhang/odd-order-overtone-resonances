@@ -1,6 +1,6 @@
 # Data
 
-Off-cut benchmark with a conjugated overtone. Fig. 3 · S9, S11 · Tables S6–S7, S9–S10.
+Off-cut benchmark with a conjugated overtone. Fig. 3 · S9, S11 · Tables S23, S24, S30, S33.
 
 This directory includes `X_n6_m4_n0_chi0.0000_b-50_N24_10.json`, `X_n6_m4_n0_chi0.0000_b-50_N24_10_u02.json`, `X_n6_m4_n0_chi0.0000_b-60_N24_10_u02.json`.
 

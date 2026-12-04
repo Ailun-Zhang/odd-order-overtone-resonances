@@ -9,7 +9,7 @@ import matplotlib as mpl
 
 WIDTH = {"aps1": 3.375, "aps2": 7.0, "jhep": 5.95, "jhep_half": 2.9}
 
-# Colour-blind-safe palette (Okabe-Ito), ordered for common use.
+# Accessible colour palette (Okabe-Ito), ordered for common use.
 PALETTE = {
     "blue": "#0072B2", "vermillion": "#D55E00", "green": "#009E73",
     "purple": "#CC79A7", "orange": "#E69F00", "sky": "#56B4E9",

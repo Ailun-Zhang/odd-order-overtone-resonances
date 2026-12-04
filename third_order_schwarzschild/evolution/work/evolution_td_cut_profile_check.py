@@ -1,4 +1,4 @@
-"""Check blind impulse PVs against radial propagation of each measured horizon value.
+"""Check impulse PVs against radial propagation of each measured horizon value.
 
 The radial characteristic equation is used only after the waveform models
 and their selection are fixed. No nonlinear frequency-domain solution is read.

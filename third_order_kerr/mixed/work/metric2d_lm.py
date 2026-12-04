@@ -17,7 +17,7 @@ import metric2d as MD
 
 
 def build_lm(chi, beta, W, m, pairs, Nt, Nth, Mt, Mth, ucut=0.08, nmode=0, workers=int(os.environ.get('MIXED_WORKERS', '8')),
-             q=(2, 2, 2, 2, 2, 2), cset="n6", ww=1.0, res=None):
+             q=(2, 2, 2, 2, 2, 2), cset="n6", ww=1.0, res=None, weyl=True):
     comps, spin, ph = MD.compset(cset)
     nc = len(comps)
     bs = B2.Basis(chi, beta, W, m, Nt, Nth, q, spin=spin, ph=ph)
@@ -31,15 +31,16 @@ def build_lm(chi, beta, W, m, pairs, Nt, Nth, Mt, Mth, ucut=0.08, nmode=0, worke
     rcol = bs.r_of_t(tcol)
     t0 = time.time()
     if res is None:
-        jobs = [(chi, nmode, r0, th0, W, m, pairs, cset, True) for r0 in rcol for th0 in thcol]
+        jobs = [(chi, nmode, r0, th0, W, m, pairs, cset, weyl) for r0 in rcol for th0 in thcol]
         os.environ.update(OPENBLAS_NUM_THREADS='1', OMP_NUM_THREADS='1', MKL_NUM_THREADS='1')
         with ProcessPoolExecutor(workers, mp_context=__import__('multiprocessing').get_context('spawn')) as ex:  # spawn on every OS (Linux fork would inherit the parent's BLAS threads)
             res = list(ex.map(MD.node_work, jobs, chunksize=2))
     tnode = time.time() - t0
     CI = np.array([x[0] for x in res]).reshape(Mt, Mth, 6, nc, 10)
     S = np.array([x[1] for x in res]).reshape(Mt, Mth, len(pairs), 10)
-    C4 = np.array([x[2] for x in res]).reshape(Mt, Mth, 6, nc)
-    C4b = np.array([x[3] for x in res]).reshape(Mt, Mth, 6, nc)
+    if weyl:
+        C4 = np.array([x[2] for x in res]).reshape(Mt, Mth, 6, nc)
+        C4b = np.array([x[3] for x in res]).reshape(Mt, Mth, 6, nc)
     fr = np.zeros((nc, Mt, Nt, 3), complex)
     for a, r0 in enumerate(rcol):
         rj = J.Jet.var(r0, 0, 2)
@@ -50,17 +51,19 @@ def build_lm(chi, beta, W, m, pairs, Nt, Nth, Mt, Mth, ucut=0.08, nmode=0, worke
         tj = J.Jet.var(th0, 1, 2)
         for k in range(nc):
             gth[k, b_] = B2.univariate_coeffs(bs.angular_jets(k, tj), 1)
-    nE, n4 = Mt * Mth * 10, Mt * Mth
+    nE, n4 = Mt * Mth * 10, (Mt * Mth if weyl else 0)
     ncol = nc * Nt * Nth
     AT = np.zeros((ncol, nE + 2 * n4), complex)
     ATE = AT[:, :nE].reshape(nc, Nt, Nth, Mt, Mth, 10)
-    AT4 = AT[:, nE:nE + n4].reshape(nc, Nt, Nth, Mt, Mth)
-    AT4b = AT[:, nE + n4:].reshape(nc, Nt, Nth, Mt, Mth)
+    if weyl:
+        AT4 = AT[:, nE:nE + n4].reshape(nc, Nt, Nth, Mt, Mth)
+        AT4b = AT[:, nE + n4:].reshape(nc, Nt, Nth, Mt, Mth)
     for a in range(Mt):
         for d, (p, qq) in enumerate(OC.MONO):
             ATE[:, :, :, a] += np.einsum('bkI,ki,kbj->kijbI', CI[a, :, d], fr[:, a, :, p], gth[:, :, :, qq])
-            AT4[:, :, :, a] += ww * np.einsum('bk,ki,kbj->kijb', C4[a, :, d], fr[:, a, :, p], gth[:, :, :, qq])
-            AT4b[:, :, :, a] += ww * np.einsum('bk,ki,kbj->kijb', C4b[a, :, d], fr[:, a, :, p], gth[:, :, :, qq])
+            if weyl:
+                AT4[:, :, :, a] += ww * np.einsum('bk,ki,kbj->kijb', C4[a, :, d], fr[:, a, :, p], gth[:, :, :, qq])
+                AT4b[:, :, :, a] += ww * np.einsum('bk,ki,kbj->kijb', C4b[a, :, d], fr[:, a, :, p], gth[:, :, :, qq])
     Bm = S.transpose(0, 1, 3, 2).reshape(nE, len(pairs))
     info = dict(tc=tc, tnode=tnode, tcol=tcol, thcol=thcol, rcol=rcol, nE=nE, n4=n4)
     return bs, AT, Bm, info

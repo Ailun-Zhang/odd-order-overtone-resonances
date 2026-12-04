@@ -1,15 +1,260 @@
 {
-  "S1": "spectrum/ladder/data/eikonal_comparison.csv",
-  "S2": "spectrum/ladder/data/zdm_mst.csv",
-  "S3": "pair_and_models/scalar_kerr/data/physical_response.csv",
-  "S4": "third_order_schwarzschild/channels.csv",
-  "S5": "third_order_schwarzschild/bondi/data/contributions.csv",
-  "S6": "couplings/mixed.csv",
-  "S7": "third_order_kerr/helicity.csv",
-  "S8": "overtone_fits/calibration/work/plug_z_direct_mixed_final.txt",
-  "S9": "couplings/same_sign.csv",
-  "S10": "couplings/second_order.csv",
-  "S11": "nr_product_test/regression/figure_data/paper_table.csv",
-  "S12": "lisa/populations/data/s6_threshold_table.txt",
-  "S13": "lisa/rates.csv"
+  "S1": {
+    "label": "sync",
+    "title": "Synchronous angular spectrum",
+    "record": "spectrum/continued_fractions/data/extremal_angular.csv",
+    "readout": "table_data/sync.txt"
+  },
+  "S2": {
+    "label": "twofam",
+    "title": "Two-family detuning",
+    "record": "spectrum/continued_fractions/data/qnm_200.csv",
+    "readout": "table_data/twofam.txt"
+  },
+  "S3": {
+    "label": "even",
+    "title": "Even-order rung distances",
+    "record": "spectrum/ladder/data/detuning_vs_spin.csv",
+    "readout": "table_data/even.txt"
+  },
+  "S4": {
+    "label": "chan",
+    "title": "Cubic and quadratic targets",
+    "record": "spectrum/continued_fractions/data/qnm_220.csv",
+    "readout": "table_data/chan.txt"
+  },
+  "S5": {
+    "label": "scope",
+    "title": "Supplementary exceptions",
+    "record": "spectrum/ladder/data/selection_supplementary_finite.csv",
+    "readout": "table_data/scope.txt"
+  },
+  "S6": {
+    "label": "cubch",
+    "title": "Mixed-overtone distances",
+    "record": "spectrum/continued_fractions/data/qnm_220.csv",
+    "readout": "table_data/cubch.txt"
+  },
+  "S7": {
+    "label": "eik",
+    "title": "Photon-orbit estimate",
+    "record": "spectrum/ladder/data/eikonal_comparison.csv",
+    "readout": "table_data/eik.txt"
+  },
+  "S8": {
+    "label": "floor",
+    "title": "Near-extremal floors",
+    "record": "spectrum/ladder/work/zdm/smooth_pole.py",
+    "readout": "table_data/floor.txt"
+  },
+  "S9": {
+    "label": "floorch",
+    "title": "Channel reflection bounds",
+    "record": "spectrum/continued_fractions/data/matching_coefficients.csv",
+    "readout": "table_data/floorch.txt"
+  },
+  "S10": {
+    "label": "H",
+    "title": "Smooth angular coefficient",
+    "record": "spectrum/ladder/data/smooth_coefficients.csv",
+    "readout": "table_data/H.txt"
+  },
+  "S11": {
+    "label": "nhek",
+    "title": "Near-extremal detuning",
+    "record": "spectrum/ladder/data/zdm_mst.csv",
+    "readout": "table_data/nhek.txt"
+  },
+  "S12": {
+    "label": "mst",
+    "title": "Deep MST solution",
+    "record": "spectrum/ladder/data/zdm_mst.csv",
+    "readout": "table_data/mst.txt"
+  },
+  "S13": {
+    "label": "cond",
+    "title": "Template condition numbers",
+    "record": "pair_and_models/pair/multiple_overtone_basis.py",
+    "readout": null
+  },
+  "S14": {
+    "label": "ptscan",
+    "title": "Barrier detuning scan",
+    "record": "pair_and_models/barrier/data/detuning_scan.csv",
+    "readout": "table_data/ptscan.txt"
+  },
+  "S15": {
+    "label": "ptschw",
+    "title": "Scalar time-domain extraction",
+    "record": "pair_and_models/barrier/data/observer_comparison.csv",
+    "readout": "table_data/ptschw.txt"
+  },
+  "S16": {
+    "label": "scan",
+    "title": "Scalar Kerr pole fractions",
+    "record": "pair_and_models/scalar_kerr/data/physical_response.csv",
+    "readout": "table_data/scan.txt"
+  },
+  "S17": {
+    "label": "laurent",
+    "title": "Laurent terms",
+    "record": "pair_and_models/scalar_kerr/data/neighboring_poles.csv",
+    "readout": "table_data/laurent.txt"
+  },
+  "S18": {
+    "label": "rhoc",
+    "title": "Photon-sphere parity",
+    "record": "pair_and_models/photon_sphere/work/eikonal_laws.py",
+    "readout": "table_data/rhoc.txt"
+  },
+  "S19": {
+    "label": "schwval",
+    "title": "Schwarzschild validation",
+    "record": "third_order_schwarzschild/radial/data/cubic_same_sign_validation.csv",
+    "readout": "table_data/schwval.txt"
+  },
+  "S20": {
+    "label": "contrib",
+    "title": "Bondi contributions",
+    "record": "third_order_schwarzschild/bondi/data/contributions.csv",
+    "readout": "table_data/contrib.txt"
+  },
+  "S21": {
+    "label": "channels",
+    "title": "Six Schwarzschild channels",
+    "record": "third_order_schwarzschild/channels.csv",
+    "readout": "table_data/channels.txt"
+  },
+  "S22": {
+    "label": "kerrval",
+    "title": "Off-cut Kerr benchmark",
+    "record": "third_order_kerr/benchmark/data/strain_comparison.csv",
+    "readout": "table_data/kerrval.txt"
+  },
+  "S23": {
+    "label": "kerrz",
+    "title": "Mixed Kerr coupling and drive",
+    "record": "couplings/mixed.csv",
+    "readout": "table_data/kerrz.txt"
+  },
+  "S24": {
+    "label": "kerrchannels",
+    "title": "Helicity decomposition",
+    "record": "third_order_kerr/helicity.csv",
+    "readout": "table_data/kerrchannels.txt"
+  },
+  "S25": {
+    "label": "kerracc",
+    "title": "Complex errors and resolution basis",
+    "record": "third_order_kerr/resolution/ladder.csv",
+    "readout": "table_data/kerracc.txt"
+  },
+  "S26": {
+    "label": "pole",
+    "title": "Pole and background",
+    "record": "third_order_kerr/pole_background/pole_table.py",
+    "readout": "table_data/pole.txt"
+  },
+  "S27": {
+    "label": "calib",
+    "title": "Overtone fit calibration",
+    "record": "overtone_fits/calibration/work/plug_z_direct_mixed_final.txt",
+    "readout": "table_data/calib.txt"
+  },
+  "S28": {
+    "label": "imdelta",
+    "title": "Imaginary detuning",
+    "record": "couplings/pair_frequencies.csv",
+    "readout": "table_data/imdelta.txt"
+  },
+  "S29": {
+    "label": "frequency",
+    "title": "Frequency bias thresholds",
+    "record": "overtone_fits/calibration/work/plug_z_direct_mixed_final.txt",
+    "readout": "table_data/frequency.txt"
+  },
+  "S30": {
+    "label": "z66",
+    "title": "Same-sign cubic coupling",
+    "record": "couplings/same_sign.csv",
+    "readout": "table_data/z66.txt"
+  },
+  "S31": {
+    "label": "z66err",
+    "title": "Same-sign numerical variations",
+    "record": "third_order_kerr/same_sign/data/grid_variations.csv",
+    "readout": "table_data/z66err.txt"
+  },
+  "S32": {
+    "label": "ovprod",
+    "title": "Single-overtone product",
+    "record": "couplings/same_sign.csv",
+    "readout": "table_data/ovprod.txt"
+  },
+  "S33": {
+    "label": "r44",
+    "title": "Quadratic fourth harmonic",
+    "record": "couplings/second_order.csv",
+    "readout": "table_data/r44.txt"
+  },
+  "S34": {
+    "label": "r66",
+    "title": "Quadratic sixth harmonic",
+    "record": "couplings/second_order.csv",
+    "readout": "table_data/r66.txt"
+  },
+  "S35": {
+    "label": "nr",
+    "title": "Cubic strain regression",
+    "record": "nr_product_test/regression/figure_data/paper_table.csv",
+    "readout": "table_data/nr.txt"
+  },
+  "S36": {
+    "label": "resid",
+    "title": "Start-time residuals",
+    "record": "nr_product_test/residuals.csv",
+    "readout": "table_data/resid.txt"
+  },
+  "S37": {
+    "label": "further",
+    "title": "Higher-overtone products",
+    "record": "couplings/same_sign.csv",
+    "readout": "table_data/further.txt"
+  },
+  "S38": {
+    "label": "furtherratio",
+    "title": "Extended strain regression",
+    "record": "nr_product_test/regression/figure_data/final_table.csv",
+    "readout": "table_data/furtherratio.txt"
+  },
+  "S39": {
+    "label": "h66parts",
+    "title": "Sixth-harmonic components",
+    "record": "nr_product_test/components.csv",
+    "readout": "table_data/h66parts.txt"
+  },
+  "S40": {
+    "label": "lisa66",
+    "title": "LISA thresholds",
+    "record": "lisa/populations/data/s6_threshold_table.txt",
+    "readout": "table_data/lisa66.txt"
+  },
+  "S41": {
+    "label": "lisarates",
+    "title": "Population rates",
+    "record": "lisa/rates.csv",
+    "readout": "table_data/lisarates.txt"
+  },
+  "S42": {
+    "label": "matched",
+    "title": "Matched scalar residue",
+    "record": "pair_and_models/scalar_kerr/data/matched_multidomain_l2m2.csv",
+    "readout": "table_data/matched.txt"
+  },
+  "S43": {
+    "label": "linear",
+    "title": "Reflection scaling",
+    "record": "near_horizon/overlaps/data/derivative_reflection.csv",
+    "readout": "table_data/linear.txt"
+  }
 }

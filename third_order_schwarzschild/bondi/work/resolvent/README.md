@@ -1,6 +1,6 @@
 # Resolvent
 
-Bondi contributions and contour continuations. Eq. (6) · S8 · Tables S4–S5.
+Bondi contributions and contour continuations. Eq. (6) · S8 · Tables S21, S20.
 
 This directory includes `cut_contour.py`, `master_shift.py`, `multidomain.py`.
 

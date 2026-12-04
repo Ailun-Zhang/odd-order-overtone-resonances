@@ -1,6 +1,6 @@
 # Data
 
-Tensor source, quadratic and same-sign controls, frozen pole. Eq. (6) · S8 · Tables S4–S5.
+Tensor source, quadratic and same-sign controls, frozen pole. Eq. (6) · S8 · Tables S21, S20.
 
 This directory includes `coupled_equation_checks.csv`, `cubic_same_sign_validation.csv`, `frequency_scan.csv`.
 

@@ -1,6 +1,6 @@
 # Volume
 
-One first-overtone leg. Eq. (6) · S8 · Tables S4–S5.
+One first-overtone leg. Eq. (6) · S8 · Tables S21, S20.
 
 This directory includes `sample.py`, `split_source.py`.
 

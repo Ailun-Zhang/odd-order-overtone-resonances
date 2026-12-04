@@ -1,6 +1,6 @@
 # Third order kerr
 
-Second-order metrics and the mixed and same-sign third-order strain. Fig. 3 · S9, S11 · Tables S6–S7, S9–S10.
+Second-order metrics and the mixed and same-sign third-order strain. Fig. 3 · S9, S11 · Tables S23, S24, S30, S33.
 
 From the repository root run
 

@@ -1,4 +1,4 @@
-'Independent checks on asymptotic fitting, the tidal control and necessary\n(wt=1) neutral surface-charge conditions. Scripts use no r44 numerical input.'
+'Independent checks on asymptotic fitting, the tidal control and necessary\n(wt=1) neutral surface-charge conditions.'
 
 import sys as _sys
 from pathlib import Path as _Path

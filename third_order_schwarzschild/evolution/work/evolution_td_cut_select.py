@@ -1,4 +1,4 @@
-"""Select blind, real-waveform neutral endpoints by joint fit accuracy.
+"""Select real-waveform neutral endpoints by joint fit accuracy.
 
 Only the real retarded impulse fit table and zero-data (4,4) endpoint
 summary are read. Rows identified by N are alternatives, not a convergence

@@ -1,6 +1,6 @@
 # Quadratic
 
-Helicity decomposition and branch-cut prescription. Eq. (6) · S8 · Tables S4–S5.
+Helicity decomposition and branch-cut prescription. Eq. (6) · S8 · Tables S21, S20.
 
 This directory includes `counterterms.wls`, `nollert.py`, `radial_fields.py`.
 

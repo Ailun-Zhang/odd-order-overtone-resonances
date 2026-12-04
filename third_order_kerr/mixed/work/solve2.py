@@ -28,8 +28,18 @@ def main():
         pairs = [("U+", "U+"), ("U+", "B+"), ("B+", "B+")]
     Mt, Mth = int(1.4 * Nt), Nth + 3
     t0 = time.time()
-    bs, A, Bm, info = MD.build(chi, beta, W, m, pairs, Nt, Nth, Mt, Mth, q=(q,) * 10, cset=cset, nmode=n3, ucut=float(__import__("os").environ.get("MIXED_UCUT2", "0.08")))
-    X, res, rank = MD.solve(A, Bm)
+    os_ = __import__("os")
+    if Nt * Nth >= int(os_.environ.get("MIXED_LM_MIN4", "1500")) or os_.environ.get("MIXED_LSDRIVER", "gelsy") != "gelsy":
+        import metric2d_lm as ML   # same LS problem, low-memory assembly/solve (no Weyl rows here)
+        bs, AT, Bm, info = ML.build_lm(chi, beta, W, m, pairs, Nt, Nth, Mt, Mth, q=(q,) * 10, cset=cset, nmode=n3,
+                                       ucut=float(os_.environ.get("MIXED_UCUT2", "0.08")), weyl=False)
+        ncolA = AT.shape[0]
+        X, res, eres, rank = ML.solve_lm(AT, Bm, info["nE"])
+        del AT
+        A = np.empty((0, ncolA))   # only its column count is used below
+    else:
+        bs, A, Bm, info = MD.build(chi, beta, W, m, pairs, Nt, Nth, Mt, Mth, q=(q,) * 10, cset=cset, nmode=n3, ucut=float(__import__("os").environ.get("MIXED_UCUT2", "0.08")))
+        X, res, rank = MD.solve(A, Bm)
     tag = "%s_%s_n%d_chi%.4f_b%d_N%d_%d%s" % (cset, sector, n3, chi, int(beta), Nt, Nth, __import__("os").environ.get("MIXED_TAG2", ""))
     np.save(MD.DATA / ("X_%s.npy" % tag), X)
     meta = dict(chi=chi, sector=sector, n3=n3, beta=beta, W=[W.real, W.imag], m=m, Nt=Nt, Nth=Nth, q=[q] * bs.nc,

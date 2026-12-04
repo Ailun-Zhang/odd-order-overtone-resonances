@@ -1,6 +1,6 @@
 # Third order schwarzschild
 
-Regge-Wheeler-Zerilli fields, Bondi extraction and time evolution. Eq. (6) · S8 · Tables S4–S5.
+Regge-Wheeler-Zerilli fields, Bondi extraction and time evolution. Eq. (6) · S8 · Tables S21, S20.
 
 From the repository root run
 

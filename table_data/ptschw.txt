@@ -1,0 +1,4 @@
+S15  Scalar time-domain extraction
+Vertex | Observer 1 | Observer 2 | Horizon | Null infinity
+Localized | 0.0848387513329 | 0.571365492227 | 0.0312639415616 | 0.707840423685
+Derivative | 0.27422232009 | 0.203724337384 | --- | ---

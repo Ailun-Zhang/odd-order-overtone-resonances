@@ -30,17 +30,32 @@ R29_RULEA_CHI0 = (0.0141677829 - 0.0050776410j) + (0.0475882746 + 0.0098836095j)
 EXTRA_ERR = os.path.join(D, "z00c0_errors.json")   # later spins: {"0.8": 3e-4, "ruleA_0.8": 2e-4, ...}
 
 
+def track(n, chi, h0=0.005, hmin=1e-5):
+    """Leaver root of overtone n continued in spin with an adaptive step: a step is accepted only if w moves by less than
+    a few times the previous move (no branch jump); step 0.005 below 0.9, then <= 0.0005. (0.99 n=1 jumped to n=2 with 0.005.)"""
+    if chi == 0:
+        return M.qnm(0.0, 2, 2, n, -2, GUESS[n])[0]
+    c, w = 0.0, M.qnm(0.0, 2, 2, n, -2, GUESS[n])[0]
+    dprev = None
+    while c < chi - 1e-15:
+        h = min(h0 if c < 0.9 else 0.0005, chi - c)
+        while True:
+            w1 = M.qnm(c + h, 2, 2, n, -2, w)[0]
+            d = abs(w1 - w) / h
+            if dprev is None or d < 3 * dprev + 0.5 or h < hmin:
+                break
+            h /= 2
+        c, w, dprev = c + h, w1, d
+    return w
+
+
 def qnm_pair(chi):
     cache = json.load(open(QFILE)) if os.path.exists(QFILE) else {}
     key = "%.6f" % chi
     if key not in cache:
         res = {}
         for n in (0, 1):
-            w = GUESS[n]
-            grid = np.linspace(0, chi, int(np.ceil(chi / 0.005)) + 1) if chi > 0 else [0.0]
-            for c in grid:
-                w, A, ls, b = M.qnm(c, 2, 2, n, -2, w)
-            res[str(n)] = [w.real, w.imag]
+            res[str(n)] = [z.real for z in [track(n, chi)]] + [track(n, chi).imag]
         cache[key] = res
         json.dump(cache, open(QFILE, "w"), indent=1)
     return complex(*cache[key]["0"]), complex(*cache[key]["1"])

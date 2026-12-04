@@ -1,6 +1,6 @@
 # Work
 
-Off-cut benchmark with a conjugated overtone. Fig. 3 · S9, S11 · Tables S6–S7, S9–S10.
+Off-cut benchmark with a conjugated overtone. Fig. 3 · S9, S11 · Tables S23, S24, S30, S33.
 
 This directory includes `basis2d.py`, `check_h2.py`, `cmp1d.py`.
 

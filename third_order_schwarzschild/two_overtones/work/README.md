@@ -1,6 +1,6 @@
 # Work
 
-Remaining overtone products. Eq. (6) · S8 · Tables S4–S5.
+Remaining overtone products. Eq. (6) · S8 · Tables S21, S20.
 
 This directory includes `check_fields.py`, `compute_channel.py`, `coupled_metric.py`.
 

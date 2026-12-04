@@ -1,0 +1,7 @@
+S29  Frequency bias thresholds
+Noise | 221 only | 220+221 | 220--224
+White | 224 | 447 | 7561
+O5 | 242 | 486 | 8593
+ET-D | 246 | 493 | 8735
+CE | 237 | 475 | 8342
+LISA | 257 | 516 | 9300

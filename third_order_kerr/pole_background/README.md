@@ -1,0 +1,7 @@
+# Pole and background
+
+Run `python -B third_order_kerr/pole_background/pole_table.py` for the first-overtone pole, regular background and normalized residue ratio of the frequency-domain definition of Z in Sec. S9. The radial operator varies in frequency. Its angular projection and strain normalization are held at the cubic drive. The recorded contour moment uses the native cubic source. The small lip correction belongs to the adopted on-shell coupling.
+
+Run `python -B third_order_kerr/pole_background/residue_functional.py` to apply the bilinear adjoint at the two quasinormal frequencies to every standard exported source. The bordered radial and angular systems use 46-digit arithmetic with iterative refinement. The output compares the complex residues with the contour calculation. Low-spin contours without an exported source still contribute to the pole table.
+
+The full contour and source-export programs, third_pole.py and export_g2.py, are in ../mixed/work. They need the parent normalization JSON, both second-order metric coefficient arrays and their grid metadata, the frequencies and horizon-fill parameters of the selected resolution. For a matching field dataset run `python -B third_pole.py CHI NT3 NTH3 ELL_MAX NEUTRAL_TAG HARMONIC_TAG` in that directory; export_g2.py takes the same arguments plus an output directory and an optional suffix. The stage creates the source from the metric fields before solving the frequency-dependent equation. The compact JSON files alone specify its output and convergence checks.

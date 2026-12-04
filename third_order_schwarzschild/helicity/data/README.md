@@ -1,6 +1,6 @@
 # Data
 
-Helicity decomposition and branch-cut prescription. Eq. (6) · S8 · Tables S4–S5.
+Helicity decomposition and branch-cut prescription. Eq. (6) · S8 · Tables S21, S20.
 
 This directory includes `chiral_00c0.json`, `chiral_00c1.json`, `chiral_01c0.json`.
 

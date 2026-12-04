@@ -1,6 +1,6 @@
 # Work
 
-Kerr neutral field, mean of lateral limits and helicity sum. Fig. 3 · S9, S11 · Tables S6–S7, S9–S10.
+Kerr neutral field, mean of lateral limits and helicity sum. Fig. 3 · S9, S11 · Tables S23, S24, S30, S33.
 
 This directory includes `assemble.py`, `basis2d.py`, `bondi_witness.py`.
 

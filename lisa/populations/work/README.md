@@ -1,6 +1,6 @@
 # Work
 
-Joint fits, inclinations, direct coupling and population limits. LISA harmonic thresholds and seven population models. S13 · Tables S12–S13.
+Joint fits, inclinations, direct coupling and population limits. LISA harmonic thresholds and seven population models. S13 · Tables S40, S41.
 
 This directory includes `family.py`, `lisa_response.py`, `s2a_h22_grid.py`.
 

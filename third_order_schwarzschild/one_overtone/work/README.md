@@ -1,6 +1,6 @@
 # Work
 
-One first-overtone leg. Eq. (6) · S8 · Tables S4–S5.
+One first-overtone leg. Eq. (6) · S8 · Tables S21, S20.
 
 This directory includes `check_fields.py`, `compute_channel.py`, `coupled_metric.py`.
 

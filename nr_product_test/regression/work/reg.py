@@ -9,7 +9,7 @@ _explain_missing_inputs()
 
 from common import *  # noqa: F401,F403
 
-# Table S10. Each spin maps to (R44_00, R44_01, R44_11).
+# Table S33. Each spin maps to (R44_00, R44_01, R44_11).
 R44_PAIRS = {
     0.0: (0.153122627 - 0.010443911j, 0.291764989 - 0.035903041j, 0.160205790 - 0.016336715j),
     0.6864: (0.139869309 - 0.002777462j, 0.272667652 - 0.004359224j, 0.142576945 + 0.003292070j),
@@ -113,7 +113,7 @@ def cols66(S, P, N6, model, r44="ot"):
       aab : h22^2 b(t)        cubic product with one (3,2,n) leg         (free coupling)
       l761: linear (7,6,1);   q33: free h33^2 column (odd-m runs; otherwise harmonic_content's fixed ratio is added to the quadratic column)
       ot3 : cubic template h22^3 + eps001 3 A0^2 A1 e0^2 e1 (theory Z66_001)
-    r44: 'ot' (theory R00 with first-overtone pair couplings), 'th' (theory R00, common coupling)."""
+    Quadratic (4,4) option: 'ot' (theory R00 with first-overtone pair couplings), 'th' (theory R00, common coupling)."""
     fl = set(model.split("+"))
     h22, h44, h33 = S.h(2, 2), S.h(4, 4), S.h(3, 3)
     c = h44 - (P.drv_ot if r44 == "ot" else P.drv_common)

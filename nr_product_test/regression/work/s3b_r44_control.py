@@ -1,4 +1,4 @@
-'S3b r44 control.'
+'Quadratic (4,4) control.'
 
 import sys as _sys
 from pathlib import Path as _Path

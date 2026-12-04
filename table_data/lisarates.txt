@@ -1,0 +1,9 @@
+S41  Population rates
+Model | All | (6,6) | Cubic
+Heavy seeds, no delays~\cite{Barausse:2020mdt} | 4084.56 | 23.9591 | 0.196271
+Same, with supernova feedback | 4170.09 | 24.8293 | 0.170964
+Same, high accretion~\cite{Barausse:2023yrx} | 2360.69 | 16.2708 | 0.162355
+Heavy seeds Q3, no delays~\cite{Klein:2015hvg} | 119.103 | 1.89073 | 0.108727
+Heavy seeds Q3, delays~\cite{Klein:2015hvg} | 8.08698 | 1.63618 | 0.380349
+Light seeds, popIII~\cite{Klein:2015hvg} | 171.176 | 0.0597823 | 0.0306414
+Light seeds, no delays~\cite{Barausse:2020mdt} | 322.511 | 0.0604365 | 0.0250975

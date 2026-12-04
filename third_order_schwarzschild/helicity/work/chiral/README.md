@@ -1,6 +1,6 @@
 # Chiral
 
-Helicity decomposition and branch-cut prescription. Eq. (6) · S8 · Tables S4–S5.
+Helicity decomposition and branch-cut prescription. Eq. (6) · S8 · Tables S21, S20.
 
 This directory includes `analyze.py`, `bjkt_conv.py`, `bjkt_helicity.py`.
 

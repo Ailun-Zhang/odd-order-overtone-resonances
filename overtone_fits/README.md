@@ -1,6 +1,6 @@
 # Overtone fits
 
-Dressed amplitudes, frequency shifts and detector-weighted fits. S10 · Table S8.
+Dressed amplitudes, frequency shifts and detector-weighted fits. S10 · Table S29.
 
 From the repository root run
 

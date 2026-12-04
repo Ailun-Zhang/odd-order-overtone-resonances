@@ -27,14 +27,17 @@ that measures a product coefficient in strain data.
 |---|---|---|
 | [spectrum/](spectrum/) | Kerr frequencies, signed mode products, eikonal action and the far-zone floor | Figs. 1–2 · S1–S4 |
 | [pair_and_models/](pair_and_models/) | Causal pair, Pöschl-Teller evolution and cubic scalar on Kerr | Eq. (5) · S5–S7 · Figs. S1, S3 |
-| [third_order_schwarzschild/](third_order_schwarzschild/) | Regge-Wheeler-Zerilli fields, Bondi extraction and time evolution | Eq. (6) · S8 · Tables S4–S5 |
-| [third_order_kerr/](third_order_kerr/) | Second-order metrics and the mixed and same-sign third-order strain | Fig. 3 · S9, S11 · Tables S6–S7, S9–S10 |
-| [overtone_fits/](overtone_fits/) | Dressed amplitudes, frequency shifts and detector-weighted fits | S10 · Table S8 |
-| [nr_product_test/](nr_product_test/) | Remnant-frame preparation, constrained regressions, variants and injection controls | Fig. 4 · Eq. (7) · S12 · Fig. S2 · Table S11 |
-| [lisa/](lisa/) | Harmonic detection thresholds and population-weighted rates | S13 · Tables S12–S13 |
+| [third_order_schwarzschild/](third_order_schwarzschild/) | Regge-Wheeler-Zerilli fields, Bondi extraction and time evolution | Eq. (6) · S8 · Tables S21, S20 |
+| [third_order_kerr/](third_order_kerr/) | Second-order metrics and the mixed and same-sign third-order strain | Fig. 3 · S9, S11 · Tables S23, S24, S30, S33 |
+| [overtone_fits/](overtone_fits/) | Dressed amplitudes, frequency shifts and detector-weighted fits | S10 · Table S29 |
+| [nr_product_test/](nr_product_test/) | Remnant-frame preparation, constrained regressions, variants and injection controls | Fig. 4 · Eq. (7) · S12 · Fig. S2 · Table S35 |
+| [lisa/](lisa/) | Harmonic detection thresholds and population-weighted rates | S13 · Tables S40, S41 |
 | [near_horizon/](near_horizon/) | Primary overlaps, neutral charges, the mouth clock and subleading matching | Eq. (8) · S14 · Fig. S3 |
 | [figures/](figures/) | Seven placed figures and the scripts that draw them | Figs. 1–4, S1–S3 |
 | [couplings/](couplings/) | Complex spin tables, stable pair basis and a reusable strain regression | Eqs. (5)–(7) · S5, S9, S11–S12 |
+
+The checkout is 41.4 MB. The full atlases and evolution histories can be regenerated locally.
+[REPRODUCING.md](REPRODUCING.md) gives the commands and SHA-256 checks.
 
 ## Requirements
 
@@ -74,6 +77,8 @@ produces it, the stored records it reads and the expected output. For example,
 `python -B results.py schwarzschild` rebuilds the third-order Schwarzschild coupling
 from its seven contributions. `python -I make_manifest.py --check` verifies the files
 of the release against their SHA-256 sums.
+
+The [resolution ladders](third_order_kerr/resolution/README.md) support Tables S23 and S25. The [radial residue check](third_order_kerr/pole_background/README.md) reproduces the pole calculation in S26. The [detuned-source examples](near_horizon/detuned_source/README.md) test the throat formula and fit the Kerr source samples.
 
 ## Using the couplings
 

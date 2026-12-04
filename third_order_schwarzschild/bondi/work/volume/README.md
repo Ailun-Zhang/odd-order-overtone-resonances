@@ -1,6 +1,6 @@
 # Volume
 
-Bondi contributions and contour continuations. Eq. (6) · S8 · Tables S4–S5.
+Bondi contributions and contour continuations. Eq. (6) · S8 · Tables S21, S20.
 
 This directory includes `check_bianchi.py`, `finite_boundary.py`, `interface.py`.
 
