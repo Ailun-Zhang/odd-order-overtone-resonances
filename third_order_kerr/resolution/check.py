@@ -11,7 +11,7 @@ HERE=Path(__file__).resolve().parent
 def record(name):
     return json.loads((HERE/"records"/name).read_text(encoding="utf8"))
 
-def check():
+def check(rebuild_path=None):
     adopted={r["chi"]:r for r in csv.DictReader((HERE/"adopted.csv").read_text().splitlines())}
     matched=set()
     rows=list(csv.DictReader((HERE/"ladder.csv").read_text().splitlines()))
@@ -38,7 +38,13 @@ def check():
         if abs(complex(float(green["z_re"]),float(green["z_im"]))-complex(float(zero["real"]),float(zero["imag"])))>float(zero["error"]):
             raise ValueError("Schwarzschild Green-function value differs from the adopted zero-spin coupling")
     print(f"{len(rows)} resolution and lip combinations checked; {len(matched)} adopted Kerr values reproduced.")
+    from budget_check import verify
+    verify(rebuild_path=rebuild_path)
     for row in adopted.values():
         if row["evidence"].startswith("awaiting"):print("Pending numerical record for spin",row["chi"])
 
-if __name__=="__main__":check()
+if __name__=="__main__":
+    import argparse
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--rebuild',type=Path,help='Write the independently reconstructed Table S25 error budget to this file')
+    check(parser.parse_args().rebuild)

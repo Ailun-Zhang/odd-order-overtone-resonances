@@ -36,7 +36,7 @@ that measures a product coefficient in strain data.
 | [figures/](figures/) | Seven placed figures and the scripts that draw them | Figs. 1–4, S1–S3 |
 | [couplings/](couplings/) | Complex spin tables, stable pair basis and a reusable strain regression | Eqs. (5)–(7) · S5, S9, S11–S12 |
 
-The checkout is 41.9 MB. The full atlases and evolution histories can be regenerated locally.
+The checkout is 42.2 MB. The full atlases and evolution histories can be regenerated locally.
 [REPRODUCING.md](REPRODUCING.md) gives the commands and SHA-256 checks.
 
 ## Requirements
@@ -69,6 +69,8 @@ python -B near_horizon/clock/p5_final.py
 The first command prints 0.101716 and 0.047452 linewidths. The second gives
 the complex couplings and their numerical errors. The injection returns
 0.032 − 0.003i from 21 fits. Timings and sample output are in [SMOKE_TESTS.md](SMOKE_TESTS.md).
+The fourth prints the quoted and extended merger ratios and the quoted phase offsets.
+The fifth gives the maximum reflected clock term, 1.7248 × 10⁻⁶ over one cycle.
 
 ## Reproducing a result
 
@@ -78,7 +80,7 @@ produces it, the stored records it reads and the expected output. For example,
 from its seven contributions. `python -I make_manifest.py --check` verifies the files
 of the release against their SHA-256 sums.
 
-The [resolution ladders](third_order_kerr/resolution/README.md) support Tables S23 and S25. The [radial residue check](third_order_kerr/pole_background/README.md) reproduces the pole calculation in S26. The [detuned-source examples](near_horizon/detuned_source/README.md) test the throat formula and fit the Kerr source samples.
+The [resolution ladders](third_order_kerr/resolution/README.md) support Tables S23 and S25. The [radial residue check](third_order_kerr/pole_background/README.md) reproduces the pole calculation in Table S26. The [detuned-source examples](near_horizon/detuned_source/README.md) test the throat formula and fit the Kerr source samples.
 
 ## Using the couplings
 

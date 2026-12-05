@@ -59,7 +59,7 @@ Run these commands from the checkout root with the pinned requirements installed
 | `python -B paper_tables.py S41` | S41  Population rates |
 | `python -B paper_tables.py S42` | S42  Matched scalar residue |
 | `python -B paper_tables.py S43` | S43  Reflection scaling |
-| `python -B third_order_kerr/resolution/check.py` | 573 resolution and lip combinations checked; 23 adopted Kerr values reproduced. |
+| `python -B third_order_kerr/resolution/check.py` | Alternative comparison, not part of the budget: chi=0 Green angular spread (finest tolerances), 4.4384503e-08. Spread between the finest contours of the radial Green-function evaluation. |
 | `python -B third_order_kerr/pole_background/pole_table.py` | 0.995  -34.67172184  38.40011397  42.38669788  -36.19931933  6.4487703  0.9219072345  -101.9262438 |
 | `python -B third_order_kerr/pole_background/residue_functional.py` | 9 source grids; maximum relative errors R0=5.291e-13, R1=3.924e-11 |
 | `python -B near_horizon/detuned_source/closed_form.py` | Maximum overtone residue at zero detuning, relative to R0 6.447e-53 |
@@ -73,6 +73,10 @@ Run these commands from the checkout root with the pinned requirements installed
 | `python -B third_order_kerr/pole_background/radial_bands.py` | 10/epsilon to infinity / -1.91503234114e-36+4.83667336789e-35j / 6.3555295e-33 |
 | `python -B text_checks/analytic_checks.py` | Complex reflection period pi/delta, gravitational (2,2): 1.53179008410088 |
 | `python -B text_checks/linear_crosscheck.py` | 0.999 0.0002376189602736112 0.0002613716717193144 0.0006143329601871982 |
+| `python -B nr_product_test/quoted_table.py --check` | The generated CSV matches the quoted table byte for byte. |
+| `python -B nr_product_test/quoted_table.py --check --manuscript-bytes` | The generated CSV matches the quoted table byte for byte. |
+| `python -B third_order_kerr/resolution/check.py --rebuild generated/error_budget.csv` | Alternative comparison, not part of the budget: chi=0 Green angular spread (finest tolerances), 4.4384503e-08. Spread between the finest contours of the radial Green-function evaluation. |
+| `python -B third_order_kerr/resolution/native_response.py --spin 0.9925` | 0.9925 / 1.9324073e-06 / 3.8648146e-06 / 0.0001348467 / 0.00013646243 |
 | `python -B spectrum/atlas.py check` | Supplementary quadratic, epsilon=1e-06: Im C1=0.011109222932, Re C2=0.114614198, d=0.0023707099 |
 | `python -B intermediates.py --check` | 385 optional records verified. |
 | `python -B third_order_schwarzschild/evolution/rebuild.py plan` | summary   python -B work/summarize_td.py |
@@ -89,4 +93,4 @@ Run these commands from the checkout root with the pinned requirements installed
 | `python -B pair_and_models/pair/work/digitize/extract.py` | 11c1 +0.03220807-0.01480745i spline abs error 2.118e-06; linear 0.0001465 |
 | `python -B figures/fig3_kerr_coupling.py` | Plot in generated/figures/ (Fig. 3 also needs the comparison curve). |
 
-The five quick-start commands took 0.39 seconds in the offline test environment.
+The five quick-start commands took 0.41 seconds in the offline test environment.

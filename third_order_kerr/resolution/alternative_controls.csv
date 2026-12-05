@@ -1,0 +1,10 @@
+chi,test,settings,absolute_change,first_input,second_input
+0.985,neutral radial,"neutral 168x24, cubic 60x20",0.00020891597935629425,spin0.985_neutral168x24_harmonic44x32_ell12_angle-50_edge0.02_radial60x20_fillD_8b5058e37bb3.json,spin0.985_neutral192x24_harmonic44x32_ell12_angle-50_edge0.02_radial60x20_fillD_a006e743c57c.json
+0.99,neutral radial,"neutral 196x24, cubic 60x20",0.000556848312333594,spin0.99_neutral196x24_harmonic48x36_ell12_angle-50_edge0.02_radial60x20_fillD_11c82a35142c.json,spin0.99_neutral224x24_harmonic48x36_ell12_angle-50_edge0.02_radial60x20_fillD_27458f0ffe82.json
+0.985,harmonic metric,"neutral 192x24, cubic 60x20",0.0005279252752174572,spin0.985_neutral192x24_harmonic44x32_ell12_angle-50_edge0.02_radial60x20_fillD_a006e743c57c.json,spin0.985_neutral192x24_harmonic52x36_ell12_angle-50_edge0.02_radial60x20_fillD_e6b094d7785b.json
+0.985,curvature truncation,"neutral 144x24, cubic 60x20",0.000516223224192035,spin0.985_neutral144x24_harmonic44x32_ell8_angle-50_edge0.02_radial60x20_fillD_b3d06e89ae90.json,spin0.985_neutral144x24_harmonic44x32_ell12_angle-50_edge0.02_radial60x20_fillD_b66e0e6be8fb.json
+0.985,curvature truncation,"neutral 168x24, cubic 60x20",0.002152606132169006,spin0.985_neutral168x24_harmonic44x32_ell8_angle-50_edge0.02_radial60x20_fillD_0add02d89453.json,spin0.985_neutral168x24_harmonic44x32_ell12_angle-50_edge0.02_radial60x20_fillD_8b5058e37bb3.json
+0.99,wider source step,"degree 12, cut 0.06 to 0.08",0.005819321266264623,scan_readout.csv#L8,scan_readout.csv#L7
+0.99,source degree,degree 12 versus production fill D at cut 0.06,0.0025319845568866984,scan_readout.csv#L8,spin0.99_neutral196x30_harmonic48x36_ell12_angle-50_edge0.02_radial60x20_fillD_4045865d53d1.json
+0.0,Green angular spread,finest tolerances; assigned error 1.0e-8,4.438450289956438e-08,fine63 Darboux RW,angle65 Darboux RW
+0.0,Green representation difference,finest tolerances; assigned error 1.0e-8,2.3651574893131725e-10,angle65 Zerilli,angle65 Darboux RW

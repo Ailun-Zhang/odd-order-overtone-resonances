@@ -9,7 +9,13 @@
     "label": "twofam",
     "title": "Two-family detuning",
     "record": "spectrum/continued_fractions/data/qnm_200.csv",
-    "readout": "table_data/twofam.txt"
+    "readout": "table_data/twofam.txt",
+    "inputs": [
+      "spectrum/continued_fractions/data/qnm_220.csv",
+      "spectrum/continued_fractions/data/qnm_221.csv",
+      "spectrum/continued_fractions/data/qnm_200.csv",
+      "spectrum/continued_fractions/data/qnm_330.csv"
+    ]
   },
   "S3": {
     "label": "even",
@@ -21,7 +27,18 @@
     "label": "chan",
     "title": "Cubic and quadratic targets",
     "record": "spectrum/continued_fractions/data/qnm_220.csv",
-    "readout": "table_data/chan.txt"
+    "readout": "table_data/chan.txt",
+    "inputs": [
+      "spectrum/continued_fractions/data/qnm_220.csv",
+      "spectrum/continued_fractions/data/qnm_221.csv",
+      "spectrum/continued_fractions/data/qnm_222.csv",
+      "spectrum/continued_fractions/data/qnm_223.csv",
+      "pair_and_models/pair/data/qnm_22_tracks.csv",
+      "spectrum/continued_fractions/data/qnm_440.csv",
+      "spectrum/continued_fractions/data/qnm_441.csv",
+      "spectrum/continued_fractions/data/qnm_442.csv",
+      "spectrum/continued_fractions/data/qnm_443.csv"
+    ]
   },
   "S5": {
     "label": "scope",
@@ -33,7 +50,13 @@
     "label": "cubch",
     "title": "Mixed-overtone distances",
     "record": "spectrum/continued_fractions/data/qnm_220.csv",
-    "readout": "table_data/cubch.txt"
+    "readout": "table_data/cubch.txt",
+    "inputs": [
+      "spectrum/continued_fractions/data/qnm_220.csv",
+      "spectrum/continued_fractions/data/qnm_221.csv",
+      "spectrum/continued_fractions/data/qnm_222.csv",
+      "spectrum/continued_fractions/data/qnm_223.csv"
+    ]
   },
   "S7": {
     "label": "eik",

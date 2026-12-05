@@ -34,3 +34,6 @@ quadratic blocks within 0.002 of the tabulated NR spins. Additional numerical
 variants can be supplied as separate calls. The module docstring describes
 the harmonics and parent-fit window. Run `python -m couplings.product_test` for
 a noiseless example with a quadratic term, linear modes and a constant.
+
+
+The absolute error for z at zero spin is the assignment in the adopted Green-function table.

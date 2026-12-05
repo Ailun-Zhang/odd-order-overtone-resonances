@@ -17,7 +17,7 @@ def calculate():
             p=poles[c]
             for lab,val,formula in [('rho_abs',abs(r['rho']),'|(R1/R0) κ/Δ|'),('rho_arg',math.degrees(__import__('cmath').phase(r['rho'])),'arg rho (degrees)'),
                   ('rho_distance',r['gap'],'|rho+i|'),('pole_ratio',r['pole_fraction'],'|R1/Δ|/|Z(Ω)|'),
-                  ('native_diff',r['native_difference'],'|Z(Ω)/z−1|'),('n0_re',p['overtones']['0']['part'][0],'Re fundamental modal part'),
+                  ('native_diff',r['native_difference'],'independent contour native versus published mean, |Z(Ω)/z−1|'),('n0_re',p['overtones']['0']['part'][0],'Re fundamental modal part'),
                   ('n0_im',p['overtones']['0']['part'][1],'Im fundamental modal part'),('n1_re',r['pole'].real,'Re first-overtone modal part'),('n1_im',r['pole'].imag,'Im first-overtone modal part'),
                   ('native_re',r['native'].real,'Re Z(Ω)'),('native_im',r['native'].imag,'Im Z(Ω)')]:
                 add(k,lab,val,formula)
@@ -36,7 +36,7 @@ def calculate():
     add('drive','maximum_spin',max((c for c in a if c<=.8),key=lambda c:abs(a[c]['K'])),'spin maximizing the drive up to 0.8')
     add('pole','relative_minimum_spin',min((c for c in a if 'rho' in a[c]),key=lambda c:a[c]['gap']),'spin minimizing |rho+i|')
     add('pole','low_min',min(rr),'smallest pole fraction χ=0.3 to 0.9');add('pole','low_max',max(rr),'largest pole fraction χ=0.3 to 0.9')
-    add('pole','high_native_max',max(r['native_difference'] for c,r in a.items() if c>=.95 and 'rho' in r),'maximum relative native/mean difference at measured χ≥0.95')
+    add('pole','high_native_max',max(r['native_difference'] for c,r in a.items() if c>=.95 and 'rho' in r),'maximum independent contour-native versus published mean difference at measured χ≥0.95')
     avg=sum(hi)/len(hi)
     for lab,y in [('min',min(map(abs,hi))),('max',max(map(abs,hi))),('mean_re',avg.real),('mean_im',avg.imag),('to_flux',abs(avg)/.0057)]:
         add('surviving',lab,y,'εK/κ over χ=0.9875 to 0.995; flux comparison uses 0.0057')
@@ -87,7 +87,7 @@ def calculate():
         add('drive','full_over_reduced_'+tag,val,'full over reduced coupling modulus at spins up to 0.8')
     spec=rows('spectrum/ladder/data/eikonal_comparison.csv')
     for label,w in [('min',min),('max',max)]:
-        add('spectrum','damping_'+label,w(float(r['omega1_im'])/float(r['omega0_im']) for r in spec),'gamma1/gamma0 over Table S24 modes and spins')
+        add('spectrum','damping_'+label,w(float(r['omega1_im'])/float(r['omega0_im']) for r in spec),'gamma1/gamma0 over Table S7 modes and spins')
     for r in spec:
         if float(r['chi'])==.7:
             d=float(r['exact_gap_over_gamma1']);est=float(r['wkb_gap_over_wkb_gamma1'])
@@ -130,6 +130,8 @@ def calculate():
         if obs:
             w0=complex(float(obs['omega_re']),float(obs['omega_im']));w=complex(float(r['omega_re']),float(r['omega_im']))
             add('spectrum',f'cube{c:g}',abs(3*w0-w)/-w.imag,'|3ω220−ω661|/γ661')
+    from text_checks.review_values import calculate as review_values
+    review_values(add)
     return out
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--output',type=Path)

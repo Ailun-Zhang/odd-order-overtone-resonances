@@ -24,7 +24,7 @@ def kerr_values():
     return out
 def kerr():
     a=kerr_values();low=[abs(r['K']) for c,r in a.items() if c<=.8]
-    print("chi | |z| | |K| | epsilon K/kappa | |epsilon K/kappa| | |rho+i| | |R1/Delta|/|Z(Omega)| | relative native difference")
+    print("chi | |z| | |K| | epsilon K/kappa | |epsilon K/kappa| | |rho+i| | |R1/Delta|/|Z(Omega)| | contour native versus published mean, relative")
     for c,r in a.items():
         print(f"{c:g} | {abs(r['z']):.10g} | {abs(r['K']):.10g} | {r['c1']:.10g} | {abs(r['c1']):.10g} | "+
               (' | '.join(f'{r[k]:.9g}' for k in ('gap','pole_fraction','native_difference')) if 'rho' in r else '— | — | —'))

@@ -35,7 +35,7 @@ K0.3,rho_abs,4.558690957546881,|(R1/R0) κ/Δ|
 K0.3,rho_arg,-85.52790628073733,arg rho (degrees)
 K0.3,rho_distance,3.5625889242762088,|rho+i|
 K0.3,pole_ratio,4.921299808060459,|R1/Δ|/|Z(Ω)|
-K0.3,native_diff,0.00497559475917668,|Z(Ω)/z−1|
+K0.3,native_diff,0.00497559475917668,"independent contour native versus published mean, |Z(Ω)/z−1|"
 K0.3,n0_re,-0.21579876642620835,Re fundamental modal part
 K0.3,n0_im,0.22968113249782568,Im fundamental modal part
 K0.3,n1_re,0.7636346344663869,Re first-overtone modal part
@@ -68,7 +68,7 @@ K0.5,rho_abs,3.5812422540231315,|(R1/R0) κ/Δ|
 K0.5,rho_arg,-85.3372562209125,arg rho (degrees)
 K0.5,rho_distance,2.585829872737431,|rho+i|
 K0.5,pole_ratio,4.633305748968529,|R1/Δ|/|Z(Ω)|
-K0.5,native_diff,0.0025299170458275054,|Z(Ω)/z−1|
+K0.5,native_diff,0.0025299170458275054,"independent contour native versus published mean, |Z(Ω)/z−1|"
 K0.5,n0_re,-0.2586407009202111,Re fundamental modal part
 K0.5,n0_im,0.4314929051987559,Im fundamental modal part
 K0.5,n1_re,0.7741281306120418,Re first-overtone modal part
@@ -101,7 +101,7 @@ K0.692085,rho_abs,2.5085050963062976,|(R1/R0) κ/Δ|
 K0.692085,rho_arg,-87.20557039865716,arg rho (degrees)
 K0.692085,rho_distance,1.5104811959415645,|rho+i|
 K0.692085,pole_ratio,4.5658343991258326,|R1/Δ|/|Z(Ω)|
-K0.692085,native_diff,0.0011134352218005175,|Z(Ω)/z−1|
+K0.692085,native_diff,0.0011134352218005175,"independent contour native versus published mean, |Z(Ω)/z−1|"
 K0.692085,n0_re,-0.19369316795429276,Re fundamental modal part
 K0.692085,n0_im,0.9402976326306687,Im fundamental modal part
 K0.692085,n1_re,0.46444826575147063,Re first-overtone modal part
@@ -134,7 +134,7 @@ K0.8,rho_abs,1.8965144656731852,|(R1/R0) κ/Δ|
 K0.8,rho_arg,-90.28659608043799,arg rho (degrees)
 K0.8,rho_distance,0.8965409297516417,|rho+i|
 K0.8,pole_ratio,4.6861061180667125,|R1/Δ|/|Z(Ω)|
-K0.8,native_diff,0.000541569336436909,|Z(Ω)/z−1|
+K0.8,native_diff,0.000541569336436909,"independent contour native versus published mean, |Z(Ω)/z−1|"
 K0.8,n0_re,0.18415031787322858,Re fundamental modal part
 K0.8,n0_im,1.6413519750465888,Im fundamental modal part
 K0.8,n1_re,-0.2942977110670997,Re first-overtone modal part
@@ -159,7 +159,7 @@ K0.825,rho_abs,1.7575532177510007,|(R1/R0) κ/Δ|
 K0.825,rho_arg,-91.32171584919797,arg rho (degrees)
 K0.825,rho_distance,0.7581702390903774,|rho+i|
 K0.825,pole_ratio,4.737478229198732,|R1/Δ|/|Z(Ω)|
-K0.825,native_diff,0.00043200784476859594,|Z(Ω)/z−1|
+K0.825,native_diff,0.00043200784476859594,"independent contour native versus published mean, |Z(Ω)/z−1|"
 K0.825,n0_re,0.4048884418826234,Re fundamental modal part
 K0.825,n0_im,1.8980416580978712,Im fundamental modal part
 K0.825,n1_re,-0.643784824979203,Re first-overtone modal part
@@ -184,7 +184,7 @@ K0.85,rho_abs,1.6203644002850333,|(R1/R0) κ/Δ|
 K0.85,rho_arg,-92.52060658051445,arg rho (degrees)
 K0.85,rho_distance,0.6228864216426768,|rho+i|
 K0.85,pole_ratio,4.802207382446905,|R1/Δ|/|Z(Ω)|
-K0.85,native_diff,0.0003355237236376428,|Z(Ω)/z−1|
+K0.85,native_diff,0.0003355237236376428,"independent contour native versus published mean, |Z(Ω)/z−1|"
 K0.85,n0_re,0.7406666472348205,Re fundamental modal part
 K0.85,n0_im,2.2079282288530253,Im fundamental modal part
 K0.85,n1_re,-1.1226083271670697,Re first-overtone modal part
@@ -209,7 +209,7 @@ K0.875,rho_abs,1.4857555831522757,|(R1/R0) κ/Δ|
 K0.875,rho_arg,-93.93139971714882,arg rho (degrees)
 K0.875,rho_distance,0.4929004809171319,|rho+i|
 K0.875,pole_ratio,4.8901252137073845,|R1/Δ|/|Z(Ω)|
-K0.875,native_diff,0.00024694060610739075,|Z(Ω)/z−1|
+K0.875,native_diff,0.00024694060610739075,"independent contour native versus published mean, |Z(Ω)/z−1|"
 K0.875,n0_re,1.268167898223294,Re fundamental modal part
 K0.875,n0_im,2.578836827807587,Im fundamental modal part
 K0.875,n1_re,-1.800191775521739,Re first-overtone modal part
@@ -234,7 +234,7 @@ K0.9,rho_abs,1.3557896073334617,|(R1/R0) κ/Δ|
 K0.9,rho_arg,-95.63685353877848,arg rho (degrees)
 K0.9,rho_distance,0.3737623351793508,|rho+i|
 K0.9,pole_ratio,5.031566016439761,|R1/Δ|/|Z(Ω)|
-K0.9,native_diff,0.00017032301274117967,|Z(Ω)/z−1|
+K0.9,native_diff,0.00017032301274117967,"independent contour native versus published mean, |Z(Ω)/z−1|"
 K0.9,n0_re,2.1368523357909677,Re fundamental modal part
 K0.9,n0_im,3.006404623907308,Im fundamental modal part
 K0.9,n1_re,-2.806576222521613,Re first-overtone modal part
@@ -267,7 +267,7 @@ K0.95,rho_abs,1.1380986329779226,|(R1/R0) κ/Δ|
 K0.95,rho_arg,-100.09063437186973,arg rho (degrees)
 K0.95,rho_distance,0.23298032774533078,|rho+i|
 K0.95,pole_ratio,6.0979096005393485,|R1/Δ|/|Z(Ω)|
-K0.95,native_diff,4.8783615591454904e-05,|Z(Ω)/z−1|
+K0.95,native_diff,4.8783615591454904e-05,"independent contour native versus published mean, |Z(Ω)/z−1|"
 K0.95,n0_re,6.743735995506863,Re fundamental modal part
 K0.95,n0_im,3.526439123266285,Im fundamental modal part
 K0.95,n1_re,-7.37943134797715,Re first-overtone modal part
@@ -300,7 +300,7 @@ K0.97,rho_abs,1.0867031022566351,|(R1/R0) κ/Δ|
 K0.97,rho_arg,-101.01532174128374,arg rho (degrees)
 K0.97,rho_distance,0.21808254423865858,|rho+i|
 K0.97,pole_ratio,8.06223682290359,|R1/Δ|/|Z(Ω)|
-K0.97,native_diff,3.314582569981492e-05,|Z(Ω)/z−1|
+K0.97,native_diff,3.314582569981492e-05,"independent contour native versus published mean, |Z(Ω)/z−1|"
 K0.97,n0_re,12.24557334636693,Re fundamental modal part
 K0.97,n0_im,2.133285990183485,Im fundamental modal part
 K0.97,n1_re,-12.372451365365421,Re first-overtone modal part
@@ -325,7 +325,7 @@ K0.98,rho_abs,1.0591177948628465,|(R1/R0) κ/Δ|
 K0.98,rho_arg,-100.22994697062914,arg rho (degrees)
 K0.98,rho_distance,0.1927918115310895,|rho+i|
 K0.98,pole_ratio,10.36019077083645,|R1/Δ|/|Z(Ω)|
-K0.98,native_diff,1.6126951622470228e-05,|Z(Ω)/z−1|
+K0.98,native_diff,1.6126951622470228e-05,"independent contour native versus published mean, |Z(Ω)/z−1|"
 K0.98,n0_re,17.95050721790397,Re fundamental modal part
 K0.98,n0_im,-0.8453869551534319,Im fundamental modal part
 K0.98,n1_re,-17.270788431775205,Re first-overtone modal part
@@ -350,7 +350,7 @@ K0.985,rho_abs,1.0335889140003285,|(R1/R0) κ/Δ|
 K0.985,rho_arg,-99.50447239137435,arg rho (degrees)
 K0.985,rho_distance,0.17177006086468644,|rho+i|
 K0.985,pole_ratio,11.610874192220294,|R1/Δ|/|Z(Ω)|
-K0.985,native_diff,3.747437775097517e-05,|Z(Ω)/z−1|
+K0.985,native_diff,3.747437775097517e-05,"independent contour native versus published mean, |Z(Ω)/z−1|"
 K0.985,n0_re,22.724604820275452,Re fundamental modal part
 K0.985,n0_im,-4.339326418259969,Im fundamental modal part
 K0.985,n1_re,-21.080984525855985,Re first-overtone modal part
@@ -375,7 +375,7 @@ K0.9875,rho_abs,1.0144109035073756,|(R1/R0) κ/Δ|
 K0.9875,rho_arg,-99.20449393287966,arg rho (degrees)
 K0.9875,rho_distance,0.1622693682939571,|rho+i|
 K0.9875,pole_ratio,11.720082713387217,|R1/Δ|/|Z(Ω)|
-K0.9875,native_diff,3.7507457673174626e-05,|Z(Ω)/z−1|
+K0.9875,native_diff,3.7507457673174626e-05,"independent contour native versus published mean, |Z(Ω)/z−1|"
 K0.9875,n0_re,26.069127193568736,Re fundamental modal part
 K0.9875,n0_im,-7.2848240307135885,Im fundamental modal part
 K0.9875,n1_re,-23.556907680452248,Re first-overtone modal part
@@ -400,7 +400,7 @@ K0.99,rho_abs,0.9890973640816335,|(R1/R0) κ/Δ|
 K0.99,rho_arg,-99.15583762649466,arg rho (degrees)
 K0.99,rho_distance,0.15913089340950362,|rho+i|
 K0.99,pole_ratio,10.932133179334764,|R1/Δ|/|Z(Ω)|
-K0.99,native_diff,3.883254576767958e-05,|Z(Ω)/z−1|
+K0.99,native_diff,3.883254576767958e-05,"independent contour native versus published mean, |Z(Ω)/z−1|"
 K0.99,n0_re,30.511590945039178,Re fundamental modal part
 K0.99,n0_im,-11.797537407967779,Im fundamental modal part
 K0.99,n1_re,-26.56689330195041,Re first-overtone modal part
@@ -425,7 +425,7 @@ K0.9925,rho_abs,0.9569900344068072,|(R1/R0) κ/Δ|
 K0.9925,rho_arg,-99.75249626809307,arg rho (degrees)
 K0.9925,rho_distance,0.17178299044015427,|rho+i|
 K0.9925,pole_ratio,9.036011798301033,|R1/Δ|/|Z(Ω)|
-K0.9925,native_diff,0.00013645351152862155,|Z(Ω)/z−1|
+K0.9925,native_diff,0.00013645351152862155,"independent contour native versus published mean, |Z(Ω)/z−1|"
 K0.9925,n0_re,36.83990295018962,Re fundamental modal part
 K0.9925,n0_im,-19.35428416828417,Im fundamental modal part
 K0.9925,n1_re,-30.263324817492933,Re first-overtone modal part
@@ -450,7 +450,7 @@ K0.995,rho_abs,0.9219072344870711,|(R1/R0) κ/Δ|
 K0.995,rho_arg,-101.9262438016774,arg rho (degrees)
 K0.995,rho_distance,0.2142387958095336,|rho+i|
 K0.995,pole_ratio,6.448770299492828,|R1/Δ|/|Z(Ω)|
-K0.995,native_diff,2.1822554462385604e-05,|Z(Ω)/z−1|
+K0.995,native_diff,2.1822554462385604e-05,"independent contour native versus published mean, |Z(Ω)/z−1|"
 K0.995,n0_re,47.043145227270315,Re fundamental modal part
 K0.995,n0_im,-34.17215135540758,Im fundamental modal part
 K0.995,n1_re,-34.67172183915276,Re first-overtone modal part
@@ -476,7 +476,7 @@ drive,maximum_spin,0.6,spin maximizing the drive up to 0.8
 pole,relative_minimum_spin,0.99,spin minimizing |rho+i|
 pole,low_min,4.5658343991258326,smallest pole fraction χ=0.3 to 0.9
 pole,low_max,5.031566016439761,largest pole fraction χ=0.3 to 0.9
-pole,high_native_max,0.00013645351152862155,maximum relative native/mean difference at measured χ≥0.95
+pole,high_native_max,0.00013645351152862155,maximum independent contour-native versus published mean difference at measured χ≥0.95
 surviving,min,0.001589909957386259,εK/κ over χ=0.9875 to 0.995; flux comparison uses 0.0057
 surviving,max,0.0016873405774969852,εK/κ over χ=0.9875 to 0.995; flux comparison uses 0.0057
 surviving,mean_re,0.0006446043978662832,εK/κ over χ=0.9875 to 0.995; flux comparison uses 0.0057
@@ -544,8 +544,8 @@ ladder,floor_lower,1.0447382740075959e-05,reflection extrema from the gamma-func
 ladder,floor_upper,1.6932423220076436e-05,reflection extrema from the gamma-function matching coefficient and the synchronous angular eigenvalue
 drive,full_over_reduced_min,1.6730407410205097,full over reduced coupling modulus at spins up to 0.8
 drive,full_over_reduced_max,1.8321764048503404,full over reduced coupling modulus at spins up to 0.8
-spectrum,damping_min,2.9999881582571897,gamma1/gamma0 over Table S24 modes and spins
-spectrum,damping_max,3.0789989353357385,gamma1/gamma0 over Table S24 modes and spins
+spectrum,damping_min,2.9999881582571897,gamma1/gamma0 over Table S7 modes and spins
+spectrum,damping_max,3.0789989353357385,gamma1/gamma0 over Table S7 modes and spins
 eikonal,2_exact,0.04745224471980917,chi=0.7; exact distance and photon-orbit estimate
 eikonal,2_action,0.03491365056209342,chi=0.7; exact distance and photon-orbit estimate
 eikonal,2_percent_error,26.423605946888863,chi=0.7; exact distance and photon-orbit estimate
@@ -606,3 +606,93 @@ fig1,quadratic_00,0.46258041048227816,signed 220/221 products at chi=0.7 in targ
 spectrum,cube0,0.29615010594311264,|3ω220−ω661|/γ661
 spectrum,cube0.69,0.4832285190548214,|3ω220−ω661|/γ661
 spectrum,cube0.7,0.48687190803734204,|3ω220−ω661|/γ661
+K0.1,half_jump_relative,0.008173047765473854,half jump relative using adopted production fields
+K0.1,lateral_separation_relative,0.016346095530947707,lateral separation relative using adopted production fields
+K0.2,half_jump_relative,0.00637271424068161,half jump relative using adopted production fields
+K0.2,lateral_separation_relative,0.01274542848136322,lateral separation relative using adopted production fields
+K0.3,half_jump_relative,0.004975344732819507,half jump relative using adopted production fields
+K0.3,lateral_separation_relative,0.009950689465639014,lateral separation relative using adopted production fields
+K0.3,pole_minus_production_relative,6.600256432967303e-17,pole minus production relative using adopted production fields
+K0.3,pole_minus_mean_relative,0.004975344732819471,pole minus mean relative using adopted production fields
+K0.4,half_jump_relative,0.003630021302176947,half jump relative using adopted production fields
+K0.4,lateral_separation_relative,0.007260042604353894,lateral separation relative using adopted production fields
+K0.5,half_jump_relative,0.002529903890062648,half jump relative using adopted production fields
+K0.5,lateral_separation_relative,0.005059807780125296,lateral separation relative using adopted production fields
+K0.5,pole_minus_production_relative,1.946782470464696e-16,pole minus production relative using adopted production fields
+K0.5,pole_minus_mean_relative,0.002529903890062558,pole minus mean relative using adopted production fields
+K0.6,half_jump_relative,0.0017400847813638523,half jump relative using adopted production fields
+K0.6,lateral_separation_relative,0.0034801695627277047,lateral separation relative using adopted production fields
+K0.692085,half_jump_relative,0.0011134369017300554,half jump relative using adopted production fields
+K0.692085,lateral_separation_relative,0.002226873803460111,lateral separation relative using adopted production fields
+K0.692085,pole_minus_production_relative,1.9224079427525736e-16,pole minus production relative using adopted production fields
+K0.692085,pole_minus_mean_relative,0.0011134369017300643,pole minus mean relative using adopted production fields
+K0.75,half_jump_relative,0.0007861459345139552,half jump relative using adopted production fields
+K0.75,lateral_separation_relative,0.0015722918690279104,lateral separation relative using adopted production fields
+K0.8,half_jump_relative,0.0005415552077760252,half jump relative using adopted production fields
+K0.8,lateral_separation_relative,0.0010831104155520504,lateral separation relative using adopted production fields
+K0.8,pole_minus_production_relative,2.644177842030935e-10,pole minus production relative using adopted production fields
+K0.8,pole_minus_mean_relative,0.0005415551133664785,pole minus mean relative using adopted production fields
+K0.825,half_jump_relative,0.0004331546122573865,half jump relative using adopted production fields
+K0.825,lateral_separation_relative,0.000866309224514773,lateral separation relative using adopted production fields
+K0.825,pole_minus_production_relative,1.1552385984160025e-06,pole minus production relative using adopted production fields
+K0.825,pole_minus_mean_relative,0.00043205975666530414,pole minus mean relative using adopted production fields
+K0.85,half_jump_relative,0.00033479909442076444,half jump relative using adopted production fields
+K0.85,lateral_separation_relative,0.0006695981888415289,lateral separation relative using adopted production fields
+K0.85,pole_minus_production_relative,7.914883297477581e-07,pole minus production relative using adopted production fields
+K0.85,pole_minus_mean_relative,0.0003355373375447116,pole minus mean relative using adopted production fields
+K0.875,half_jump_relative,0.00024701145817400313,half jump relative using adopted production fields
+K0.875,lateral_separation_relative,0.0004940229163480063,lateral separation relative using adopted production fields
+K0.875,pole_minus_production_relative,1.5551893778589014e-06,pole minus production relative using adopted production fields
+K0.875,pole_minus_mean_relative,0.00024692915865239277,pole minus mean relative using adopted production fields
+K0.9,half_jump_relative,0.00017035567289279107,half jump relative using adopted production fields
+K0.9,lateral_separation_relative,0.00034071134578558213,lateral separation relative using adopted production fields
+K0.9,pole_minus_production_relative,6.533512425745353e-17,pole minus production relative using adopted production fields
+K0.9,pole_minus_mean_relative,0.00017035567289274604,pole minus mean relative using adopted production fields
+K0.925,half_jump_relative,0.00010605867699547442,half jump relative using adopted production fields
+K0.925,lateral_separation_relative,0.00021211735399094883,lateral separation relative using adopted production fields
+K0.95,half_jump_relative,5.6012320365648125e-05,half jump relative using adopted production fields
+K0.95,lateral_separation_relative,0.00011202464073129625,lateral separation relative using adopted production fields
+K0.95,pole_minus_production_relative,7.2967632965575705e-06,pole minus production relative using adopted production fields
+K0.95,pole_minus_mean_relative,4.874707879967501e-05,pole minus mean relative using adopted production fields
+K0.96,half_jump_relative,4.0170826442837e-05,half jump relative using adopted production fields
+K0.96,lateral_separation_relative,8.0341652885674e-05,lateral separation relative using adopted production fields
+K0.97,half_jump_relative,2.6740540265870512e-05,half jump relative using adopted production fields
+K0.97,lateral_separation_relative,5.3481080531741023e-05,lateral separation relative using adopted production fields
+K0.97,pole_minus_production_relative,8.27300484383527e-06,pole minus production relative using adopted production fields
+K0.97,pole_minus_mean_relative,3.3167213042630333e-05,pole minus mean relative using adopted production fields
+K0.98,half_jump_relative,1.5250065983050984e-05,half jump relative using adopted production fields
+K0.98,lateral_separation_relative,3.050013196610197e-05,lateral separation relative using adopted production fields
+K0.98,pole_minus_production_relative,8.240610364546942e-06,pole minus production relative using adopted production fields
+K0.98,pole_minus_mean_relative,1.6149560201591435e-05,pole minus mean relative using adopted production fields
+K0.985,half_jump_relative,9.652306628727634e-06,half jump relative using adopted production fields
+K0.985,lateral_separation_relative,1.9304613257455268e-05,lateral separation relative using adopted production fields
+K0.985,pole_minus_production_relative,2.818751276859407e-05,pole minus production relative using adopted production fields
+K0.985,pole_minus_mean_relative,3.74776951391078e-05,pole minus mean relative using adopted production fields
+K0.9875,half_jump_relative,6.7606052893193265e-06,half jump relative using adopted production fields
+K0.9875,lateral_separation_relative,1.3521210578638653e-05,lateral separation relative using adopted production fields
+K0.9875,pole_minus_production_relative,3.0829790668338865e-05,pole minus production relative using adopted production fields
+K0.9875,pole_minus_mean_relative,3.752872665649966e-05,pole minus mean relative using adopted production fields
+K0.99,half_jump_relative,4.078294688946723e-06,half jump relative using adopted production fields
+K0.99,lateral_separation_relative,8.156589377893447e-06,lateral separation relative using adopted production fields
+K0.99,pole_minus_production_relative,4.056176763608915e-05,pole minus production relative using adopted production fields
+K0.99,pole_minus_mean_relative,3.8838701813329067e-05,pole minus mean relative using adopted production fields
+K0.9925,half_jump_relative,1.93240727963323e-06,half jump relative using adopted production fields
+K0.9925,lateral_separation_relative,3.86481455926646e-06,lateral separation relative using adopted production fields
+K0.9925,pole_minus_production_relative,0.0001348467028024616,pole minus production relative using adopted production fields
+K0.9925,pole_minus_mean_relative,0.0001364624279596705,pole minus mean relative using adopted production fields
+K0.995,half_jump_relative,5.693265430655344e-07,half jump relative using adopted production fields
+K0.995,lateral_separation_relative,1.1386530861310689e-06,lateral separation relative using adopted production fields
+K0.995,pole_minus_production_relative,2.238954025639127e-05,pole minus production relative using adopted production fields
+K0.995,pole_minus_mean_relative,2.182595363059045e-05,pole minus mean relative using adopted production fields
+continuations,max_half_jump,5.6012320365648125e-05,maximum |half lip jump| / |production mean| from spin 0.95
+calibration,spin,0.692085,remnant spin of SXS:BBH:0305
+calibration,mixed_error,0.0001,absolute uncertainty of the benchmark mixed coupling
+NR,phase_half_min,0.885,equal-spin quoted fits: phase offset or half-width of the 16–84 percentile interval in degrees
+NR,phase_half_max,1.98,equal-spin quoted fits: phase offset or half-width of the 16–84 percentile interval in degrees
+NR,phase_center,1.9924999999999997,equal-spin quoted fits: phase offset or half-width of the 16–84 percentile interval in degrees
+bondi,separate_re,0.13497244810340564,"separately solved Bondi strain, re component"
+bondi,separate_im,0.017257544780322383,"separately solved Bondi strain, im component"
+bondi,kerr_relative,0.002156179715323409,independent zero-spin Kerr and Bondi strain comparison
+same_sign,zero_relative,5.312441444533824e-07,relative distance of the zero-spin Kerr cubic to the Schwarzschild reference
+same_sign,other_error_min,3e-07,minimum assigned Z66 numerical error across the other measured spins
+same_sign,other_error_max,7e-07,maximum assigned Z66 numerical error across the other measured spins

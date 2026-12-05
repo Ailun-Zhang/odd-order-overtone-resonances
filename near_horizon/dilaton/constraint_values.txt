@@ -1,0 +1,16 @@
+s1_jt_clock.py
+background check: Matrix([[0, 0], [0, 0]])
+(0, 0) -d/2 - k*t1(x) - tau*x**4*Derivative(G(x), (x, 2)) - tau*x**3*Derivative(G(x), x) + tau*x**2*G(x) + 2*tau*x**2*Derivative(G(x), x) + 2*tau*x**2*Derivative(G(x), (x, 2)) - tau*x*G(x) + tau*x*Derivative(G(x), x) - 2*tau*G(x) - 2*tau*Derivative(G(x), x) - tau*Derivative(G(x), (x, 2)) - x**4*Derivative(F(x), (x, 2)) - x**3*Derivative(F(x), x) + x**2*F(x) + 2*x**2*Derivative(F(x), x) + 2*x**2*Derivative(F(x), (x, 2)) - 2*x**2*Derivative(G(x), x) - x*F(x) + x*G(x) + x*Derivative(F(x), x) - 2*F(x) + 2*G(x) - 2*Derivative(F(x), x) - Derivative(F(x), (x, 2)) + 2*Derivative(G(x), x)
+(0, 1) -k*t2(x) + tau*x**2*Derivative(G(x), (x, 2)) + tau*x*Derivative(G(x), x) - tau*G(x) - tau*Derivative(G(x), x) - tau*Derivative(G(x), (x, 2)) + x**2*Derivative(F(x), (x, 2)) + x*Derivative(F(x), x) - F(x) - Derivative(F(x), x) - Derivative(F(x), (x, 2)) + Derivative(G(x), x)
+(1, 1) -k*t3(x) - tau*Derivative(G(x), (x, 2)) - Derivative(F(x), (x, 2))
+
+s1c_conserve.py
+div T (primary family): [(C1*x + C1 + C3*x)/(x + 1), -C3/(x + 1)**2]
+C1  div: [1, 0] | (0,1) residual: -A - B | d/2 = -A*x - A - B*x - B - k*(x + 1)
+C2  div: [0, 0] | (0,1) residual: -A - B | d/2 = -A*x - A - B*x - B
+C3  div: [x/(x + 1), -1/(x**2 + 2*x + 1)] | (0,1) residual: (-A*x - A - B*x - B - k)/(x + 1) | d/2 = -A*x - A - B*x - B - k*x - k
+
+s1d_charged.py
+div T_tot * e^tau z^2: [C1*x**2 + 2*C1*x + C1 + C3*x**2 + C3*x - s_np*x**2 - 2*s_np*x - s_np - s_p*x - s_p, -C3 - s_p]
+conservation solutions: [{C1: s_np + s_p, C3: -s_p}]
+case {C1: s_np + s_p, C3: -s_p}  (0,1) cond: [{A: -B - k*s_np}]  d/2 = 0
