@@ -126,6 +126,7 @@ def pdet(Mz, x):
 
 
 acc = {key: 0.0 for key in ["n_all", "rho1e3", "rho1e4", "yi_rho22gt8"] + [f"{k}{s}" for k in ("a", "b", "c3", "q3") for s in ("", "_q2")]}
+acc.update(boundary_events=0,boundary_harmonic=0.,boundary_cubic=0.)
 mass_hist = {k: np.zeros(8) for k in ("a", "c3")}
 mbins = np.logspace(4, 9, 9)
 nrows = 0
@@ -155,6 +156,10 @@ for chunk in pd.read_csv(CAT, sep=r"\s+", header=None, usecols=[0, 1, 2, 9, 10, 
                                       "q3": rhok * g_c(qk)}.items()}
     P = pdet(Mzk, x)
     near = qk <= float(os.environ.get("POPULATIONS_QNEAR", "2.0"))
+    boundary = qk == float(os.environ.get("POPULATIONS_QNEAR", "2.0"))
+    acc["boundary_events"] += int(boundary.sum())
+    acc["boundary_harmonic"] += (rk[boundary]*P["a"][boundary]).sum()
+    acc["boundary_cubic"] += (rk[boundary]*P["c3"][boundary]).sum()
     for k in P:
         acc[k] += (rk * P[k]).sum()
         acc[k + "_q2"] += (rk * P[k] * near).sum()
@@ -164,7 +169,7 @@ for chunk in pd.read_csv(CAT, sep=r"\s+", header=None, usecols=[0, 1, 2, 9, 10, 
 print(f"[{LABEL}] rows {nrows}; total merger rate {acc['n_all']:.4g}/yr; N(rho_fo >= 1e3) {acc['rho1e3']:.4g}/yr,"
       f" N(rho_fo >= 1e4) {acc['rho1e4']:.4g}/yr (our convention, face-on, sky-rms); Yi+24-like N(rho22 > 8, q < 10) per 4 yr"
       f" = {4*acc['yi_rho22gt8']:.4g}")
-print(f"[{LABEL}] (6,6) per yr, isotropic orientation [q <= 2 only]: a (whole h66 SNR 5) {acc['a']:.4g} [{acc['a_q2']:.4g}];"
+print(f"[{LABEL}] (6,6) per yr, isotropic orientation [q <= {os.environ.get('POPULATIONS_QNEAR','2.0')}]: a (whole h66 SNR 5) {acc['a']:.4g} [{acc['a_q2']:.4g}];"
       f" b (NL part SNR 5) {acc['b']:.4g} [{acc['b_q2']:.4g}]; c3 (Z66 3 sigma, quad fixed) {acc['c3']:.4g} [{acc['c3_q2']:.4g}];"
       f" q3 (quad free) {acc['q3']:.4g} [{acc['q3_q2']:.4g}]")
 for k in ("a", "c3"):
@@ -172,6 +177,8 @@ for k in ("a", "c3"):
     if tot > 0:
         print(f"[{LABEL}] M_z distribution of {k}-detections: " + ", ".join(
             f"{mbins[i]:.0e}-{mbins[i+1]:.0e}: {mass_hist[k][i]/tot:.2f}" for i in range(8) if mass_hist[k][i] > 0.005 * tot))
-with open(TRACK / "data" / "s6b_population_results.csv", "a", newline="", encoding="utf-8") as f:
+output_file=Path(os.environ.get("POPULATIONS_RESULT",str(TRACK.parents[1]/"generated/lisa/population_results.csv")))
+output_file.parent.mkdir(parents=True,exist_ok=True)
+with open(output_file, "a", newline="", encoding="utf-8") as f:
     w = csv.writer(f)
     w.writerow([LABEL, TSCALE, int(NOQBOOST)] + [f"{k}={acc[k]:.6g}" for k in sorted(acc)])

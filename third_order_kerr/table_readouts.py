@@ -28,16 +28,8 @@ def lines(root,key):
             K=-1000j*(2*w0-w0.conjugate()-w1)*z
             yield f"{c:g} | {z:.10g} | {r['ratio'] or '—'} | {r['difference'] or '—'} | {K:.10g} | {abs(K):.10g}"
     elif key=='kerracc':
-        a={float(r['chi']):r for r in rows(root/'third_order_kerr/resolution/adopted.csv')}
-        ladder=rows(root/'third_order_kerr/resolution/ladder.csv')
-        yield 'spin | assigned complex error | basis | adopted neutral grid | change of horizon fill'
-        for r in conf:
-            c=float(r['chi']);item=a[c]
-            sel=next((x for x in ladder if x['native']==item['native'] and x['lip']==item['lip']),None)
-            grid='pending';delta='unavailable'
-            if sel:
-                same=('chi','neutral_radial','neutral_angular','harmonic_radial','harmonic_angular','ell_max','cubic_radial','cubic_angular','lip','least_squares')
-                alt=next((x for x in ladder if x['fill']!=sel['fill'] and all(x[k]==sel[k] for k in same)),None)
-                grid=sel['neutral_radial']+' × '+sel['neutral_angular']
-                if alt:delta=f"{abs(complex(float(alt['real'])-float(sel['real']),float(alt['imag'])-float(sel['imag']))):.5g}"
-            yield f"{c:g} | {float(item['error']):.8g} | {r['basis']} | {grid} | {delta}"
+        yield 'spin | levels | resolution | source | polar | curvature truncation | fourth harmonic | contour | edge | assigned | quadrature (one significant digit)'
+        keys='chi levels resolution source polar truncation harmonic_metric contour edge assigned_error quadrature_one_digit'.split()
+        signs={(r['chi'],r['term']):r['relation'] for r in rows(root/'third_order_kerr/resolution/budget_relations.csv')}
+        for r in rows(root/'third_order_kerr/resolution/error_budget.csv'):
+            yield ' | '.join((signs.get((r['chi'],k),'=').strip('=')+r[k]) if r[k] else '—' for k in keys)

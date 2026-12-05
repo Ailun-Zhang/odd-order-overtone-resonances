@@ -1,0 +1,204 @@
+topic,physical_quantity,stored_token,value
+barriertd,"Fundamental amplitude from the localized real initial data (real, imaginary)",0.661737523105360,0.66173752310536
+barriertd,"Fundamental amplitude from the localized real initial data (real, imaginary)",-0.077017868145410,-0.07701786814541001
+barriertd,Odd cubic predicted and fitted right-going secular coefficients,0.0244162,0.0244162
+barriertd,Odd cubic predicted and fitted right-going secular coefficients,+0.2097842,0.2097842
+barriertd,Odd cubic predicted and fitted right-going secular coefficients,0.0245103,0.0245103
+barriertd,Odd cubic predicted and fitted right-going secular coefficients,+0.2100614,0.2100614
+barriertd,Relative discrepancy of the secular fit (percent),0.139,0.139
+barriertd,"Spurious secular magnitudes, even cubic and even/odd quadratic",1.6e-6,1.6e-06
+barriertd,"Spurious secular magnitudes, even cubic and even/odd quadratic",1.4e-6,1.4e-06
+barriertd,"Spurious secular magnitudes, even cubic and even/odd quadratic",4.9e-8,4.9e-08
+deric,Maximum relative discrepancy of the derivative-vertex fit,9.83e-6,9.830000000000001e-06
+barscan,"Coincident single-mode drive, imaginary component",0.0892857142857,0.08928571428569999
+barscan,Logarithmic slope for the three smallest positive distances,-0.99867,-0.9986699999999999
+barscan,Complex sum of split coefficients and relative drive agreement,0.003202,0.003202
+barscan,Complex sum of split coefficients and relative drive agreement,-0.000656,-0.000656
+barscan,Complex sum of split coefficients and relative drive agreement,7.45e-10,7.45e-10
+barscan,Split and regular condition numbers at d=0.003,3275,3275
+barscan,Split and regular condition numbers at d=0.003,27.76,27.76
+barscan,"Fraction of cubic power absorbed, positive branch (percent)",99.06,99.06
+scalarval,Spectral frequency and inhomogeneous radial checks,4.39e-14,4.39e-14
+scalarval,Spectral frequency and inhomogeneous radial checks,7.82e-12,7.82e-12
+scan,Withheld-drive prediction and circle-residue agreement,4.0e-8,4e-08
+scan,Withheld-drive prediction and circle-residue agreement,3.4e-9,3.4e-09
+scan,Amplitude growth from spin zero to 0.8,2.48,2.48
+scan,"First overtone, physical drive and regular amplitude at 0.99",0.00122120,0.0012212
+scan,"First overtone, physical drive and regular amplitude at 0.99",0.00125153,0.00125153
+scan,"First overtone, physical drive and regular amplitude at 0.99",0.222,0.222
+removable,"Off-shell removable-vertex residue range, units of 1e-4",1.081,1.081
+removable,"Off-shell removable-vertex residue range, units of 1e-4",1.780,1.78
+parityder,"Derivative residue (real, imaginary), peak-law imaginary prediction",-0.0000040371,-4.0371e-06
+parityder,"Derivative residue (real, imaginary), peak-law imaginary prediction",+0.0266348213,0.0266348213
+parityder,"Derivative residue (real, imaginary), peak-law imaginary prediction",0.0266347231,0.0266347231
+bianchi,Normalized second-order Einstein residual,1.3e-9,1.3e-09
+bianchi,Relative cubic Bianchi residual,7.2e-11,7.2e-11
+rwcompare,Empirical radial spread in the on-shell coefficient,2e-6,2e-06
+rwcompare,Published zero-spin marker and relative complex difference in percent,0.073204,0.07320400000000001
+rwcompare,Published zero-spin marker and relative complex difference in percent,+0.012453,0.012453
+rwcompare,Published zero-spin marker and relative complex difference in percent,83.43,83.43000000000001
+rwcompare,Physical and comparison couplings converted to the drive (real and imaginary),0.00141385,0.00141385
+rwcompare,Physical and comparison couplings converted to the drive (real and imaginary),-0.00351766,-0.00351766
+rwcompare,Physical and comparison couplings converted to the drive (real and imaginary),0.00085021,0.00085021
+rwcompare,Physical and comparison couplings converted to the drive (real and imaginary),-0.00188611,-0.00188611
+rwscan,"Fixed-source first-overtone residue, pole part and regular part",0.00605018,0.00605018
+rwscan,"Fixed-source first-overtone residue, pole part and regular part",-0.00210627,-0.00210627
+rwscan,"Fixed-source first-overtone residue, pole part and regular part",0.191060,0.19106
+rwscan,"Fixed-source first-overtone residue, pole part and regular part",-0.127928,-0.127928
+rwscan,"Fixed-source first-overtone residue, pole part and regular part",-0.056088,-0.056088
+rwscan,"Fixed-source first-overtone residue, pole part and regular part",+0.145186,0.145186
+rwscan,"Pole fraction of summed moduli, percent",59.63,59.63
+rwscan,Two monopole coordinate changes: on-shell bound and complex residue changes,2e-15,2e-15
+rwscan,Two monopole coordinate changes: on-shell bound and complex residue changes,-0.02611791,-0.02611791
+rwscan,Two monopole coordinate changes: on-shell bound and complex residue changes,-0.01559704,-0.01559704
+rwscan,Two monopole coordinate changes: on-shell bound and complex residue changes,-0.00640905,-0.00640905
+rwscan,Two monopole coordinate changes: on-shell bound and complex residue changes,+0.01819062,0.01819062
+rwscan,Second-to-first overtone Laurent ratio at drive,3.32307,3.32307
+bondi,Sum versus separately assembled Bondi strain,4.8e-12,4.8e-12
+bondi,Monopole and dipole boundary identities,3.0e-11,3e-11
+bondi,Monopole and dipole boundary identities,3.4e-9,3.4e-09
+green,Agreement of the two radial Green representations,2.4e-10,2.4e-10
+neutralrw,Constraint residual with both low exchanges removed,0.116882,0.116882
+neutralrw,Change under lateral continuation,0.001411,0.001411
+channels,Maximum Einstein and Bianchi residuals across overtone controls,2.529e-09,2.529e-09
+channels,Maximum Einstein and Bianchi residuals across overtone controls,7.968e-10,7.968e-10
+channels,Complex distance from digitized 00c1 marker,2.2869e-9,2.2869e-09
+channels,11c0 departure from unit modulus and change with contour angle,0.27638,0.27638
+channels,11c0 departure from unit modulus and change with contour angle,9.41949e-06,9.419489999999999e-06
+helicity,Closure of ordered cubic helicity sum,1.5e-10,1.5e-10
+helicity,Forbidden-channel residual,1.0e-8,1e-08
+helicity,Quadrupole self/cross neutral strains,+0.000207486,0.000207486
+helicity,Quadrupole self/cross neutral strains,-0.012656161,-0.012656161
+helicity,Quadrupole self/cross neutral strains,+0.044139568,0.044139568
+helicity,Second-order total quadrupole strain,-0.025104839,-0.025104839
+helicity,Residual distances after removal of both mirror groups,1.2e-5,1.2e-05
+helicity,Residual distances after removal of both mirror groups,2.0e-5,2e-05
+helicity,Residual distances after removal of both mirror groups,1.6e-4,0.00016
+timedomain,Quadratic 44 and cubic 66 calibration windows,1.8e-9,1.8e-09
+timedomain,Quadratic 44 and cubic 66 calibration windows,1.6e-7,1.6e-07
+timedomain,"Window estimate, excursion, empirical radius, discrepancies and radii",0.13432,0.13432
+timedomain,"Window estimate, excursion, empirical radius, discrepancies and radii",+0.01673,0.01673
+timedomain,"Window estimate, excursion, empirical radius, discrepancies and radii",0.01916,0.01916
+timedomain,"Window estimate, excursion, empirical radius, discrepancies and radii",0.020,0.02
+timedomain,"Window estimate, excursion, empirical radius, discrepancies and radii",0.00084,0.00084
+timedomain,"Window estimate, excursion, empirical radius, discrepancies and radii",0.06127,0.06127
+timedomain,"Window estimate, excursion, empirical radius, discrepancies and radii",3.1,3.1
+timedomain,Independent causal impulse coefficient,0.135014,0.135014
+timedomain,Independent causal impulse coefficient,+0.017141,0.017141
+kerrgrids,"40 to 64 neutral grid, total and channel-group distances; comparison offsets",4.37e-4,0.000437
+kerrgrids,"40 to 64 neutral grid, total and channel-group distances; comparison offsets",3.82e-4,0.000382
+kerrgrids,"40 to 64 neutral grid, total and channel-group distances; comparison offsets",5.7e-5,5.7e-05
+kerrgrids,"40 to 64 neutral grid, total and channel-group distances; comparison offsets",3.68e-4,0.000368
+kerrgrids,"40 to 64 neutral grid, total and channel-group distances; comparison offsets",1.40e-5,1.4e-05
+kerrgrids,"Horizon-fill spread, lip resolution and benchmark errors",4.3e-5,4.3e-05
+kerrgrids,"Horizon-fill spread, lip resolution and benchmark errors",1e-5,1e-05
+kerrgrids,"Horizon-fill spread, lip resolution and benchmark errors",1e-4,0.0001
+kerrgrids,"Horizon-fill spread, lip resolution and benchmark errors",3e-5,3e-05
+kerrgrids,Fixed-field change in curvature truncation at 0.98,1.1e-3,0.0011
+kerrzero,Kerr code at zero spin and independent helicity result,0.1349048,0.1349048
+kerrzero,Kerr code at zero spin and independent helicity result,+0.0169720,0.016972
+kerrzero,Kerr code at zero spin and independent helicity result,0.1349724,0.1349724
+kerrzero,Kerr code at zero spin and independent helicity result,+0.0172575,0.0172575
+kerrzero,Kerr code at zero spin and independent helicity result,0.21,0.21
+kerrzero,Standard and mirror-pair zero-spin channel uncertainties,3e-5,3e-05
+kerrzero,Standard and mirror-pair zero-spin channel uncertainties,1.3e-4,0.00013
+strain20,"Benchmark neutral strain, leakage, self pair and cross pairs",-0.070779968,-0.070779968
+strain20,"Benchmark neutral strain, leakage, self pair and cross pairs",4.6e-9,4.6e-09
+strain20,"Benchmark neutral strain, leakage, self pair and cross pairs",-0.035409951,-0.035409951
+strain20,"Benchmark neutral strain, leakage, self pair and cross pairs",+0.026292809,0.026292809
+strain20,"Benchmark neutral strain, leakage, self pair and cross pairs",+3.99e-5,3.99e-05
+tensor,Kerr family and pure-gauge tests of the third variation,1.5e-12,1.5e-12
+tensor,Kerr family and pure-gauge tests of the third variation,2.3e-14,2.3e-14
+mstcheck,"Maximum complex pole discrepancy, radial Leaver versus two-sided MST",1.13e-22,1.13e-22
+mstratio,Bound on higher reflected terms in the cubic numerator,9.86e-9,9.86e-09
+smallquad,First imaginary and second real coefficients of the even-order detuning,0.0111092229,0.0111092229
+smallquad,First imaginary and second real coefficients of the even-order detuning,+0.1146142,0.1146142
+smallquad,Limiting distance of the supplementary quadratic,0.002370710,0.00237071
+ode,Bound on scaled independent shooting difference,4.7e-10,4.7e-10
+nrchecks,"NR quadratic-to-sixth-harmonic modulus, spread and phase; theory comparison",0.538,0.538
+nrchecks,"NR quadratic-to-sixth-harmonic modulus, spread and phase; theory comparison",0.010,0.01
+nrchecks,"NR quadratic-to-sixth-harmonic modulus, spread and phase; theory comparison",-1.5,-1.5
+nrchecks,"NR quadratic-to-sixth-harmonic modulus, spread and phase; theory comparison",0.5328,0.5328000000000001
+nrchecks,"NR quadratic-to-sixth-harmonic modulus, spread and phase; theory comparison",-0.55,-0.55
+nrchecks,"Quadratic fourth-harmonic controls in 0001 and 0004, central ratios and fit spreads",0.998,0.998
+nrchecks,"Quadratic fourth-harmonic controls in 0001 and 0004, central ratios and fit spreads",0.006,0.006
+nrchecks,"Quadratic fourth-harmonic controls in 0001 and 0004, central ratios and fit spreads",1.001,1.001
+nrchecks,"Quadratic fourth-harmonic controls in 0001 and 0004, central ratios and fit spreads",0.001,0.001
+fitnr,"Two-mode frequency and damping offsets in percent, and size relative to drive",-10.3,-10.3
+fitnr,"Two-mode frequency and damping offsets in percent, and size relative to drive",-30.4,-30.4
+fitnr,"Two-mode frequency and damping offsets in percent, and size relative to drive",50,50
+fitnr,"Two-mode frequency and damping offsets in percent, and size relative to drive",100,100
+ky,Relative agreement of reduced Kerr coupling with published Table I at the benchmark spin,6e-5,6e-05
+nrchecks,"Synthetic injection modulus bias in 0001 and 0004, percent",+5.6,5.6
+nrchecks,"Synthetic injection modulus bias in 0001 and 0004, percent",+3.1,3.1
+nrchecks,"Displaced-mode controls: spread of recovered modulus, percent",2.4,2.4
+nrchecks,"Displaced-mode controls: spread of recovered modulus, percent",4.9,4.9
+nrnoise,Remnant spin range of equal-mass extrapolated controls,0.369,0.369
+nrnoise,Remnant spin range of equal-mass extrapolated controls,0.941,0.9409999999999999
+nrnoise,"Extrapolated quadratic ratio, uncertainty, and cubic ratio range",1.12,1.12
+nrnoise,"Extrapolated quadratic ratio, uncertainty, and cubic ratio range",0.56,0.5600000000000001
+nrnoise,"Extrapolated quadratic ratio, uncertainty, and cubic ratio range",0.77,0.77
+nrnoise,"Extrapolated quadratic ratio, uncertainty, and cubic ratio range",2.80,2.8
+nrnoise,"RMS h44 and h66 differences from extracted waveforms, percent",1.1,1.1
+nrnoise,"RMS h44 and h66 differences from extracted waveforms, percent",1.8,1.8
+nrext,Sensitivity to an unmeasured 012 correction: percent changes of medians,1.2,1.2
+nrext,Sensitivity to an unmeasured 012 correction: percent changes of medians,1.7,1.7
+nrext,Sensitivity to an unmeasured 012 correction: percent changes of medians,0.6,0.6
+fitnr,Untracked 0305 content versus drive for two through five tones,46,46
+fitnr,Untracked 0305 content versus drive for two through five tones,15.7,15.7
+fitnr,Untracked 0305 content versus drive for two through five tones,2.3,2.3
+orientation,"First-overtone mixing, and 60, 70 and 80 degree LISA threshold",0.0677,0.0677
+orientation,"First-overtone mixing, and 60, 70 and 80 degree LISA threshold",-0.0321,-0.0321
+orientation,"First-overtone mixing, and 60, 70 and 80 degree LISA threshold",11879,11879
+orientation,"First-overtone mixing, and 60, 70 and 80 degree LISA threshold",7454,7454
+orientation,"First-overtone mixing, and 60, 70 and 80 degree LISA threshold",6087,6087
+swing,Ratio between SNR conventions for one-million-solar-mass sources,2.43,2.43
+swing,Ratio between SNR conventions for one-million-solar-mass sources,2.56,2.56
+drivepop,Annual central on-ladder sensitivity and detector bracket,0.0014,0.0014
+drivepop,Annual central on-ladder sensitivity and detector bracket,0.0048,0.0048
+drivepop,Annual central on-ladder sensitivity and detector bracket,0.017,0.017
+ratecheck,Independent catalog-check detection counts and literature predictions,27.4,27.4
+ratecheck,Independent catalog-check detection counts and literature predictions,28,28
+ratecheck,Independent catalog-check detection counts and literature predictions,287.5,287.5
+ratecheck,Independent catalog-check detection counts and literature predictions,277,277
+ratecheck,Independent catalog-check detection counts and literature predictions,5.4,5.4
+ratecheck,Independent catalog-check detection counts and literature predictions,5,5
+ratecheck,Independent catalog-check detection counts and literature predictions,7342,7342
+ratecheck,Independent catalog-check detection counts and literature predictions,6704,6704
+ratecheck,Independent catalog-check detection counts and literature predictions,10.2,10.2
+ratecheck,Independent catalog-check detection counts and literature predictions,11,11
+massratio,Observed sixth- to second-harmonic white-noise norm ratio for 0305,0.0064,0.0064
+throatscalar,Synchronous scalar angular factor,0.367778198683,0.367778198683
+throatscalar,Absolute two-half overlap at 70 digits,6.4e-72,6.4e-72
+mapvertex,Projected derivative source multiplier,0.268402379522,0.268402379522
+mapvertex,Projected derivative source multiplier,-0.105935698406,-0.105935698406
+mapvertex,Magnitude of finite-part derivative overlap,2.27e-21,2.27e-21
+spinvertex,"Spin-weighted projected multipliers, s=-1 and -2",-0.098494839811,-0.098494839811
+spinvertex,"Spin-weighted projected multipliers, s=-1 and -2",+0.181409639711,0.181409639711
+mapvertex,"Derivative cycle extrema, in units of 1e-4",1.0290,1.029
+mapvertex,"Derivative cycle extrema, in units of 1e-4",3.0935,3.0935
+scalarmatch,"Scalar 22 phase-cycle extrema for residue and drive, units of 1e-4",0.964,0.964
+scalarmatch,"Scalar 22 phase-cycle extrema for residue and drive, units of 1e-4",3.59,3.59
+scalarmatch,"Scalar 22 phase-cycle extrema for residue and drive, units of 1e-4",2.02,2.02
+scalarmatch,"Scalar 22 phase-cycle extrema for residue and drive, units of 1e-4",3.97,3.97
+scalarmatch,"Scalar resonant response over damping rate, units of 1e-4",1.285,1.285
+scalarmatch,"Scalar resonant response over damping rate, units of 1e-4",4.771,4.771
+scalarmatch,Scalar 33 synchronous weight and reflection amplitude,1.93783540200,1.937835402
+scalarmatch,Scalar 33 synchronous weight and reflection amplitude,5.16e-6,5.16e-06
+wave,Fixed-radius powers for the quadrupole and fourth multipole,-0.000136,-0.000136
+wave,Fixed-radius powers for the quadrupole and fourth multipole,-0.000159,-0.000159
+wave,"Outgoing quadrupole memory at epsilon=1e-5, multiplied by epsilon",-0.11322115,-0.11322115
+slope,Complex surface-density coefficient,0.35233603,0.35233603
+slope,Complex surface-density coefficient,+1.46392734,1.46392734
+clock,"Complex clock prefactor, maximum reflected term, ratio to flux estimate",0.0198944,0.0198944
+clock,"Complex clock prefactor, maximum reflected term, ratio to flux estimate",-0.0816039,-0.08160389999999999
+clock,"Complex clock prefactor, maximum reflected term, ratio to flux estimate",1.7248e-6,1.7248e-06
+clock,"Complex clock prefactor, maximum reflected term, ratio to flux estimate",3.018e-4,0.0003018
+mouth,Four-dimensional coefficient-ratio residual at large mouth radius,1.429e-9,1.429e-09
+flux,Limiting horizon/infinity energy and angular momentum ratios,-0.0124161,-0.0124161
+flux,Fractional surface-gravity coefficient,0.00221314,0.00221314
+flux,Analytic throat coefficients for the flux-assigned drive,-0.00135358,-0.00135358
+flux,Analytic throat coefficients for the flux-assigned drive,+0.00555220,0.0055522
+flux,Full-exterior versus throat prediction at epsilon=1e-4 (percent),0.074,0.074
+flux,Amplitude at one damping time and modulus of flux-assigned drive,9.35,9.35
+flux,Amplitude at one damping time and modulus of flux-assigned drive,0.00571481,0.00571481

@@ -75,7 +75,7 @@
     "label": "cond",
     "title": "Template condition numbers",
     "record": "pair_and_models/pair/multiple_overtone_basis.py",
-    "readout": null
+    "readout": "table_data/cond.txt"
   },
   "S14": {
     "label": "ptscan",

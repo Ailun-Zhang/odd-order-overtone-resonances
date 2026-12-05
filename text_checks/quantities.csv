@@ -1,0 +1,608 @@
+case,quantity,value,calculation
+K0,z,0.13607125208067228,|z|
+K0,real_z,0.134972446616,Re z
+K0,imag_z,0.017257586659,Im z
+K0,drive,0.0037911669314626057,|−i Δ z|
+K0,c1_re,0.005655412274724287,Re(ε K/κ)
+K0,c1_im,-0.01407065951682249,Im(ε K/κ)
+K0,c1_abs,0.015164667725850423,|ε K/κ|
+K0,epsilon,1.0,sqrt(1−χ²)
+K0.1,z,0.15686058964092925,|z|
+K0.1,real_z,0.1556477,Re z
+K0.1,imag_z,0.0194689,Im z
+K0.1,drive,0.004061862641336856,|−i Δ z|
+K0.1,c1_re,0.0058846229004258675,Re(ε K/κ)
+K0.1,c1_im,-0.015100639283478259,Im(ε K/κ)
+K0.1,c1_abs,0.01620672988143948,|ε K/κ|
+K0.1,epsilon,0.99498743710662,sqrt(1−χ²)
+K0.2,z,0.1812542294424326,|z|
+K0.2,real_z,0.1798199,Re z
+K0.2,imag_z,0.0227574,Im z
+K0.2,drive,0.004320915162101235,|−i Δ z|
+K0.2,c1_re,0.006083650658903291,Re(ε K/κ)
+K0.2,c1_im,-0.01599090792455687,Im(ε K/κ)
+K0.2,c1_abs,0.017109060219405104,|ε K/κ|
+K0.2,epsilon,0.9797958971132712,sqrt(1−χ²)
+K0.3,z,0.2102613706368576,|z|
+K0.3,real_z,0.2084185,Re z
+K0.3,imag_z,0.0277772,Im z
+K0.3,drive,0.004560163755589795,|−i Δ z|
+K0.3,c1_re,0.006253308786542866,Re(ε K/κ)
+K0.3,c1_im,-0.016687380930370255,Im(ε K/κ)
+K0.3,c1_abs,0.017820565453855245,|ε K/κ|
+K0.3,epsilon,0.9539392014169457,sqrt(1−χ²)
+K0.3,rho_abs,4.558690957546881,|(R1/R0) κ/Δ|
+K0.3,rho_arg,-85.52790628073733,arg rho (degrees)
+K0.3,rho_distance,3.5625889242762088,|rho+i|
+K0.3,pole_ratio,4.921299808060459,|R1/Δ|/|Z(Ω)|
+K0.3,native_diff,0.00497559475917668,|Z(Ω)/z−1|
+K0.3,n0_re,-0.21579876642620835,Re fundamental modal part
+K0.3,n0_im,0.22968113249782568,Im fundamental modal part
+K0.3,n1_re,0.7636346344663869,Re first-overtone modal part
+K0.3,n1_im,-0.6951664786378855,Im first-overtone modal part
+K0.3,native_re,0.20786815215035176,Re Z(Ω)
+K0.3,native_im,0.028666919145084017,Im Z(Ω)
+K0.3,radial_band0,5.367230398187947,|band contribution/R1|
+K0.3,radial_band1,0.2835073173432009,|band contribution/R1|
+K0.3,radial_band2,0.0,|band contribution/R1|
+K0.3,radial_band3,21.196258793589845,|band contribution/R1|
+K0.3,radial_band4,16.18034407628586,|band contribution/R1|
+K0.3,continuation_ratio,0.6355362801895761,|R1 at fixed physical source / R1 at fixed factored source|
+K0.4,z,0.24483619501007198,|z|
+K0.4,real_z,0.2422675,Re z
+K0.4,imag_z,0.0353726,Im z
+K0.4,drive,0.00475718355190695,|−i Δ z|
+K0.4,c1_re,0.006371243126572094,Re(ε K/κ)
+K0.4,c1_im,-0.017085129414571982,Im(ε K/κ)
+K0.4,c1_abs,0.018234428592378893,|ε K/κ|
+K0.4,epsilon,0.916515138991168,sqrt(1−χ²)
+K0.5,z,0.2873620677076395,|z|
+K0.5,real_z,0.28351,Re z
+K0.5,imag_z,0.0468939,Im z
+K0.5,drive,0.004896699030709441,|−i Δ z|
+K0.5,c1_re,0.006425631507984439,Re(ε K/κ)
+K0.5,c1_im,-0.017107805255281317,Im(ε K/κ)
+K0.5,c1_abs,0.018274729571980904,|ε K/κ|
+K0.5,epsilon,0.8660254037844386,sqrt(1−χ²)
+K0.5,rho_abs,3.5812422540231315,|(R1/R0) κ/Δ|
+K0.5,rho_arg,-85.3372562209125,arg rho (degrees)
+K0.5,rho_distance,2.585829872737431,|rho+i|
+K0.5,pole_ratio,4.633305748968529,|R1/Δ|/|Z(Ω)|
+K0.5,native_diff,0.0025299170458275054,|Z(Ω)/z−1|
+K0.5,n0_re,-0.2586407009202111,Re fundamental modal part
+K0.5,n0_im,0.4314929051987559,Im fundamental modal part
+K0.5,n1_re,0.7741281306120418,Re first-overtone modal part
+K0.5,n1_im,-1.0812272382385808,Im first-overtone modal part
+K0.5,native_re,0.2830542422673688,Re Z(Ω)
+K0.5,native_im,0.047460307166604716,Im Z(Ω)
+K0.5,radial_band0,9.779409478218039,|band contribution/R1|
+K0.5,radial_band1,1.5221547470207146,|band contribution/R1|
+K0.5,radial_band2,4.753582648183997,|band contribution/R1|
+K0.5,radial_band3,5.025633303397982,|band contribution/R1|
+K0.5,radial_band4,10.373540778561207,|band contribution/R1|
+K0.5,continuation_ratio,0.6673787407137097,|R1 at fixed physical source / R1 at fixed factored source|
+K0.6,z,0.3411359096792948,|z|
+K0.6,real_z,0.3349174,Re z
+K0.6,imag_z,0.0648386,Im z
+K0.6,drive,0.0049344914914154665,|−i Δ z|
+K0.6,c1_re,0.006399504922482888,Re(ε K/κ)
+K0.6,c1_im,-0.016571422694537558,Im(ε K/κ)
+K0.6,c1_abs,0.017764169369095677,|ε K/κ|
+K0.6,epsilon,0.8,sqrt(1−χ²)
+K0.692085,z,0.4083661408563276,|z|
+K0.692085,real_z,0.398327,Re z
+K0.692085,imag_z,0.0899917,Im z
+K0.692085,drive,0.004832005798737315,|−i Δ z|
+K0.692085,c1_re,0.006240127262016428,Re(ε K/κ)
+K0.692085,c1_im,-0.015425263702827431,Im(ε K/κ)
+K0.692085,c1_abs,0.01663964989258867,|ε K/κ|
+K0.692085,epsilon,0.7218160103343512,sqrt(1−χ²)
+K0.692085,rho_abs,2.5085050963062976,|(R1/R0) κ/Δ|
+K0.692085,rho_arg,-87.20557039865716,arg rho (degrees)
+K0.692085,rho_distance,1.5104811959415645,|rho+i|
+K0.692085,pole_ratio,4.5658343991258326,|R1/Δ|/|Z(Ω)|
+K0.692085,native_diff,0.0011134352218005175,|Z(Ω)/z−1|
+K0.692085,n0_re,-0.19369316795429276,Re fundamental modal part
+K0.692085,n0_im,0.9402976326306687,Im fundamental modal part
+K0.692085,n1_re,0.46444826575147063,Re first-overtone modal part
+K0.692085,n1_im,-1.8044534690619953,Im first-overtone modal part
+K0.692085,native_re,0.39797717300673774,Re Z(Ω)
+K0.692085,native_im,0.09028215375528362,Im Z(Ω)
+K0.692085,radial_band0,20.19937275333023,|band contribution/R1|
+K0.692085,radial_band1,13.376968746884119,|band contribution/R1|
+K0.692085,radial_band2,20.49142150271401,|band contribution/R1|
+K0.692085,radial_band3,37.24313109627787,|band contribution/R1|
+K0.692085,radial_band4,1.7017873149999223,|band contribution/R1|
+K0.692085,continuation_ratio,0.7915367739180287,|R1 at fixed physical source / R1 at fixed factored source|
+K0.75,z,0.46746515368361946,|z|
+K0.75,real_z,0.4534997,Re z
+K0.75,imag_z,0.1134094,Im z
+K0.75,drive,0.004662955380816551,|−i Δ z|
+K0.75,c1_re,0.006048721180906718,Re(ε K/κ)
+K0.75,c1_im,-0.01426499392400912,Im(ε K/κ)
+K0.75,c1_abs,0.015494420917748641,|ε K/κ|
+K0.75,epsilon,0.6614378277661477,sqrt(1−χ²)
+K0.8,z,0.5394453564448303,|z|
+K0.8,real_z,0.5201645,Re z
+K0.8,imag_z,0.1429342,Im z
+K0.8,drive,0.0044191902906719595,|−i Δ z|
+K0.8,c1_re,0.005800148661081998,Re(ε K/κ)
+K0.8,c1_im,-0.01289719822438511,Im(ε K/κ)
+K0.8,c1_abs,0.014141408930150267,|ε K/κ|
+K0.8,epsilon,0.5999999999999999,sqrt(1−χ²)
+K0.8,rho_abs,1.8965144656731852,|(R1/R0) κ/Δ|
+K0.8,rho_arg,-90.28659608043799,arg rho (degrees)
+K0.8,rho_distance,0.8965409297516417,|rho+i|
+K0.8,pole_ratio,4.6861061180667125,|R1/Δ|/|Z(Ω)|
+K0.8,native_diff,0.000541569336436909,|Z(Ω)/z−1|
+K0.8,n0_re,0.18415031787322858,Re fundamental modal part
+K0.8,n0_im,1.6413519750465888,Im fundamental modal part
+K0.8,n1_re,-0.2942977110670997,Re first-overtone modal part
+K0.8,n1_im,-2.5097409977291028,Im first-overtone modal part
+K0.8,native_re,0.5199115797002554,Re Z(Ω)
+K0.8,native_im,0.14308042321575373,Im Z(Ω)
+K0.8,radial_band0,35.47867255404657,|band contribution/R1|
+K0.8,radial_band1,42.39592457441798,|band contribution/R1|
+K0.8,radial_band2,78.00291206666057,|band contribution/R1|
+K0.8,radial_band3,69.68444118277547,|band contribution/R1|
+K0.8,radial_band4,0.3996322766157272,|band contribution/R1|
+K0.8,continuation_ratio,0.9956128835616328,|R1 at fixed physical source / R1 at fixed factored source|
+K0.825,z,0.5881343145282122,|z|
+K0.825,real_z,0.5648829,Re z
+K0.825,imag_z,0.1637354,Im z
+K0.825,drive,0.004249354829197969,|−i Δ z|
+K0.825,c1_re,0.0056355038195934366,Re(ε K/κ)
+K0.825,c1_im,-0.012048812756874491,Im(ε K/κ)
+K0.825,c1_abs,0.013301608630194833,|ε K/κ|
+K0.825,epsilon,0.5651327277728658,sqrt(1−χ²)
+K0.825,rho_abs,1.7575532177510007,|(R1/R0) κ/Δ|
+K0.825,rho_arg,-91.32171584919797,arg rho (degrees)
+K0.825,rho_distance,0.7581702390903774,|rho+i|
+K0.825,pole_ratio,4.737478229198732,|R1/Δ|/|Z(Ω)|
+K0.825,native_diff,0.00043200784476859594,|Z(Ω)/z−1|
+K0.825,n0_re,0.4048884418826234,Re fundamental modal part
+K0.825,n0_im,1.8980416580978712,Im fundamental modal part
+K0.825,n1_re,-0.643784824979203,Re first-overtone modal part
+K0.825,n1_im,-2.709980829620132,Im first-overtone modal part
+K0.825,native_re,0.5646571684554671,Re Z(Ω)
+K0.825,native_im,0.16385202428527018,Im Z(Ω)
+K0.825,radial_band0,43.512020200612,|band contribution/R1|
+K0.825,radial_band1,51.42634866473131,|band contribution/R1|
+K0.825,radial_band2,109.3899384580432,|band contribution/R1|
+K0.825,radial_band3,78.3794909490468,|band contribution/R1|
+K0.825,radial_band4,0.1395947977593024,|band contribution/R1|
+K0.825,continuation_ratio,1.0701432351429856,|R1 at fixed physical source / R1 at fixed factored source|
+K0.85,z,0.6505567530932562,|z|
+K0.85,real_z,0.6216568,Re z
+K0.85,imag_z,0.191747,Im z
+K0.85,drive,0.004035747281230093,|−i Δ z|
+K0.85,c1_re,0.0054326233564922465,Re(ε K/κ)
+K0.85,c1_im,-0.011061339821485352,Im(ε K/κ)
+K0.85,c1_abs,0.012323418161365892,|ε K/κ|
+K0.85,epsilon,0.526782687642637,sqrt(1−χ²)
+K0.85,rho_abs,1.6203644002850333,|(R1/R0) κ/Δ|
+K0.85,rho_arg,-92.52060658051445,arg rho (degrees)
+K0.85,rho_distance,0.6228864216426768,|rho+i|
+K0.85,pole_ratio,4.802207382446905,|R1/Δ|/|Z(Ω)|
+K0.85,native_diff,0.0003355237236376428,|Z(Ω)/z−1|
+K0.85,n0_re,0.7406666472348205,Re fundamental modal part
+K0.85,n0_im,2.2079282288530253,Im fundamental modal part
+K0.85,n1_re,-1.1226083271670697,Re first-overtone modal part
+K0.85,n1_im,-2.91460220682088,Im first-overtone modal part
+K0.85,native_re,0.6214580784038556,Re Z(Ω)
+K0.85,native_im,0.1918373032327536,Im Z(Ω)
+K0.85,radial_band0,48.924629834209554,|band contribution/R1|
+K0.85,radial_band1,70.04503627252825,|band contribution/R1|
+K0.85,radial_band2,146.19616017602507,|band contribution/R1|
+K0.85,radial_band3,86.63040569450673,|band contribution/R1|
+K0.85,radial_band4,0.1154972393330735,|band contribution/R1|
+K0.85,continuation_ratio,1.1592800790651903,|R1 at fixed physical source / R1 at fixed factored source|
+K0.875,z,0.7337916054586207,|z|
+K0.875,real_z,0.6961285,Re z
+K0.875,imag_z,0.2320673,Im z
+K0.875,drive,0.003763218021897394,|−i Δ z|
+K0.875,c1_re,0.005174573219040687,Re(ε K/κ)
+K0.875,c1_im,-0.009899302101846339,Im(ε K/κ)
+K0.875,c1_abs,0.011170156225533842,|ε K/κ|
+K0.875,epsilon,0.4841229182759271,sqrt(1−χ²)
+K0.875,rho_abs,1.4857555831522757,|(R1/R0) κ/Δ|
+K0.875,rho_arg,-93.93139971714882,arg rho (degrees)
+K0.875,rho_distance,0.4929004809171319,|rho+i|
+K0.875,pole_ratio,4.8901252137073845,|R1/Δ|/|Z(Ω)|
+K0.875,native_diff,0.00024694060610739075,|Z(Ω)/z−1|
+K0.875,n0_re,1.268167898223294,Re fundamental modal part
+K0.875,n0_im,2.578836827807587,Im fundamental modal part
+K0.875,n1_re,-1.800191775521739,Re first-overtone modal part
+K0.875,n1_im,-3.1033091137335256,Im first-overtone modal part
+K0.875,native_re,0.6959592686684125,Re Z(Ω)
+K0.875,native_im,0.2321320708518854,Im Z(Ω)
+K0.875,radial_band0,63.80485309711026,|band contribution/R1|
+K0.875,radial_band1,89.68224008260962,|band contribution/R1|
+K0.875,radial_band2,184.71448154875614,|band contribution/R1|
+K0.875,radial_band3,93.27135197415716,|band contribution/R1|
+K0.875,radial_band4,0.04617297452899365,|band contribution/R1|
+K0.875,continuation_ratio,1.265968459726352,|R1 at fixed physical source / R1 at fixed factored source|
+K0.9,z,0.8496371326999368,|z|
+K0.9,real_z,0.7967696,Re z
+K0.9,imag_z,0.2950279,Im z
+K0.9,drive,0.0034060640368355163,|−i Δ z|
+K0.9,c1_re,0.00482674153642803,Re(ε K/κ)
+K0.9,c1_im,-0.00850762249464857,Im(ε K/κ)
+K0.9,c1_abs,0.009781465860029875,|ε K/κ|
+K0.9,epsilon,0.4358898943540673,sqrt(1−χ²)
+K0.9,rho_abs,1.3557896073334617,|(R1/R0) κ/Δ|
+K0.9,rho_arg,-95.63685353877848,arg rho (degrees)
+K0.9,rho_distance,0.3737623351793508,|rho+i|
+K0.9,pole_ratio,5.031566016439761,|R1/Δ|/|Z(Ω)|
+K0.9,native_diff,0.00017032301274117967,|Z(Ω)/z−1|
+K0.9,n0_re,2.1368523357909677,Re fundamental modal part
+K0.9,n0_im,3.006404623907308,Im fundamental modal part
+K0.9,n1_re,-2.806576222521613,Re first-overtone modal part
+K0.9,n1_im,-3.22395695129971,Im first-overtone modal part
+K0.9,native_re,0.7966317608936859,Re Z(Ω)
+K0.9,native_im,0.295071969973579,Im Z(Ω)
+K0.9,radial_band0,78.57300000174318,|band contribution/R1|
+K0.9,radial_band1,147.4814985512228,|band contribution/R1|
+K0.9,radial_band2,219.99778320165495,|band contribution/R1|
+K0.9,radial_band3,97.89686902140033,|band contribution/R1|
+K0.9,radial_band4,0.020511480175321947,|band contribution/R1|
+K0.9,continuation_ratio,1.3933891146803417,|R1 at fixed physical source / R1 at fixed factored source|
+K0.925,z,1.0182917414363382,|z|
+K0.925,real_z,0.9349048,Re z
+K0.925,imag_z,0.4035729,Im z
+K0.925,drive,0.0029203037583230133,|−i Δ z|
+K0.925,c1_re,0.00431759588392497,Re(ε K/κ)
+K0.925,c1_im,-0.006805842136430385,Im(ε K/κ)
+K0.925,c1_abs,0.008059846239407868,|ε K/κ|
+K0.925,epsilon,0.37996710383926646,sqrt(1−χ²)
+K0.95,z,1.2690419773593702,|z|
+K0.95,real_z,1.1128107,Re z
+K0.95,imag_z,0.6100163,Im z
+K0.95,drive,0.002225891022737067,|−i Δ z|
+K0.95,c1_re,0.0034820474309585495,Re(ε K/κ)
+K0.95,c1_im,-0.004690689017912729,Im(ε K/κ)
+K0.95,c1_abs,0.0058418505436387295,|ε K/κ|
+K0.95,epsilon,0.31224989991991997,sqrt(1−χ²)
+K0.95,rho_abs,1.1380986329779226,|(R1/R0) κ/Δ|
+K0.95,rho_arg,-100.09063437186973,arg rho (degrees)
+K0.95,rho_distance,0.23298032774533078,|rho+i|
+K0.95,pole_ratio,6.0979096005393485,|R1/Δ|/|Z(Ω)|
+K0.95,native_diff,4.8783615591454904e-05,|Z(Ω)/z−1|
+K0.95,n0_re,6.743735995506863,Re fundamental modal part
+K0.95,n0_im,3.526439123266285,Im fundamental modal part
+K0.95,n1_re,-7.37943134797715,Re first-overtone modal part
+K0.95,n1_im,-2.3289016024192937,Im first-overtone modal part
+K0.95,native_re,1.1127494948513086,Re Z(Ω)
+K0.95,native_im,0.6100256051973152,Im Z(Ω)
+K0.95,radial_band0,169.50576812626207,|band contribution/R1|
+K0.95,radial_band1,338.6684746368401,|band contribution/R1|
+K0.95,radial_band2,150.6095818197854,|band contribution/R1|
+K0.95,radial_band3,66.65912756958936,|band contribution/R1|
+K0.95,radial_band4,0.007034649541228688,|band contribution/R1|
+K0.95,continuation_ratio,1.6991445646175964,|R1 at fixed physical source / R1 at fixed factored source|
+K0.96,z,1.396269708012603,|z|
+K0.96,real_z,1.1848328,Re z
+K0.96,imag_z,0.7387424,Im z
+K0.96,drive,0.001863107222029474,|−i Δ z|
+K0.96,c1_re,0.0029818144816950456,Re(ε K/κ)
+K0.96,c1_im,-0.003722557241269356,Im(ε K/κ)
+K0.96,c1_abs,0.004769554488395453,|ε K/κ|
+K0.96,epsilon,0.28,sqrt(1−χ²)
+K0.97,z,1.5349613724540758,|z|
+K0.97,real_z,1.2488303,Re z
+K0.97,imag_z,0.8924849,Im z
+K0.97,drive,0.001443102120212458,|−i Δ z|
+K0.97,c1_re,0.0023334950547782246,Re(ε K/κ)
+K0.97,c1_im,-0.002725344386541384,Im(ε K/κ)
+K0.97,c1_abs,0.0035878546787637684,|ε K/κ|
+K0.97,epsilon,0.24310491562286443,sqrt(1−χ²)
+K0.97,rho_abs,1.0867031022566351,|(R1/R0) κ/Δ|
+K0.97,rho_arg,-101.01532174128374,arg rho (degrees)
+K0.97,rho_distance,0.21808254423865858,|rho+i|
+K0.97,pole_ratio,8.06223682290359,|R1/Δ|/|Z(Ω)|
+K0.97,native_diff,3.314582569981492e-05,|Z(Ω)/z−1|
+K0.97,n0_re,12.24557334636693,Re fundamental modal part
+K0.97,n0_im,2.133285990183485,Im fundamental modal part
+K0.97,n1_re,-12.372451365365421,Re first-overtone modal part
+K0.97,n1_im,0.2447071478841893,Im first-overtone modal part
+K0.97,native_re,1.2487795719680128,Re Z(Ω)
+K0.97,native_im,0.8924810021676938,Im Z(Ω)
+K0.97,radial_band0,246.23936405324102,|band contribution/R1|
+K0.97,radial_band1,478.27490506868213,|band contribution/R1|
+K0.97,radial_band2,250.53565242451828,|band contribution/R1|
+K0.97,radial_band3,28.66662761729541,|band contribution/R1|
+K0.97,radial_band4,0.003201944337121749,|band contribution/R1|
+K0.97,continuation_ratio,1.801878310044035,|R1 at fixed physical source / R1 at fixed factored source|
+K0.98,z,1.7104044582803362,|z|
+K0.98,real_z,1.3696987,Re z
+K0.98,imag_z,1.0244066,Im z
+K0.98,drive,0.000988316828558652,|−i Δ z|
+K0.98,c1_re,0.001504124422621836,Re(ε K/κ)
+K0.98,c1_im,-0.0018315046215910656,Im(ε K/κ)
+K0.98,c1_abs,0.0023699787884360704,|ε K/κ|
+K0.98,epsilon,0.1989974874213242,sqrt(1−χ²)
+K0.98,rho_abs,1.0591177948628465,|(R1/R0) κ/Δ|
+K0.98,rho_arg,-100.22994697062914,arg rho (degrees)
+K0.98,rho_distance,0.1927918115310895,|rho+i|
+K0.98,pole_ratio,10.36019077083645,|R1/Δ|/|Z(Ω)|
+K0.98,native_diff,1.6126951622470228e-05,|Z(Ω)/z−1|
+K0.98,n0_re,17.95050721790397,Re fundamental modal part
+K0.98,n0_im,-0.8453869551534319,Im fundamental modal part
+K0.98,n1_re,-17.270788431775205,Re first-overtone modal part
+K0.98,n1_im,3.9638907011459037,Im first-overtone modal part
+K0.98,native_re,1.3696740205588729,Re Z(Ω)
+K0.98,native_im,1.024394280068031,Im Z(Ω)
+K0.98,radial_band0,337.3136849524262,|band contribution/R1|
+K0.98,radial_band1,528.8110321840456,|band contribution/R1|
+K0.98,radial_band2,237.35512148326382,|band contribution/R1|
+K0.98,radial_band3,11.349709371046394,|band contribution/R1|
+K0.98,radial_band4,0.0016427808987443965,|band contribution/R1|
+K0.98,continuation_ratio,1.8463241032643096,|R1 at fixed physical source / R1 at fixed factored source|
+K0.985,z,1.936098968601453,|z|
+K0.985,real_z,1.6248669,Re z
+K0.985,imag_z,1.052752,Im z
+K0.985,drive,0.0007919489771435737,|−i Δ z|
+K0.985,c1_re,0.0010476014105045715,Re(ε K/κ)
+K0.985,c1_im,-0.0015335406640956542,Im(ε K/κ)
+K0.985,c1_abs,0.0018572064192561117,|ε K/κ|
+K0.985,epsilon,0.17255433926737396,sqrt(1−χ²)
+K0.985,rho_abs,1.0335889140003285,|(R1/R0) κ/Δ|
+K0.985,rho_arg,-99.50447239137435,arg rho (degrees)
+K0.985,rho_distance,0.17177006086468644,|rho+i|
+K0.985,pole_ratio,11.610874192220294,|R1/Δ|/|Z(Ω)|
+K0.985,native_diff,3.747437775097517e-05,|Z(Ω)/z−1|
+K0.985,n0_re,22.724604820275452,Re fundamental modal part
+K0.985,n0_im,-4.339326418259969,Im fundamental modal part
+K0.985,n1_re,-21.080984525855985,Re first-overtone modal part
+K0.985,n1_im,7.8044172714860025,Im first-overtone modal part
+K0.985,native_re,1.6247973246542704,Re Z(Ω)
+K0.985,native_im,1.0527725759395938,Im Z(Ω)
+K0.985,radial_band0,414.54271424578434,|band contribution/R1|
+K0.985,radial_band1,546.2776743544789,|band contribution/R1|
+K0.985,radial_band2,239.31730020141796,|band contribution/R1|
+K0.985,radial_band3,6.088030689288165,|band contribution/R1|
+K0.985,radial_band4,0.0008519338744679628,|band contribution/R1|
+K0.985,continuation_ratio,1.8815627761258122,|R1 at fixed physical source / R1 at fixed factored source|
+K0.9875,z,2.2145270364512624,|z|
+K0.9875,real_z,1.9434065,Re z
+K0.9875,imag_z,1.0617444,Im z
+K0.9875,drive,0.0007250831182753685,|−i Δ z|
+K0.9875,c1_re,0.0008304362909831786,Re(ε K/κ)
+K0.9875,c1_im,-0.0014589528878159498,Im(ε K/κ)
+K0.9875,c1_abs,0.0016787399924492173,|ε K/κ|
+K0.9875,epsilon,0.15761900266148096,sqrt(1−χ²)
+K0.9875,rho_abs,1.0144109035073756,|(R1/R0) κ/Δ|
+K0.9875,rho_arg,-99.20449393287966,arg rho (degrees)
+K0.9875,rho_distance,0.1622693682939571,|rho+i|
+K0.9875,pole_ratio,11.720082713387217,|R1/Δ|/|Z(Ω)|
+K0.9875,native_diff,3.7507457673174626e-05,|Z(Ω)/z−1|
+K0.9875,n0_re,26.069127193568736,Re fundamental modal part
+K0.9875,n0_im,-7.2848240307135885,Im fundamental modal part
+K0.9875,n1_re,-23.556907680452248,Re first-overtone modal part
+K0.9875,n1_im,10.893362244844624,Im first-overtone modal part
+K0.9875,native_re,1.9433245870279023,Re Z(Ω)
+K0.9875,native_im,1.0617581637598599,Im Z(Ω)
+K0.9875,radial_band0,494.69689063338086,|band contribution/R1|
+K0.9875,radial_band1,587.3628230699936,|band contribution/R1|
+K0.9875,radial_band2,252.67454655565768,|band contribution/R1|
+K0.9875,radial_band3,2.9682910534722433,|band contribution/R1|
+K0.9875,radial_band4,0.000880342764449709,|band contribution/R1|
+K0.9875,continuation_ratio,1.9093346141727292,|R1 at fixed physical source / R1 at fixed factored source|
+K0.99,z,2.81452851287996,|z|
+K0.99,real_z,2.5903738,Re z
+K0.99,imag_z,1.1006972,Im z
+K0.99,drive,0.0006966766439053979,|−i Δ z|
+K0.99,c1_re,0.0006459916992474989,Re(ε K/κ)
+K0.99,c1_im,-0.0014527588915918927,Im(ε K/κ)
+K0.99,c1_abs,0.001589909957386259,|ε K/κ|
+K0.99,epsilon,0.14106735979665894,sqrt(1−χ²)
+K0.99,rho_abs,0.9890973640816335,|(R1/R0) κ/Δ|
+K0.99,rho_arg,-99.15583762649466,arg rho (degrees)
+K0.99,rho_distance,0.15913089340950362,|rho+i|
+K0.99,pole_ratio,10.932133179334764,|R1/Δ|/|Z(Ω)|
+K0.99,native_diff,3.883254576767958e-05,|Z(Ω)/z−1|
+K0.99,n0_re,30.511590945039178,Re fundamental modal part
+K0.99,n0_im,-11.797537407967779,Im fundamental modal part
+K0.99,n1_re,-26.56689330195041,Re first-overtone modal part
+K0.99,n1_im,15.521458885325822,Im first-overtone modal part
+K0.99,native_re,2.5904115910452985,Re Z(Ω)
+K0.99,native_im,1.1005946461064071,Im Z(Ω)
+K0.99,radial_band0,581.828200806437,|band contribution/R1|
+K0.99,radial_band1,570.8325881804885,|band contribution/R1|
+K0.99,radial_band2,265.9508781481278,|band contribution/R1|
+K0.99,radial_band3,1.218250136561076,|band contribution/R1|
+K0.99,radial_band4,0.0009422911273266057,|band contribution/R1|
+K0.99,continuation_ratio,1.9503051655424966,|R1 at fixed physical source / R1 at fixed factored source|
+K0.9925,z,4.220327063892491,|z|
+K0.9925,real_z,4.0175921,Re z
+K0.9925,imag_z,1.292329,Im z
+K0.9925,drive,0.0007161394653927591,|−i Δ z|
+K0.9925,c1_re,0.0005350469056688938,Re(ε K/κ)
+K0.9925,c1_im,-0.0015157026682645037,Im(ε K/κ)
+K0.9925,c1_abs,0.001607367341291341,|ε K/κ|
+K0.9925,epsilon,0.1222446317839762,sqrt(1−χ²)
+K0.9925,rho_abs,0.9569900344068072,|(R1/R0) κ/Δ|
+K0.9925,rho_arg,-99.75249626809307,arg rho (degrees)
+K0.9925,rho_distance,0.17178299044015427,|rho+i|
+K0.9925,pole_ratio,9.036011798301033,|R1/Δ|/|Z(Ω)|
+K0.9925,native_diff,0.00013645351152862155,|Z(Ω)/z−1|
+K0.9925,n0_re,36.83990295018962,Re fundamental modal part
+K0.9925,n0_im,-19.35428416828417,Im fundamental modal part
+K0.9925,n1_re,-30.263324817492933,Re first-overtone modal part
+K0.9925,n1_im,23.195211984184805,Im first-overtone modal part
+K0.9925,native_re,4.017100394968966,Re Z(Ω)
+K0.9925,native_im,1.2920292298398037,Im Z(Ω)
+K0.9925,radial_band0,784.3996796447265,|band contribution/R1|
+K0.9925,radial_band1,667.2198676784647,|band contribution/R1|
+K0.9925,radial_band2,284.002821010139,|band contribution/R1|
+K0.9925,radial_band3,0.4090205532466911,|band contribution/R1|
+K0.9925,radial_band4,0.0004923007192335089,|band contribution/R1|
+K0.9925,continuation_ratio,2.011513422044579,|R1 at fixed physical source / R1 at fixed factored source|
+K0.995,z,8.022581657990976,|z|
+K0.995,real_z,7.7148034,Re z
+K0.995,imag_z,2.2008237,Im z
+K0.995,drive,0.0007670602102512533,|−i Δ z|
+K0.995,c1_re,0.0005669426955655612,Re(ε K/κ)
+K0.995,c1_im,-0.0015892432804365463,Im(ε K/κ)
+K0.995,c1_abs,0.0016873405774969852,|ε K/κ|
+K0.995,epsilon,0.09987492177719068,sqrt(1−χ²)
+K0.995,rho_abs,0.9219072344870711,|(R1/R0) κ/Δ|
+K0.995,rho_arg,-101.9262438016774,arg rho (degrees)
+K0.995,rho_distance,0.2142387958095336,|rho+i|
+K0.995,pole_ratio,6.448770299492828,|R1/Δ|/|Z(Ω)|
+K0.995,native_diff,2.1822554462385604e-05,|Z(Ω)/z−1|
+K0.995,n0_re,47.043145227270315,Re fundamental modal part
+K0.995,n0_im,-34.17215135540758,Im fundamental modal part
+K0.995,n1_re,-34.67172183915276,Re first-overtone modal part
+K0.995,n1_im,38.40011396668152,Im first-overtone modal part
+K0.995,native_re,7.714976044431637,Re Z(Ω)
+K0.995,native_im,2.200794639126081,Im Z(Ω)
+K0.995,radial_band0,1164.5474388458142,|band contribution/R1|
+K0.995,radial_band1,860.2416933693532,|band contribution/R1|
+K0.995,radial_band2,323.29509083563255,|band contribution/R1|
+K0.995,radial_band3,0.02896002612855363,|band contribution/R1|
+K0.995,radial_band4,0.0006631856892300531,|band contribution/R1|
+K0.995,continuation_ratio,2.101408015253678,|R1 at fixed physical source / R1 at fixed factored source|
+K0.99,continuous_band0,595.234437364524,continuous Green integral; modulus of band integral / modulus of total
+K0.99,continuous_band1,599.3885624322181,continuous Green integral; modulus of band integral / modulus of total
+K0.99,continuous_band2,262.7658207464003,continuous Green integral; modulus of band integral / modulus of total
+K0.99,continuous_band3,0.9825621944166572,continuous Green integral; modulus of band integral / modulus of total
+K0.99,continuous_band4,6.355529502498772e-33,continuous Green integral; modulus of band integral / modulus of total
+drive,low_min,0.0037911669314626057,minimum |K| at χ≤0.8
+drive,low_max,0.0049344914914154665,maximum |K| at χ≤0.8
+drive,fall,6.343244501350104,|K(0.8)/K(0.99)|
+drive,growth,3.9644329584401152,|z(0.8)/z(0)|
+drive,maximum_spin,0.6,spin maximizing the drive up to 0.8
+pole,relative_minimum_spin,0.99,spin minimizing |rho+i|
+pole,low_min,4.5658343991258326,smallest pole fraction χ=0.3 to 0.9
+pole,low_max,5.031566016439761,largest pole fraction χ=0.3 to 0.9
+pole,high_native_max,0.00013645351152862155,maximum relative native/mean difference at measured χ≥0.95
+surviving,min,0.001589909957386259,εK/κ over χ=0.9875 to 0.995; flux comparison uses 0.0057
+surviving,max,0.0016873405774969852,εK/κ over χ=0.9875 to 0.995; flux comparison uses 0.0057
+surviving,mean_re,0.0006446043978662832,εK/κ over χ=0.9875 to 0.995; flux comparison uses 0.0057
+surviving,mean_im,-0.0015041644320272231,εK/κ over χ=0.9875 to 0.995; flux comparison uses 0.0057
+surviving,to_flux,0.2870995394139139,εK/κ over χ=0.9875 to 0.995; flux comparison uses 0.0057
+heavy,harmonic_year_min,1.63618,min harmonic_per_year × 1 years
+heavy,harmonic_year_max,24.8293,max harmonic_per_year × 1 years
+heavy,harmonic_mission_min,6.54472,min harmonic_per_year × 4 years
+heavy,harmonic_mission_max,99.3172,max harmonic_per_year × 4 years
+heavy,harmonic_decade_min,16.3618,min harmonic_per_year × 10 years
+heavy,harmonic_decade_max,248.293,max harmonic_per_year × 10 years
+heavy,coefficient_year_min,0.108727,min cubic_per_year × 1 years
+heavy,coefficient_year_max,0.380349,max cubic_per_year × 1 years
+heavy,coefficient_mission_min,0.434908,min cubic_per_year × 4 years
+heavy,coefficient_mission_max,1.521396,max cubic_per_year × 4 years
+heavy,coefficient_decade_min,1.08727,min cubic_per_year × 10 years
+heavy,coefficient_decade_max,3.80349,max cubic_per_year × 10 years
+light,harmonic_year_min,0.0597823,min harmonic_per_year × 1 years
+light,harmonic_year_max,0.0604365,max harmonic_per_year × 1 years
+light,harmonic_mission_min,0.2391292,min harmonic_per_year × 4 years
+light,harmonic_mission_max,0.241746,max harmonic_per_year × 4 years
+light,harmonic_decade_min,0.597823,min harmonic_per_year × 10 years
+light,harmonic_decade_max,0.6043649999999999,max harmonic_per_year × 10 years
+light,coefficient_year_min,0.0250975,min cubic_per_year × 1 years
+light,coefficient_year_max,0.0306414,max cubic_per_year × 1 years
+light,coefficient_mission_min,0.10039,min cubic_per_year × 4 years
+light,coefficient_mission_max,0.1225656,max cubic_per_year × 4 years
+light,coefficient_decade_min,0.250975,min cubic_per_year × 10 years
+light,coefficient_decade_max,0.30641399999999996,max cubic_per_year × 10 years
+NR,min,0.9874,equally weighted four equal-spin simulations; sample standard deviation in percent
+NR,max,1.0132,equally weighted four equal-spin simulations; sample standard deviation in percent
+NR,mean,0.9972500000000001,equally weighted four equal-spin simulations; sample standard deviation in percent
+NR,scatter,1.1698005528009208,equally weighted four equal-spin simulations; sample standard deviation in percent
+NR,min_angle,1.69,equally weighted four equal-spin simulations; sample standard deviation in percent
+NR,max_angle,2.3,equally weighted four equal-spin simulations; sample standard deviation in percent
+NR,theory_fall,14.637767220902608,relative decrease over the spin series (%)
+NR,measured_fall,12.601260126012603,relative decrease over the spin series (%)
+NR,no_to_kerr_6,14.76674694408847,"unrounded rms ratio, start in initial masses"
+NR,schw_to_kerr_6,4.328002279873992,"unrounded rms ratio, start in initial masses"
+NR,no_to_kerr_8,24.7023138858868,"unrounded rms ratio, start in initial masses"
+NR,schw_to_kerr_8,6.668029860639687,"unrounded rms ratio, start in initial masses"
+NR,no_to_kerr_10,26.74664539343217,"unrounded rms ratio, start in initial masses"
+NR,schw_to_kerr_10,7.263384746354423,"unrounded rms ratio, start in initial masses"
+NR,no_to_kerr_12,18.129322212366613,"unrounded rms ratio, start in initial masses"
+NR,schw_to_kerr_12,5.345650141300274,"unrounded rms ratio, start in initial masses"
+dominant,2_0,2.5048601621226303,"modulus of free cubic coefficient, specified depth/start"
+dominant,4_6,0.21699700605520214,"modulus of free cubic coefficient, specified depth/start"
+dominant,7_10,7.822346219556552,"modulus of free cubic coefficient, specified depth/start"
+dominant,phase_span,179.9940663482891,largest circular phase separation in degrees
+NR,parent_power_8,0.27330308530736863,measured fundamental power at start time in initial masses
+NR,parent_power_20,0.03517927250808229,measured fundamental power at start time in initial masses
+control0.8,angle_0.02_72,6.136204475176662e-06,complex distance between test and reference grids
+control0.99,angle_0.02_196,0.0007395697826338638,complex distance between test and reference grids
+control0.99,edge_0.01_196,0.012623435796836167,complex distance between test and reference grids
+control0.99,edge_0.01_280,0.0012984644144865634,complex distance between test and reference grids
+control0.99,edge_0.03_196,0.00013767213626271528,complex distance between test and reference grids
+control0.9925,angle_0.02_200,0.007377131646464393,complex distance between test and reference grids
+control0.995,angle_0.02_240,0.006062435887811347,complex distance between test and reference grids
+control0.995,edge_0.01_240,0.07249085446151202,complex distance between test and reference grids
+control0.995,"edge, equal cubic grid_0.01_288",0.04259221734895991,complex distance between test and reference grids
+control0.995,edge_0.01_288,0.04249283513703058,complex distance between test and reference grids
+control0.995,edge_0.03_240,0.004417765309641086,complex distance between test and reference grids
+ladder,smooth,0.13447626710146668,d/epsilon squared from four thirds of the smooth angular coefficient H
+ladder,floor_lower,1.0447382740075959e-05,reflection extrema from the gamma-function matching coefficient and the synchronous angular eigenvalue
+ladder,floor_upper,1.6932423220076436e-05,reflection extrema from the gamma-function matching coefficient and the synchronous angular eigenvalue
+drive,full_over_reduced_min,1.6730407410205097,full over reduced coupling modulus at spins up to 0.8
+drive,full_over_reduced_max,1.8321764048503404,full over reduced coupling modulus at spins up to 0.8
+spectrum,damping_min,2.9999881582571897,gamma1/gamma0 over Table S24 modes and spins
+spectrum,damping_max,3.0789989353357385,gamma1/gamma0 over Table S24 modes and spins
+eikonal,2_exact,0.04745224471980917,chi=0.7; exact distance and photon-orbit estimate
+eikonal,2_action,0.03491365056209342,chi=0.7; exact distance and photon-orbit estimate
+eikonal,2_percent_error,26.423605946888863,chi=0.7; exact distance and photon-orbit estimate
+eikonal,3_exact,0.025030534358611353,chi=0.7; exact distance and photon-orbit estimate
+eikonal,3_action,0.023466528003607576,chi=0.7; exact distance and photon-orbit estimate
+eikonal,3_percent_error,6.248393792143336,chi=0.7; exact distance and photon-orbit estimate
+eikonal,4_exact,0.017871349085558246,chi=0.7; exact distance and photon-orbit estimate
+eikonal,4_action,0.017682211155307104,chi=0.7; exact distance and photon-orbit estimate
+eikonal,4_percent_error,1.0583304558914541,chi=0.7; exact distance and photon-orbit estimate
+eikonal,8_exact,0.00884527078510797,chi=0.7; exact distance and photon-orbit estimate
+eikonal,8_action,0.008918941100885296,chi=0.7; exact distance and photon-orbit estimate
+eikonal,8_percent_error,0.832878015462879,chi=0.7; exact distance and photon-orbit estimate
+eikonal,16_exact,0.004468458730508572,chi=0.7; exact distance and photon-orbit estimate
+eikonal,16_action,0.004484742526653046,chi=0.7; exact distance and photon-orbit estimate
+eikonal,16_percent_error,0.36441639335942355,chi=0.7; exact distance and photon-orbit estimate
+eikonal,32_exact,0.0022471842231827606,chi=0.7; exact distance and photon-orbit estimate
+eikonal,32_action,0.002249690200666577,chi=0.7; exact distance and photon-orbit estimate
+eikonal,32_percent_error,0.11151633488539758,chi=0.7; exact distance and photon-orbit estimate
+calibration,fundamental,0.25706487547242,"SXS:BBH:0305, +3 initial masses"
+calibration,split,0.0956404870309291,"SXS:BBH:0305, +3 initial masses"
+calibration,dressed,0.10274063183438034,"SXS:BBH:0305, +3 initial masses"
+calibration,real_shift,-0.18901190275012955,"SXS:BBH:0305, +3 initial masses"
+calibration,damping_shift,-0.29450134360879104,"SXS:BBH:0305, +3 initial masses"
+calibration,per_damping,0.49584916074905544,"SXS:BBH:0305, +3 initial masses"
+residuals,without_cubic_min,14.76674694408847,ratio of unrounded rms residuals
+residuals,without_cubic_max,26.74664539343217,ratio of unrounded rms residuals
+residuals,Schwarzschild_min,4.328002279873992,ratio of unrounded rms residuals
+residuals,Schwarzschild_max,7.263384746354423,ratio of unrounded rms residuals
+quintic,chi0,0.16718004593354077,three fundamentals and two conjugates to n=2
+quintic,chi0.2,0.1456520499915662,three fundamentals and two conjugates to n=2
+quintic,chi0.4,0.12215950567220975,three fundamentals and two conjugates to n=2
+quintic,chi0.55,0.10313628638107748,three fundamentals and two conjugates to n=2
+quintic,chi0.6,0.09641363020404516,three fundamentals and two conjugates to n=2
+quintic,chi0.692085,0.08305805843653782,three fundamentals and two conjugates to n=2
+quintic,chi0.7,0.08181795993338736,three fundamentals and two conjugates to n=2
+quintic,chi0.8,0.06372035648012193,three fundamentals and two conjugates to n=2
+quintic,chi0.85,0.051925482589297044,three fundamentals and two conjugates to n=2
+quintic,chi0.9,0.037271098565922256,three fundamentals and two conjugates to n=2
+quintic,chi0.93,0.026963873759550096,three fundamentals and two conjugates to n=2
+quintic,chi0.95,0.01960050655229692,three fundamentals and two conjugates to n=2
+quintic,chi0.97,0.01216775287146455,three fundamentals and two conjugates to n=2
+quintic,chi0.98,0.00857725158519413,three fundamentals and two conjugates to n=2
+quintic,chi0.985,0.006800495242134598,three fundamentals and two conjugates to n=2
+quintic,chi0.99,0.00493386792742082,three fundamentals and two conjugates to n=2
+quintic,chi0.993,0.003669501800153195,three fundamentals and two conjugates to n=2
+quintic,chi0.995,0.002702703773244977,three fundamentals and two conjugates to n=2
+quintic,chi0.997,0.0015897828074965341,three fundamentals and two conjugates to n=2
+quintic,chi0.998,0.000980429492819038,three fundamentals and two conjugates to n=2
+quintic,chi0.999,0.00040184341695553177,three fundamentals and two conjugates to n=2
+quintic,chi0.9995,0.00023461892210688032,three fundamentals and two conjugates to n=2
+quintic,chi0.9999,6.607515955596892e-05,three fundamentals and two conjugates to n=2
+quintic,chi0.99995,1.4153930391504131e-05,three fundamentals and two conjugates to n=2
+quintic,chi0.99999,3.0153307956531553e-05,three fundamentals and two conjugates to n=2
+fig1,cubic_min,0.04745224471981141,signed 220/221 products at chi=0.7 in target linewidths
+fig1,cubic_max,0.1107486276212314,signed 220/221 products at chi=0.7 in target linewidths
+fig1,quadratic_min,0.2203208783241542,signed 220/221 products at chi=0.7 in target linewidths
+fig1,quadratic_00,0.46258041048227816,signed 220/221 products at chi=0.7 in target linewidths
+spectrum,cube0,0.29615010594311264,|3ω220−ω661|/γ661
+spectrum,cube0.69,0.4832285190548214,|3ω220−ω661|/γ661
+spectrum,cube0.7,0.48687190803734204,|3ω220−ω661|/γ661

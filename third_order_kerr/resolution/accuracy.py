@@ -7,7 +7,8 @@ from pathlib import Path
 HERE=Path(__file__).resolve().parent
 AXES={'neutral radial':('neutral_radial',),'neutral angular':('neutral_angular',),
       'harmonic metric':('harmonic_radial','harmonic_angular'),'curvature truncation':('ell_max',),
-      'cubic grid':('cubic_radial','cubic_angular'),'horizon fill':('fill','fill_lower')}
+      'cubic grid':('cubic_radial','cubic_angular'),'horizon fill':('fill','fill_lower'),
+      'contour angle':('contour_deg',),'neutral inner edge':('neutral_edge',)}
 def comparisons():
     with (HERE/'ladder.csv').open(encoding='utf8',newline='') as f:
         native={}
@@ -17,10 +18,11 @@ def comparisons():
     for variable,changed in AXES.items():
         groups=defaultdict(list)
         for r in native.values():
+            if any(not r[k] for k in changed):continue
             groups[(r['chi'],*(r[k] for k in dims if k not in changed))].append(r)
         for group,rows in groups.items():
             def setting(r):
-                return tuple(float(r[k]) if r[k] and r[k][0].isdigit() else r[k] for k in changed)
+                return tuple(r[k] if k=='fill' else float(r[k]) for k in changed)
             rows.sort(key=setting)
             for lo,hi in zip(rows,rows[1:]):
                 if setting(lo)==setting(hi):continue

@@ -1,0 +1,380 @@
+experiment	record
+higher overtone sensitivity	== 0001 chi_f 0.6864: eps001 -0.0323+0.0079i  eps011 -0.0162+0.0338i  eps002 -0.1271-0.0404i;  A0 1.0354@-10.6 A1 4.4444@-133.1 A2 13.4881@+70.4
+higher overtone sensitivity	V0 a^3 only          : ratio 0.9830, dphase +1.84 deg; half-spreads 1.88%, 0.87 deg; rms at t0 = 8: Kerr fixed 3.473e-07, free 6.830e-08
+higher overtone sensitivity	V1 + (001)           : ratio 0.9897, dphase +1.93 deg; half-spreads 1.90%, 0.89 deg; rms at t0 = 8: Kerr fixed 3.507e-07, free 7.128e-08
+higher overtone sensitivity	V2 + (001)+(011)     : ratio 0.9926, dphase +1.92 deg; half-spreads 2.20%, 0.89 deg; rms at t0 = 8: Kerr fixed 3.478e-07, free 7.520e-08
+higher overtone sensitivity	V3 (+(002))    : ratio 0.9969, dphase +2.31 deg; half-spreads 2.78%, 0.95 deg; rms at t0 = 8: Kerr fixed 4.375e-07, free 8.914e-08
+higher overtone sensitivity	V4 , A_n at 8 M : ratio 1.0003, dphase +2.42 deg; half-spreads 3.02%, 0.99 deg; rms at t0 = 8: Kerr fixed 4.689e-07, free 9.651e-08   (A2 at 8 M: 18.8771@+62.1)
+higher overtone sensitivity	relative shift of the median per unit relative deviation (template T3 + eps X): (012): -0.090-0.089i;  (111): -0.004-0.024i;  fifth order |a|^2 a^3: +0.022-0.065i
+higher overtone sensitivity	== 0002 chi_f 0.7464: eps001 -0.0289+0.0144i  eps011 -0.0162+0.0338i  eps002 -0.1271-0.0404i;  A0 1.0753@-143.2 A1 5.4494@+97.2 A2 18.7777@-55.0
+higher overtone sensitivity	V0 a^3 only          : ratio 0.9811, dphase +2.30 deg; half-spreads 1.47%, 0.93 deg
+higher overtone sensitivity	V1 + (001)           : ratio 0.9875, dphase +2.30 deg; half-spreads 1.53%, 0.92 deg
+higher overtone sensitivity	V2 + (001)+(011)     : ratio 0.9916, dphase +2.30 deg; half-spreads 1.82%, 0.90 deg
+higher overtone sensitivity	V3 (+(002))    : ratio 0.9973, dphase +2.58 deg; half-spreads 2.08%, 1.14 deg
+higher overtone sensitivity	V4 , A_n at 8 M : ratio 0.9981, dphase +2.63 deg; half-spreads 2.20%, 1.17 deg   (A2 at 8 M: 23.0550@-62.0)
+higher overtone sensitivity	relative shift of the median per unit relative deviation (template T3 + eps X): (012): -0.133-0.046i;  (111): -0.026-0.011i;  fifth order |a|^2 a^3: -0.020-0.045i
+higher overtone sensitivity	== 0003 chi_f 0.8038: eps001 -0.0253+0.0202i  eps011 -0.0162+0.0338i  eps002 -0.1271-0.0404i;  A0 1.1206@+40.9 A1 6.8939@-75.4 A2 27.3411@+138.1
+higher overtone sensitivity	V0 a^3 only          : ratio 0.9921, dphase +2.10 deg; half-spreads 1.92%, 1.55 deg
+higher overtone sensitivity	V1 + (001)           : ratio 0.9989, dphase +2.06 deg; half-spreads 1.80%, 1.50 deg
+higher overtone sensitivity	V2 + (001)+(011)     : ratio 0.9996, dphase +2.07 deg; half-spreads 1.76%, 1.48 deg
+higher overtone sensitivity	V3 (+(002))    : ratio 1.0001, dphase +2.24 deg; half-spreads 2.09%, 1.71 deg
+higher overtone sensitivity	V4 , A_n at 8 M : ratio 1.0004, dphase +2.26 deg; half-spreads 2.18%, 1.71 deg   (A2 at 8 M: 30.3716@+132.9)
+higher overtone sensitivity	relative shift of the median per unit relative deviation (template T3 + eps X): (012): -0.048-0.023i;  (111): +0.000-0.006i;  fifth order |a|^2 a^3: +0.014-0.018i
+higher overtone sensitivity	== 0004 chi_f 0.8578: eps001 -0.0211+0.0246i  eps011 -0.0162+0.0338i  eps002 -0.1271-0.0404i;  A0 1.1695@+17.6 A1 9.0594@-94.6 A2 42.3408@+125.8
+higher overtone sensitivity	V0 a^3 only          : ratio 1.0068, dphase +1.79 deg; half-spreads 2.31%, 2.05 deg
+higher overtone sensitivity	V1 + (001)           : ratio 1.0137, dphase +1.69 deg; half-spreads 2.20%, 1.97 deg
+higher overtone sensitivity	V2 + (001)+(011)     : ratio 1.0156, dphase +1.70 deg; half-spreads 2.19%, 1.95 deg
+higher overtone sensitivity	V3 (+(002))    : ratio 1.0161, dphase +1.88 deg; half-spreads 2.34%, 2.18 deg
+higher overtone sensitivity	V4 , A_n at 8 M : ratio 1.0162, dphase +1.89 deg; half-spreads 2.37%, 2.18 deg   (A2 at 8 M: 44.1268@+123.8)
+higher overtone sensitivity	relative shift of the median per unit relative deviation (template T3 + eps X): (012): -0.048-0.027i;  (111): +0.001-0.008i;  fifth order |a|^2 a^3: +0.014-0.018i
+displaced-mode control	== 0001: L66-0 with the second (7,6) column at w761 + dw (w761 = 1.895-0.261j); also (8,6,0) added
+displaced-mode control	dw = +0.00            : median 0.989, +1.93; 68% 0.966-1.008 (2.1%), +1.1..+2.7 (0.8 deg); mean rms 5.0e-08
+displaced-mode control	dw = -0.20            : median 1.045, +4.25; 68% 1.019-1.118 (4.9%), -6.4..+5.9 (6.1 deg); mean rms 4.3e-08
+displaced-mode control	dw = -0.10            : median 0.999, +2.95; 68% 0.990-1.039 (2.4%), -1.2..+3.8 (2.5 deg); mean rms 3.8e-08
+displaced-mode control	dw = +0.10            : median 0.980, +2.12; 68% 0.949-1.016 (3.3%), +1.5..+2.5 (0.5 deg); mean rms 7.1e-08
+displaced-mode control	dw = +0.20            : median 0.963, +1.80; 68% 0.936-1.008 (3.6%), +0.9..+3.6 (1.3 deg); mean rms 9.1e-08
+displaced-mode control	dw = +0.00 +0.08i     : median 0.983, +1.60; 68% 0.964-1.008 (2.2%), +1.0..+2.0 (0.5 deg); mean rms 6.2e-08
+displaced-mode control	dw = +0.00 -0.08i     : median 0.979, +2.62; 68% 0.959-1.015 (2.8%), +1.9..+2.9 (0.5 deg); mean rms 4.8e-08
+displaced-mode control	(7,6,1) + (8,6,0)     : median 0.990, +2.05; 68% 0.966-1.004 (1.9%), +1.0..+2.7 (0.8 deg); mean rms 4.0e-08
+0001 injection	== 0001 chi_f 0.6864: real-data sizes (base fit N6 = 3, t0 = 10): |(6,6,n)| = 4.45e-03, 5.29e-02, 2.46e-01, 4.62e-01; |(7,6,0)| = 4.15e-05; Q = 0.5536@ -2.5; |C44_n| = 0.044, 0.391, 1.786
+0001 injection	realistic sizes: (8,6,0) copy in h66 6.8e-08; (7,6,1) = 10 x (7,6,0) x U(0.3,3); nuisance couplings Q_ad, Q_bc, Z_aab = 0.1 x U(0.3,3), random phases
+0001 injection	cond(base, N6=3) at t0 = 10, 14, 18, 22: 9.7e+02, 1.4e+03, 1.7e+03, 1.9e+03
+0001 injection	cond(base, N6=4) at t0 = 10, 14, 18, 22: 5.0e+03, 5.7e+03, 5.7e+03, 5.6e+03
+0001 injection	cond(ot3, N6=4) at t0 = 10, 14, 18, 22: 4.9e+03, 5.7e+03, 5.7e+03, 5.6e+03
+0001 injection	cond(ot3, N6=5) at t0 = 10, 14, 18, 22: 2.2e+04, 1.9e+04, 1.9e+04, 1.8e+04
+0001 injection	cond(ad+ot3, N6=3) at t0 = 10, 14, 18, 22: 2.1e+03, 3.1e+03, 4.1e+03, 5.1e+03
+0001 injection	lin664      5.07e-16@ +159   5.15e-17@   +3    7.2e-17@ -150   4.71e-18@ +163
+0001 injection	lin665        0.0034@ -134   0.000328@ -146   2.18e-05@ -156   1.17e-06@ -157
+0001 injection	lin666       0.00171@ -121   7.68e-05@ -130   2.42e-06@ -136   6.11e-08@ -133
+0001 injection	lin667       0.00051@ -109   1.06e-05@ -114   1.57e-07@ -116   1.84e-09@ -108
+0001 injection	lin761          7.89@ -110       13.9@ -172       15.2@ +129       13.1@  +75
+0001 injection	lin762         0.542@ +124       0.49@  +61      0.281@   -0      0.128@  -56
+0001 injection	lin860      4.88e+03@ +148   2.48e+04@  +37   7.13e+04@  -69   1.59e+05@ -168
+0001 injection	ad          9.61e-15@ -146    6.8e-15@ +169   8.14e-14@  -65   2.82e-14@ +114
+0001 injection	ad_shape      0.0545@ +134     0.0808@  +74     0.0735@  +19     0.0499@  -32
+0001 injection	bc            0.0174@   +5     0.0605@  -39       0.12@ -104      0.161@ -162
+0001 injection	bc_shape        0.01@  +96     0.0182@  +27     0.0175@  -36     0.0132@  -93
+0001 injection	aab           0.0591@ -154      0.152@ +165      0.202@ +105      0.212@  +65
+0001 injection	aab_shape     0.0147@  -12     0.0326@  -90     0.0248@ -129      0.014@ -177
+0001 injection	q10            0.112@  +13      0.149@  +10      0.128@   +3      0.092@   +0
+0001 injection	q01            0.192@  +17      0.249@  +13       0.21@   +4      0.147@   -0
+0001 injection	q11           0.0725@  +83      0.048@  +79      0.021@  +74     0.0076@  +75
+0001 injection	q20           0.0317@  +54      0.021@  +54    0.00924@  +53    0.00337@  +58
+0001 injection	z001            7.59@  +34       7.28@  +47       4.65@  +59        2.5@  +75
+0001 injection	z011            3.49@  +69        1.7@  +84      0.558@  +99      0.153@ +121
+0001 injection	z002             2.7@  +46       1.29@  +64      0.415@  +81      0.111@ +105
+0001 injection	z111            1.15@  +86      0.282@ +103     0.0472@ +121     0.0065@ +147
+0001 injection	z012            5.37@  +59       1.29@  +80      0.211@ +100     0.0285@ +128
+0001 injection	f5              2.95@ +109       1.42@ +155      0.581@ +168      0.216@ -173
+0001 injection	f4             0.129@ +141     0.0604@ +148     0.0361@ +129     0.0229@ +110
+0001 injection	noise0        0.0257@  +95     0.0242@  +90     0.0298@  +74     0.0409@  +87
+0001 injection	noise1       0.00367@ +143    0.00336@ +152    0.00334@ +166   0.000381@ +150
+0001 injection	cond(ad+ot3, N6=4) at t0 = 10, 14, 18, 22: 8.6e+03, 1.2e+04, 1.3e+04, 1.4e+04
+0001 injection	lin664      1.65e-15@  +93   1.55e-16@ -177   2.81e-17@  +27   1.21e-17@  -12
+0001 injection	lin665      1.65e-16@  +55   2.04e-17@ +165   3.35e-18@  +36   2.72e-19@   -2
+0001 injection	lin666      0.000412@  +36   1.29e-05@  +43   3.75e-07@  +38   9.74e-09@  +33
+0001 injection	lin667      0.000229@  +48   3.31e-06@  +60   4.49e-08@  +58   5.49e-10@  +58
+0001 injection	lin761          13.5@ -151       14.9@ +157       15.3@ +101       13.2@  +42
+0001 injection	lin762         0.643@  +79      0.375@  +26      0.203@  -34     0.0906@  -95
+0001 injection	lin860      1.49e+04@  +86   4.24e+04@  -13   1.19e+05@ -116   2.53e+05@ +142
+0001 injection	ad          1.19e-14@ -143    3.5e-14@ +142   9.41e-14@ +104   6.72e-14@  +82
+0001 injection	ad_shape      0.0861@  +94     0.0793@  +43     0.0651@   -8     0.0445@  -66
+0001 injection	bc            0.0448@  -22     0.0815@  -71      0.162@ -129      0.203@ +157
+0001 injection	bc_shape      0.0179@  +51     0.0189@   -5     0.0167@  -68     0.0117@ -129
+0001 injection	aab            0.138@ +180       0.16@ +135      0.248@  +85      0.218@  +29
+0001 injection	aab_shape     0.0339@  -71     0.0323@ -112     0.0177@ -156     0.0113@ +158
+0001 injection	q10            0.149@   +5      0.137@   +8      0.113@   +2     0.0758@   -7
+0001 injection	q01            0.252@   +9      0.227@  +10      0.183@   +3       0.12@   -9
+0001 injection	q11           0.0631@  +73      0.029@  +79      0.012@  +76    0.00419@  +69
+0001 injection	q20           0.0276@  +47     0.0128@  +57    0.00532@  +58    0.00187@  +55
+0001 injection	z001            8.33@  +35       5.69@  +57       3.48@  +70       1.77@  +78
+0001 injection	z011             2.5@  +73      0.861@ +100      0.266@ +117     0.0708@ +130
+0001 injection	z002            1.91@  +52      0.648@  +81      0.196@ +101     0.0513@ +116
+0001 injection	z111           0.472@ +101     0.0816@ +132     0.0127@ +152    0.00174@ +169
+0001 injection	z012            2.19@  +78      0.372@ +111     0.0567@ +134    0.00765@ +153
+0001 injection	f5              2.55@ +139      0.739@ +175      0.373@ -176      0.135@ +178
+0001 injection	f4            0.0942@ +154     0.0383@ +136     0.0285@ +118     0.0196@ +104
+0001 injection	noise0         0.027@  +95     0.0256@  +99      0.027@ +113     0.0492@ -166
+0001 injection	noise1       0.00373@ +147    0.00286@ +144    0.00402@ +130    0.00805@ +119
+0001 injection	cond(ad+ot3, N6=5) at t0 = 10, 14, 18, 22: 4.1e+04, 3.7e+04, 4.1e+04, 4.0e+04
+0001 injection	cond(ad+ot3+l860, N6=4) at t0 = 10, 14, 18, 22: 1.2e+04, 1.6e+04, 1.8e+04, 1.9e+04
+0001 injection	cond(ad+ot3+l860, N6=5) at t0 = 10, 14, 18, 22: 5.5e+04, 4.9e+04, 5.4e+04, 5.5e+04
+0001 injection	cond(ad+aab+ot3, N6=4) at t0 = 10, 14, 18, 22: 5.1e+04, 5.9e+04, 7.5e+04, 5.8e+04
+0001 injection	cond(ad+aab+ot3, N6=5) at t0 = 10, 14, 18, 22: 2.0e+05, 1.2e+05, 1.5e+05, 1.5e+05
+0001 injection	cond(ad+bc+aab+ot3, N6=4) at t0 = 10, 14, 18, 22: 1.7e+05, 1.7e+05, 2.2e+05, 1.5e+05
+0001 injection	base                 N6=3:  11.9   5.8   4.6   7.3  11.7  16.9  23.8  31.0  37.4 |  6.5[-0.1]  5.4[-0.1]  4.5[-0.1]  5.1[-0.1]  7.9[-0.1] 12.0[-0.1]
+0001 injection	base                 N6=4:   3.6   4.6   9.0  14.2  19.6  27.0  34.9  40.9  48.2 |  4.5[-0.0]  6.0[-0.1]  8.1[-0.1]  9.7[-0.1] 14.3[-0.1] 19.7[+0.0]
+0001 injection	ot3                  N6=4:   3.7   4.7   9.1  14.3  19.6  27.0  34.9  40.9  48.2 |  4.5[-0.0]  6.0[-0.1]  8.2[-0.1]  9.7[-0.1] 14.3[-0.1] 19.7[+0.0]
+0001 injection	ot3                  N6=5:   4.7   9.9  15.5  20.4  27.6  36.4  42.2  48.9  59.7 |  8.9[-0.1] 10.6[-0.1] 13.8[-0.1] 15.1[-0.1] 20.5[+0.0] 26.3[+0.1]
+0001 injection	ad+ot3               N6=3:  11.2   5.4   3.1   2.5   2.8   3.2   4.0   4.8   4.9 |  6.1[-0.0]  5.0[-0.0]  3.4[-0.0]  2.9[-0.0]  2.4[-0.0]  2.6[-0.0]
+0001 injection	ad+ot3               N6=4:   3.1   2.2   2.8   3.3   3.5   4.5   5.3   5.1   6.0 |  2.4[-0.0]  2.4[-0.0]  2.6[-0.0]  2.6[-0.0]  3.0[-0.0]  3.6[-0.1]
+0001 injection	ad+ot3               N6=5:   2.1   3.1   3.6   3.6   4.6   5.6   5.3   5.9   8.3 |  2.7[-0.0]  2.8[-0.0]  3.2[-0.0]  3.2[-0.1]  3.7[-0.1]  4.2[-0.0]
+0001 injection	ad+ot3+l860          N6=4:   3.1   2.1   2.5   2.7   2.7   3.5   3.9   3.3   3.7 |  2.3[+0.0]  2.2[-0.0]  2.2[-0.0]  2.2[-0.0]  2.4[-0.0]  2.8[-0.0]
+0001 injection	ad+ot3+l860          N6=5:   1.9   2.7   2.9   2.7   3.6   4.2   3.4   3.6   5.1 |  2.4[-0.0]  2.3[-0.0]  2.6[-0.0]  2.5[-0.0]  2.9[-0.0]  3.2[-0.0]
+0001 injection	ad+aab+ot3           N6=4:   3.4   2.3   1.7   1.1   1.0   2.1   2.5   2.2   4.0 |  2.4[+0.0]  1.9[+0.0]  1.5[+0.0]  1.3[+0.0]  1.0[+0.0]  1.3[+0.0]
+0001 injection	ad+aab+ot3           N6=5:   1.8   1.5   1.0   1.0   2.0   2.7   2.1   3.4   8.8 |  1.3[-0.0]  1.1[+0.0]  1.0[+0.0]  0.9[+0.0]  1.3[+0.0]  1.7[+0.0]
+0001 injection	ad+bc+aab+ot3        N6=4:   2.8   2.5   1.9   0.9   0.8   1.0   1.4   1.2   0.8 |  2.3[+0.0]  1.8[+0.0]  1.5[+0.0]  1.3[+0.0]  0.9[-0.0]  0.7[-0.0]
+0001 injection	per-component rms % (window 8-14) base N6=3: lin664:1.23 lin665:1.10 lin666:0.68 lin667:0.36 lin761:0.42 lin762:0.08 ad:1.38 ad_shape:0.16 bc:0.76 aab:1.13 aab_shape:0.10 q10:0.15 q01:0.26 q11:0.15 q20:0.06 z011:0.93 z002:0.73 z111:1.01 z012:4.43 | per unit zeta (f5): 0.087, noise1: 0.35%
+0001 injection	per-component rms % (window 8-14) ad+ot3 N6=4: lin665:0.32 lin666:0.34 lin667:0.24 lin761:0.60 lin762:0.12 lin860:0.07 ad_shape:0.27 bc:0.52 bc_shape:0.05 aab:1.53 aab_shape:0.07 q10:0.20 q01:0.34 q11:0.11 z011:0.50 z002:0.39 z111:0.27 z012:1.24 | per unit zeta (f5): 0.079, noise1: 0.36%
+0001 injection	per-component rms % (window 8-14) ad+ot3 N6=5: lin666:0.09 lin667:0.11 lin761:0.88 lin762:0.14 lin860:0.15 ad_shape:0.37 bc:0.88 bc_shape:0.08 aab:2.28 aab_shape:0.15 q10:0.23 q01:0.39 q11:0.09 z011:0.33 z002:0.25 z111:0.11 z012:0.49 | per unit zeta (f5): 0.062, noise1: 0.35%
+0001 injection	per-component rms % (window 8-14) ad+aab+ot3 N6=4: lin665:0.41 lin666:0.44 lin667:0.30 lin761:0.26 lin762:0.12 lin860:0.18 ad_shape:0.15 bc:0.29 q10:0.18 q01:0.30 q11:0.11 z011:0.57 z002:0.44 z111:0.32 z012:1.47 | per unit zeta (f5): 0.087, noise1: 0.37%
+0001 injection	unchanged estimator, crest rule (first local maximum of |Z_est| at t0 >= 8): found in 2850/3000 truths; |Z_est|/|Z| at the crest: mean 1.104, median 1.056, 16-84% 1.002-1.206; fraction above 1: 0.85
+0001 injection	composite (six fits, ad+aab+ot3): rms of (Z_est - Z)/Z = 1.36% (modulus 0.97%, phase 0.54 deg), mean +0.00%; rms scatter among the six fits 0.90%
+0001 injection	per-component rms %: lin665:0.12 lin667:0.09 lin761:0.22 lin762:0.12 lin860:0.24 ad_shape:0.15 bc:0.42 q10:0.20 q01:0.33 q11:0.10 z011:0.49 z002:0.38 z111:0.21 z012:0.96
+0001 injection	response of the composite to unit coefficient of f5    : dZ = -0.0608+0.0646i   (dZ/Z per unit relative coupling change: -0.0608+0.0646i)
+0001 injection	response of the composite to unit coefficient of f4    : dZ/|Z| = 0.1037
+0001 injection	response of the composite to unit coefficient of z001  : dZ = +0.1979+0.1802i   (dZ/Z per unit relative coupling change: +0.1979+0.1802i)
+0001 injection	response of the composite to unit coefficient of z011  : dZ = +0.0079+0.0969i   (dZ/Z per unit relative coupling change: +0.0079+0.0969i)
+0001 injection	response of the composite to unit coefficient of z002  : dZ = +0.0335+0.0672i   (dZ/Z per unit relative coupling change: +0.0335+0.0672i)
+0001 injection	response of the composite to unit coefficient of z012  : dZ = +0.0163+0.1198i   (dZ/Z per unit relative coupling change: +0.0163+0.1198i)
+0001 injection	response of the composite to unit coefficient of z111  : dZ = -0.0078+0.0248i   (dZ/Z per unit relative coupling change: -0.0078+0.0248i)
+0001 injection	response of the composite to unit coefficient of noise0: dZ/|Z| = 0.02465
+0001 injection	response of the composite to unit coefficient of noise1: dZ/|Z| = 0.003757
+0001 injection	response of the composite to unit coefficient of ad    : dZ/|Z| = 1.716e-14
+0001 injection	response of the composite to unit coefficient of bc    : dZ/|Z| = 0.02317
+0001 injection	response of the composite to unit coefficient of aab   : dZ/|Z| = 3.776e-14
+0004 injection	== 0004 chi_f 0.8578: real-data sizes (base fit N6 = 3, t0 = 10): |(6,6,n)| = 5.14e-03, 9.99e-02, 6.43e-01, 1.45e+00; |(7,6,0)| = 8.12e-05; Q = 0.6178@ +1.7; |C44_n| = 0.052, 0.928, 7.246
+0004 injection	realistic sizes: (8,6,0) copy in h66 1.4e-07; (7,6,1) = 10 x (7,6,0) x U(0.3,3); nuisance couplings Q_ad, Q_bc, Z_aab = 0.1 x U(0.3,3), random phases
+0004 injection	cond(base, N6=3) at t0 = 10, 14, 18, 22: 6.0e+02, 9.0e+02, 1.3e+03, 1.6e+03
+0004 injection	cond(base, N6=4) at t0 = 10, 14, 18, 22: 3.5e+03, 5.0e+03, 6.2e+03, 6.4e+03
+0004 injection	cond(ot3, N6=4) at t0 = 10, 14, 18, 22: 3.4e+03, 4.9e+03, 6.2e+03, 6.4e+03
+0004 injection	cond(ot3, N6=5) at t0 = 10, 14, 18, 22: 1.9e+04, 2.5e+04, 2.4e+04, 2.2e+04
+0004 injection	cond(ad+ot3, N6=3) at t0 = 10, 14, 18, 22: 2.4e+03, 1.8e+03, 3.0e+03, 4.6e+03
+0004 injection	lin664      8.45e-16@   +2   9.05e-17@   +3   6.75e-17@ -114   3.89e-18@  -73
+0004 injection	lin665       0.00124@ +177   0.000315@  +83    6.3e-05@  +59   7.15e-06@  +58
+0004 injection	lin666      0.000909@ -173   0.000109@  +93   1.15e-05@  +70   6.88e-07@  +70
+0004 injection	lin667      0.000388@ -165   2.26e-05@ +103   1.25e-06@  +80   3.94e-08@  +83
+0004 injection	lin761          2.13@  -51       3.14@  +61       8.48@  +10       10.4@  -31
+0004 injection	lin762        0.0732@ +164      0.164@  -59      0.233@ -118      0.166@ -163
+0004 injection	lin860      1.43e+03@ +140   3.23e+03@  -73   2.62e+04@ +175   8.35e+04@  +92
+0004 injection	ad          1.79e-15@ +163   1.95e-15@  +86   5.92e-15@ +171   1.56e-14@  -80
+0004 injection	ad_shape     0.00867@  -40     0.0129@  +66     0.0314@  +15     0.0331@  -25
+0004 injection	bc          0.000971@ -147   0.000596@ +103     0.0103@  -75       0.03@ -130
+0004 injection	bc_shape      0.0028@  -49    0.00302@  +69    0.00932@   +9     0.0108@  -38
+0004 injection	aab           0.0133@ -172     0.0144@ +163     0.0278@ +118     0.0468@  +76
+0004 injection	aab_shape      0.021@ -149    0.00517@ -137     0.0145@  -97     0.0131@ -122
+0004 injection	q10           0.0649@  -34       0.12@  -16      0.189@  -18      0.187@  -14
+0004 injection	q01            0.127@  -36      0.239@  -17      0.375@  -20      0.368@  -17
+0004 injection	q11           0.0409@  +93     0.0974@  +60      0.093@  +53     0.0523@  +59
+0004 injection	q20           0.0137@  +72     0.0304@  +42     0.0289@  +36     0.0163@  +45
+0004 injection	z001            4.37@  +31       7.77@  +28       9.53@  +37       7.41@  +58
+0004 injection	z011             3.3@ +103       4.01@  +70       2.89@  +78       1.25@ +103
+0004 injection	z002            2.17@  +83       2.56@  +51       1.82@  +60      0.782@  +86
+0004 injection	z111            2.69@ +144       1.57@  +94      0.637@ +101      0.152@ +128
+0004 injection	z012            10.5@ +120       6.01@  +72       2.41@  +81      0.569@ +109
+0004 injection	f5              3.97@  +78       3.02@ +102       1.93@ +141      0.823@ +174
+0004 injection	f4             0.208@ +114      0.154@ +119     0.0887@ +132      0.042@ +121
+0004 injection	noise0        0.0152@ +103     0.0153@ +103      0.013@  +87      0.022@ +113
+0004 injection	noise1       0.00441@ +143     0.0048@ +149    0.00475@ +148    0.00611@ +177
+0004 injection	cond(ad+ot3, N6=4) at t0 = 10, 14, 18, 22: 4.5e+03, 9.0e+03, 1.5e+04, 1.8e+04
+0004 injection	lin664      2.52e-15@ +109   8.35e-16@ -160   5.44e-17@ +126   8.96e-18@ -177
+0004 injection	lin665      1.91e-16@ +111   4.66e-17@  -73    3.8e-18@   -4   3.83e-19@  +70
+0004 injection	lin666      0.000198@  -78   3.25e-05@ -120    2.3e-06@ -115   1.14e-07@ -116
+0004 injection	lin667      0.000146@  -69   1.25e-05@ -112   4.64e-07@ -105   1.21e-08@ -103
+0004 injection	lin761          1.25@  +50       7.38@  +18       11.1@  -16       10.7@  -58
+0004 injection	lin762        0.0937@  -51      0.251@ -111      0.217@ -151      0.123@ +163
+0004 injection	lin860           662@  +20   1.46e+04@ -151   6.12e+04@ +128   1.45e+05@  +47
+0004 injection	ad          7.25e-15@  -57   4.83e-15@   +3   1.71e-14@  +50   9.11e-15@ -119
+0004 injection	ad_shape     0.00545@  +57     0.0288@  +22     0.0376@  -11     0.0306@  -53
+0004 injection	bc           0.00115@ +174    0.00507@  -52     0.0241@ -107     0.0447@ -163
+0004 injection	bc_shape    0.000905@  +42    0.00814@  +21     0.0119@  -21     0.0104@  -68
+0004 injection	aab           0.0101@ +176     0.0206@ +133     0.0435@  +91     0.0567@  +52
+0004 injection	aab_shape    0.00888@ -147      0.015@  -95     0.0158@ -111     0.0105@ -146
+0004 injection	q10           0.0914@  -23      0.174@  -25      0.205@  -15      0.164@  -13
+0004 injection	q01            0.181@  -25      0.347@  -27      0.404@  -17      0.319@  -17
+0004 injection	q11           0.0735@  +60     0.0993@  +45     0.0669@  +58     0.0304@  +62
+0004 injection	q20           0.0231@  +41     0.0309@  +29     0.0209@  +43    0.00953@  +49
+0004 injection	z001            6.09@  +23       9.55@  +25       8.89@  +52       5.59@  +71
+0004 injection	z011            3.32@  +73       3.36@  +70       1.74@ +101      0.614@ +123
+0004 injection	z002            2.14@  +54       2.13@  +52       1.09@  +84      0.382@ +108
+0004 injection	z111             1.3@ +112      0.771@ +106      0.219@ +138     0.0428@ +163
+0004 injection	z012            5.05@  +91       2.95@  +86      0.829@ +120      0.161@ +146
+0004 injection	f5              3.85@  +89       2.98@ +130       1.19@ +177      0.443@ -170
+0004 injection	f4             0.188@ +119      0.123@ +136     0.0455@ +133     0.0308@ +109
+0004 injection	noise0        0.0155@ +102     0.0139@  +94     0.0192@ +107     0.0188@ -149
+0004 injection	noise1       0.00469@ +144    0.00508@ +150    0.00465@ +158    0.00561@ -170
+0004 injection	cond(ad+ot3, N6=5) at t0 = 10, 14, 18, 22: 2.9e+04, 5.0e+04, 5.6e+04, 5.5e+04
+0004 injection	cond(ad+ot3+l860, N6=4) at t0 = 10, 14, 18, 22: 7.4e+03, 1.3e+04, 2.1e+04, 2.7e+04
+0004 injection	cond(ad+ot3+l860, N6=5) at t0 = 10, 14, 18, 22: 3.9e+04, 7.0e+04, 8.0e+04, 8.2e+04
+0004 injection	cond(ad+aab+ot3, N6=4) at t0 = 10, 14, 18, 22: 1.1e+05, 9.1e+04, 8.6e+04, 1.1e+05
+0004 injection	cond(ad+aab+ot3, N6=5) at t0 = 10, 14, 18, 22: 2.6e+05, 1.7e+05, 2.3e+05, 2.4e+05
+0004 injection	cond(ad+bc+aab+ot3, N6=4) at t0 = 10, 14, 18, 22: 1.3e+05, 2.8e+05, 3.2e+05, 4.5e+05
+0004 injection	base                 N6=3:  47.4  17.5   8.4   4.9   3.3   3.0   4.1   5.9   8.0 | 20.8[+0.2] 15.3[+0.2]  8.9[+0.1]  6.9[+0.1]  4.1[+0.0]  2.9[-0.0]
+0004 injection	base                 N6=4:   6.2   3.3   2.4   2.2   3.2   5.2   7.5   9.8  12.0 |  3.2[+0.0]  2.5[+0.0]  2.3[+0.0]  2.1[+0.0]  2.5[+0.0]  3.7[+0.0]
+0004 injection	ot3                  N6=4:   6.4   3.4   2.4   2.3   3.2   5.2   7.5   9.8  12.0 |  3.2[+0.0]  2.6[+0.0]  2.3[+0.0]  2.1[+0.0]  2.4[+0.0]  3.7[+0.0]
+0004 injection	ot3                  N6=5:   1.9   1.6   2.1   3.8   6.1   8.5  10.6  12.7  14.8 |  1.5[+0.0]  1.7[+0.0]  2.0[+0.0]  2.7[+0.0]  4.4[+0.0]  6.3[+0.0]
+0004 injection	ad+ot3               N6=3:  44.5  19.3   7.6   4.3   2.9   2.1   1.8   1.8   2.1 | 21.1[+0.2] 15.7[+0.2]  9.0[+0.1]  6.9[+0.1]  3.7[+0.0]  2.6[-0.0]
+0004 injection	ad+ot3               N6=4:   6.3   2.7   2.1   1.8   1.7   1.8   2.1   2.5   3.1 |  2.8[+0.1]  2.2[+0.0]  2.0[+0.0]  1.8[+0.0]  1.7[+0.0]  1.6[+0.0]
+0004 injection	ad+ot3               N6=5:   1.5   1.4   1.4   1.7   2.1   2.3   2.7   3.4   4.4 |  1.4[+0.0]  1.4[+0.0]  1.4[+0.0]  1.5[+0.0]  1.7[+0.0]  2.0[+0.0]
+0004 injection	ad+ot3+l860          N6=4:   4.5   2.2   2.0   1.8   1.6   1.6   1.6   1.6   1.5 |  1.9[+0.0]  1.6[+0.0]  1.9[+0.0]  1.8[+0.0]  1.6[+0.0]  1.5[+0.0]
+0004 injection	ad+ot3+l860          N6=5:   1.4   1.4   1.4   1.6   1.8   1.7   1.6   1.6   1.5 |  1.3[+0.0]  1.4[+0.0]  1.4[+0.0]  1.4[+0.0]  1.5[+0.0]  1.6[+0.0]
+0004 injection	ad+aab+ot3           N6=4:   3.0   2.5   2.9   2.1   1.7   1.7   2.2   3.2   4.5 |  1.3[+0.0]  1.2[+0.0]  1.2[+0.0]  1.3[+0.0]  1.9[+0.0]  1.7[+0.0]
+0004 injection	ad+aab+ot3           N6=5:   1.8   1.6   1.5   1.6   2.0   2.7   3.6   5.0   6.3 |  1.1[+0.0]  1.2[+0.0]  1.5[+0.0]  1.5[+0.0]  1.6[+0.0]  2.1[+0.0]
+0004 injection	ad+bc+aab+ot3        N6=4:   3.1   3.0   2.9   2.4   2.1   1.9   1.7   2.2   1.8 |  2.1[+0.0]  1.6[+0.0]  1.9[+0.0]  1.7[+0.0]  2.0[+0.0]  1.8[+0.0]
+0004 injection	per-component rms % (window 8-14) base N6=3: lin664:2.39 lin665:3.02 lin666:2.52 lin667:1.74 lin761:0.31 lin762:0.10 ad:0.31 ad_shape:0.05 bc:0.14 aab:0.60 aab_shape:0.22 q10:0.13 q01:0.26 q11:0.15 z011:1.04 z002:0.69 z111:3.80 z012:14.05 | per unit zeta (f5): 0.112, noise1: 0.41%
+0004 injection	per-component rms % (window 8-14) ad+ot3 N6=4: lin665:0.37 lin666:0.65 lin667:0.67 lin761:0.30 lin762:0.06 aab:0.24 aab_shape:0.09 q10:0.16 q01:0.31 q11:0.08 z011:0.37 z002:0.25 z111:0.46 z012:1.81 | per unit zeta (f5): 0.107, noise1: 0.45%
+0004 injection	per-component rms % (window 8-14) ad+ot3 N6=5: lin666:0.08 lin667:0.14 lin761:0.49 lin762:0.07 lin860:0.08 ad_shape:0.07 aab:0.22 aab_shape:0.06 q10:0.22 q01:0.43 q11:0.14 z011:0.45 z002:0.29 z111:0.25 z012:0.96 | per unit zeta (f5): 0.100, noise1: 0.48%
+0004 injection	per-component rms % (window 8-14) ad+aab+ot3 N6=4: lin665:0.24 lin666:0.52 lin667:0.60 lin761:0.23 lin860:0.13 bc:0.07 aab_shape:0.06 q10:0.19 q01:0.37 q11:0.13 z011:0.41 z002:0.26 z111:0.09 z012:0.34 | per unit zeta (f5): 0.142, noise1: 0.50%
+0004 injection	unchanged estimator, crest rule (first local maximum of |Z_est| at t0 >= 8): found in 2740/3000 truths; |Z_est|/|Z| at the crest: mean 1.043, median 1.031, 16-84% 1.000-1.086; fraction above 1: 0.84
+0004 injection	composite (six fits, ad+aab+ot3): rms of (Z_est - Z)/Z = 1.15% (modulus 0.82%, phase 0.46 deg), mean +0.02%; rms scatter among the six fits 1.80%
+0004 injection	per-component rms %: lin665:0.05 lin666:0.11 lin667:0.16 lin761:0.39 lin860:0.15 bc:0.08 aab_shape:0.07 q10:0.19 q01:0.37 q11:0.11 z011:0.38 z002:0.25 z111:0.21 z012:0.81
+0004 injection	response of the composite to unit coefficient of f5    : dZ = -0.0088+0.1525i   (dZ/Z per unit relative coupling change: -0.0088+0.1525i)
+0004 injection	response of the composite to unit coefficient of f4    : dZ/|Z| = 0.223
+0004 injection	response of the composite to unit coefficient of z001  : dZ = +0.1800-0.0061i   (dZ/Z per unit relative coupling change: +0.1800-0.0061i)
+0004 injection	response of the composite to unit coefficient of z011  : dZ = +0.0330+0.0694i   (dZ/Z per unit relative coupling change: +0.0330+0.0694i)
+0004 injection	response of the composite to unit coefficient of z002  : dZ = +0.0345+0.0361i   (dZ/Z per unit relative coupling change: +0.0345+0.0361i)
+0004 injection	response of the composite to unit coefficient of z012  : dZ = -0.0479+0.0904i   (dZ/Z per unit relative coupling change: -0.0479+0.0904i)
+0004 injection	response of the composite to unit coefficient of z111  : dZ = -0.0191+0.0169i   (dZ/Z per unit relative coupling change: -0.0191+0.0169i)
+0004 injection	response of the composite to unit coefficient of noise0: dZ/|Z| = 0.0156
+0004 injection	response of the composite to unit coefficient of noise1: dZ/|Z| = 0.005083
+0004 injection	response of the composite to unit coefficient of ad    : dZ/|Z| = 7.292e-15
+0004 injection	response of the composite to unit coefficient of bc    : dZ/|Z| = 0.004341
+0004 injection	response of the composite to unit coefficient of aab   : dZ/|Z| = 1.294e-14
+linear and quadratic controls	== 0001 chi_f 0.6864: R00 0.13990@ -1.14  eps01 -0.0254+0.0038i  eps11 +0.0185+0.0438i  A0 1.0354@-10.6 A1 4.4444@-133.1 A2 13.4881@+70.4  B0 0.0346@-140.9 B1 0.2357@+106.3  D0 3.47e-03 D1 5.23e-02
+linear and quadratic controls	base   N4=3: 4:1.080,+3.6 6:1.045,+1.8 8:1.022,+0.7 12:1.004,-0.2 16:0.995,-0.6 20:0.993,-0.4 24:0.986,+0.0  | t0 8-24: 0.9990 +- 0.0109, -0.18 +- 0.40 deg
+linear and quadratic controls	base   N4=4: 4:1.028,+1.5 6:1.011,+0.4 8:1.005,-0.1 12:0.997,-0.5 16:0.993,-0.7 20:0.988,+0.0 24:0.989,+0.2  | t0 8-24: 0.9939 +- 0.0059, -0.25 +- 0.32 deg
+linear and quadratic controls	base   N4=5: 4:1.007,+0.3 6:1.003,-0.2 8:1.001,-0.4 12:0.993,-0.7 16:0.992,-0.4 20:0.985,+0.2 24:0.992,+0.6  | t0 8-24: 0.9923 +- 0.0046, -0.18 +- 0.42 deg
+linear and quadratic controls	ot     N4=3: 4:1.091,+3.6 6:1.053,+1.7 8:1.028,+0.7 12:1.007,-0.2 16:0.996,-0.6 20:0.993,-0.4 24:0.987,+0.0  | t0 8-24: 1.0012 +- 0.0127, -0.16 +- 0.38 deg
+linear and quadratic controls	ot     N4=4: 4:1.035,+1.5 6:1.017,+0.4 8:1.009,-0.1 12:0.999,-0.4 16:0.994,-0.7 20:0.988,+0.0 24:0.990,+0.2  | t0 8-24: 0.9953 +- 0.0071, -0.22 +- 0.31 deg
+linear and quadratic controls	ot     N4=5: 4:1.013,+0.3 6:1.007,-0.1 8:1.004,-0.3 12:0.995,-0.6 16:0.993,-0.4 20:0.985,+0.2 24:0.992,+0.6  | t0 8-24: 0.9932 +- 0.0054, -0.16 +- 0.41 deg
+linear and quadratic controls	ab     N4=3: 4:1.079,+4.4 6:1.041,+2.7 8:1.017,+1.3 12:0.998,+0.2 16:0.995,-0.3 20:0.999,+0.1 24:0.994,+0.0  | t0 8-24: 0.9993 +- 0.0069, +0.17 +- 0.46 deg
+linear and quadratic controls	ab     N4=4: 4:1.022,+2.2 6:1.005,+0.8 8:0.999,+0.1 12:0.993,-0.1 16:1.000,-0.3 20:0.993,+0.3 24:1.001,+0.2  | t0 8-24: 0.9966 +- 0.0031, +0.00 +- 0.22 deg
+linear and quadratic controls	ab     N4=5: 4:1.001,+0.6 6:0.998,+0.0 8:0.996,-0.1 12:0.994,-0.3 16:1.001,+0.1 20:0.991,+0.1 24:1.000,+0.6  | t0 8-24: 0.9966 +- 0.0035, +0.04 +- 0.29 deg
+linear and quadratic controls	ab+ot  N4=3: 4:1.091,+4.4 6:1.050,+2.7 8:1.023,+1.3 12:1.001,+0.3 16:0.996,-0.2 20:1.000,+0.1 24:0.994,+0.0  | t0 8-24: 1.0014 +- 0.0088, +0.23 +- 0.46 deg
+linear and quadratic controls	ab+ot  N4=4: 4:1.029,+2.3 6:1.011,+0.9 8:1.003,+0.2 12:0.995,-0.0 16:1.000,-0.3 20:0.993,+0.3 24:1.001,+0.3  | t0 8-24: 0.9977 +- 0.0034, +0.06 +- 0.21 deg
+linear and quadratic controls	ab+ot  N4=5: 4:1.007,+0.7 6:1.002,+0.1 8:0.999,+0.0 12:0.994,-0.3 16:1.002,+0.1 20:0.992,+0.1 24:1.000,+0.6  | t0 8-24: 0.9973 +- 0.0034, +0.08 +- 0.27 deg
+linear and quadratic controls	== 0005 chi_f 0.6863: R00 0.13990@ -1.14  eps01 -0.0254+0.0038i  eps11 +0.0185+0.0438i  A0 1.0357@-52.1 A1 4.4482@-174.5 A2 13.4977@+29.1  B0 0.0354@+178.2 B1 0.2447@+65.0  D0 3.62e-03 D1 5.42e-02
+linear and quadratic controls	base   N4=3: 4:1.082,+3.6 6:1.047,+1.8 8:1.023,+0.7 12:1.004,-0.2 16:0.995,-0.6 20:0.993,-0.4 24:0.986,+0.0  | t0 8-24: 0.9991 +- 0.0112, -0.19 +- 0.40 deg
+linear and quadratic controls	base   N4=4: 4:1.029,+1.5 6:1.012,+0.4 8:1.005,-0.1 12:0.998,-0.5 16:0.993,-0.7 20:0.987,-0.0 24:0.989,+0.3  | t0 8-24: 0.9938 +- 0.0062, -0.26 +- 0.32 deg
+linear and quadratic controls	base   N4=5: 4:1.008,+0.3 6:1.004,-0.2 8:1.001,-0.4 12:0.993,-0.7 16:0.993,-0.4 20:0.985,+0.1 24:0.990,+0.6  | t0 8-24: 0.9919 +- 0.0049, -0.19 +- 0.43 deg
+linear and quadratic controls	ot     N4=3: 4:1.093,+3.5 6:1.055,+1.7 8:1.029,+0.7 12:1.007,-0.2 16:0.996,-0.6 20:0.993,-0.4 24:0.987,+0.0  | t0 8-24: 1.0013 +- 0.0130, -0.17 +- 0.38 deg
+linear and quadratic controls	ot     N4=4: 4:1.036,+1.5 6:1.017,+0.4 8:1.009,-0.1 12:0.999,-0.4 16:0.994,-0.7 20:0.988,+0.0 24:0.989,+0.3  | t0 8-24: 0.9952 +- 0.0074, -0.23 +- 0.31 deg
+linear and quadratic controls	ot     N4=5: 4:1.013,+0.3 6:1.007,-0.1 8:1.004,-0.3 12:0.994,-0.6 16:0.993,-0.4 20:0.985,+0.1 24:0.990,+0.6  | t0 8-24: 0.9929 +- 0.0056, -0.16 +- 0.41 deg
+linear and quadratic controls	ab     N4=3: 4:1.081,+4.4 6:1.042,+2.6 8:1.018,+1.3 12:0.998,+0.2 16:0.994,-0.3 20:0.999,+0.1 24:0.995,+0.1  | t0 8-24: 0.9994 +- 0.0073, +0.18 +- 0.46 deg
+linear and quadratic controls	ab     N4=4: 4:1.023,+2.2 6:1.006,+0.8 8:0.999,+0.2 12:0.993,-0.1 16:1.000,-0.3 20:0.993,+0.3 24:0.999,+0.3  | t0 8-24: 0.9964 +- 0.0030, +0.01 +- 0.23 deg
+linear and quadratic controls	ab     N4=5: 4:1.002,+0.6 6:0.998,+0.0 8:0.996,-0.1 12:0.993,-0.3 16:1.001,+0.1 20:0.992,+0.1 24:0.999,+0.5  | t0 8-24: 0.9964 +- 0.0033, +0.04 +- 0.28 deg
+linear and quadratic controls	ab+ot  N4=3: 4:1.093,+4.4 6:1.051,+2.7 8:1.024,+1.3 12:1.001,+0.3 16:0.995,-0.3 20:0.999,+0.1 24:0.995,+0.1  | t0 8-24: 1.0015 +- 0.0091, +0.24 +- 0.46 deg
+linear and quadratic controls	ab+ot  N4=4: 4:1.031,+2.3 6:1.011,+0.9 8:1.003,+0.3 12:0.995,-0.0 16:1.000,-0.3 20:0.993,+0.3 24:1.000,+0.3  | t0 8-24: 0.9976 +- 0.0034, +0.07 +- 0.22 deg
+linear and quadratic controls	ab+ot  N4=5: 4:1.007,+0.7 6:1.002,+0.1 8:0.999,+0.0 12:0.994,-0.3 16:1.002,+0.1 20:0.992,+0.1 24:0.999,+0.5  | t0 8-24: 0.9970 +- 0.0032, +0.08 +- 0.26 deg
+linear and quadratic controls	== 0006 chi_f 0.6859: R00 0.13992@ -1.14  eps01 -0.0254+0.0037i  eps11 +0.0185+0.0437i  A0 1.0366@-48.4 A1 4.4579@-170.7 A2 13.5126@+33.7  B0 0.0379@-176.4 B1 0.2716@+69.3  D0 4.07e-03 D1 6.00e-02
+linear and quadratic controls	base   N4=3: 4:1.088,+3.6 6:1.050,+1.8 8:1.025,+0.7 12:1.005,-0.2 16:0.995,-0.6 20:0.992,-0.5 24:0.985,-0.1  | t0 8-24: 0.9993 +- 0.0121, -0.22 +- 0.40 deg
+linear and quadratic controls	base   N4=4: 4:1.032,+1.6 6:1.013,+0.4 8:1.006,-0.1 12:0.998,-0.5 16:0.993,-0.8 20:0.987,-0.1 24:0.986,+0.2  | t0 8-24: 0.9934 +- 0.0070, -0.29 +- 0.31 deg
+linear and quadratic controls	base   N4=5: 4:1.009,+0.3 6:1.004,-0.2 8:1.002,-0.3 12:0.993,-0.7 16:0.992,-0.5 20:0.983,+0.1 24:0.988,+0.6  | t0 8-24: 0.9912 +- 0.0056, -0.21 +- 0.42 deg
+linear and quadratic controls	ot     N4=3: 4:1.099,+3.6 6:1.058,+1.7 8:1.031,+0.6 12:1.008,-0.2 16:0.996,-0.6 20:0.993,-0.5 24:0.985,-0.0  | t0 8-24: 1.0015 +- 0.0139, -0.19 +- 0.38 deg
+linear and quadratic controls	ot     N4=4: 4:1.039,+1.5 6:1.019,+0.4 8:1.010,-0.1 12:1.000,-0.4 16:0.994,-0.7 20:0.987,-0.1 24:0.987,+0.3  | t0 8-24: 0.9947 +- 0.0081, -0.26 +- 0.30 deg
+linear and quadratic controls	ot     N4=5: 4:1.014,+0.3 6:1.008,-0.2 8:1.004,-0.3 12:0.995,-0.6 16:0.993,-0.5 20:0.983,+0.1 24:0.988,+0.6  | t0 8-24: 0.9921 +- 0.0064, -0.19 +- 0.41 deg
+linear and quadratic controls	ab     N4=3: 4:1.087,+4.4 6:1.047,+2.7 8:1.020,+1.3 12:0.999,+0.2 16:0.993,-0.3 20:0.998,+0.1 24:0.994,+0.1  | t0 8-24: 0.9994 +- 0.0083, +0.19 +- 0.47 deg
+linear and quadratic controls	ab     N4=4: 4:1.027,+2.3 6:1.008,+0.8 8:1.000,+0.2 12:0.993,-0.1 16:0.998,-0.3 20:0.992,+0.3 24:0.999,+0.3  | t0 8-24: 0.9960 +- 0.0031, +0.02 +- 0.23 deg
+linear and quadratic controls	ab     N4=5: 4:1.003,+0.6 6:0.999,+0.0 8:0.996,-0.1 12:0.992,-0.3 16:1.000,+0.1 20:0.992,+0.1 24:0.999,+0.4  | t0 8-24: 0.9957 +- 0.0033, +0.03 +- 0.27 deg
+linear and quadratic controls	ab+ot  N4=3: 4:1.099,+4.4 6:1.055,+2.7 8:1.027,+1.4 12:1.002,+0.3 16:0.994,-0.3 20:0.999,+0.1 24:0.994,+0.1  | t0 8-24: 1.0015 +- 0.0102, +0.25 +- 0.46 deg
+linear and quadratic controls	ab+ot  N4=4: 4:1.034,+2.3 6:1.013,+0.9 8:1.004,+0.3 12:0.994,-0.0 16:0.999,-0.3 20:0.993,+0.3 24:0.999,+0.3  | t0 8-24: 0.9971 +- 0.0037, +0.07 +- 0.22 deg
+linear and quadratic controls	ab+ot  N4=5: 4:1.009,+0.7 6:1.003,+0.1 8:0.999,+0.0 12:0.993,-0.3 16:1.001,+0.1 20:0.992,+0.1 24:0.999,+0.4  | t0 8-24: 0.9964 +- 0.0032, +0.08 +- 0.25 deg
+linear and quadratic controls	== 0007 chi_f 0.6852: R00 0.13995@ -1.14  eps01 -0.0254+0.0037i  eps11 +0.0186+0.0437i  A0 1.0382@ +9.8 A1 4.4733@-112.2 A2 13.5505@+93.3  B0 0.0421@-115.8 B1 0.3161@+128.2  D0 4.81e-03 D1 6.97e-02
+linear and quadratic controls	base   N4=3: 4:1.096,+3.6 6:1.055,+1.8 8:1.028,+0.7 12:1.005,-0.2 16:0.995,-0.6 20:0.992,-0.6 24:0.982,-0.1  | t0 8-24: 0.9994 +- 0.0135, -0.25 +- 0.40 deg
+linear and quadratic controls	base   N4=4: 4:1.036,+1.6 6:1.015,+0.4 8:1.007,-0.1 12:0.998,-0.4 16:0.993,-0.8 20:0.986,-0.2 24:0.982,+0.1  | t0 8-24: 0.9926 +- 0.0083, -0.34 +- 0.29 deg
+linear and quadratic controls	base   N4=5: 4:1.011,+0.3 6:1.005,-0.2 8:1.002,-0.3 12:0.993,-0.7 16:0.992,-0.6 20:0.980,-0.0 24:0.985,+0.6  | t0 8-24: 0.9900 +- 0.0069, -0.26 +- 0.42 deg
+linear and quadratic controls	ot     N4=3: 4:1.107,+3.6 6:1.063,+1.8 8:1.034,+0.6 12:1.008,-0.2 16:0.997,-0.6 20:0.993,-0.6 24:0.982,-0.1  | t0 8-24: 1.0016 +- 0.0153, -0.23 +- 0.39 deg
+linear and quadratic controls	ot     N4=4: 4:1.043,+1.6 6:1.021,+0.4 8:1.011,-0.1 12:0.999,-0.4 16:0.994,-0.8 20:0.986,-0.2 24:0.983,+0.2  | t0 8-24: 0.9939 +- 0.0094, -0.31 +- 0.29 deg
+linear and quadratic controls	ot     N4=5: 4:1.016,+0.3 6:1.009,-0.2 8:1.005,-0.3 12:0.995,-0.6 16:0.992,-0.6 20:0.981,+0.0 24:0.985,+0.6  | t0 8-24: 0.9909 +- 0.0076, -0.24 +- 0.41 deg
+linear and quadratic controls	ab     N4=3: 4:1.096,+4.3 6:1.052,+2.7 8:1.024,+1.3 12:0.999,+0.2 16:0.992,-0.3 20:0.997,+0.1 24:0.992,+0.1  | t0 8-24: 0.9991 +- 0.0099, +0.20 +- 0.47 deg
+linear and quadratic controls	ab     N4=4: 4:1.032,+2.4 6:1.010,+0.9 8:1.002,+0.2 12:0.991,-0.1 16:0.996,-0.3 20:0.992,+0.3 24:0.999,+0.1  | t0 8-24: 0.9951 +- 0.0036, +0.01 +- 0.22 deg
+linear and quadratic controls	ab     N4=5: 4:1.005,+0.7 6:1.000,+0.0 8:0.996,-0.1 12:0.990,-0.4 16:0.998,+0.1 20:0.990,+0.1 24:1.000,+0.4  | t0 8-24: 0.9947 +- 0.0034, +0.02 +- 0.26 deg
+linear and quadratic controls	ab+ot  N4=3: 4:1.107,+4.3 6:1.061,+2.7 8:1.030,+1.4 12:1.002,+0.3 16:0.993,-0.3 20:0.997,+0.1 24:0.992,+0.1  | t0 8-24: 1.0012 +- 0.0118, +0.26 +- 0.47 deg
+linear and quadratic controls	ab+ot  N4=4: 4:1.039,+2.4 6:1.016,+1.0 8:1.006,+0.3 12:0.993,-0.0 16:0.997,-0.3 20:0.992,+0.4 24:0.999,+0.2  | t0 8-24: 0.9962 +- 0.0043, +0.06 +- 0.21 deg
+linear and quadratic controls	ab+ot  N4=5: 4:1.011,+0.8 6:1.004,+0.1 8:0.999,+0.0 12:0.991,-0.3 16:0.999,+0.1 20:0.990,+0.2 24:1.000,+0.4  | t0 8-24: 0.9954 +- 0.0034, +0.07 +- 0.25 deg
+linear and quadratic controls	== 0305 chi_f 0.6921: R00 0.13964@ -1.12  eps01 -0.0251+0.0043i  eps11 +0.0180+0.0443i  A0 1.0241@+87.5 A1 4.4484@-34.3 A2 13.6529@+171.1  B0 0.0395@-43.4 B1 0.2755@-158.5  D0 4.01e-03 D1 5.18e-02
+linear and quadratic controls	base   N4=3: 4:1.081,+2.7 6:1.047,+1.2 8:1.024,+0.6 12:1.009,-0.3 16:0.986,-0.9 20:0.985,+1.0 24:1.040,+0.7  | t0 8-24: 1.0048 +- 0.0187, -0.13 +- 0.89 deg
+linear and quadratic controls	base   N4=4: 4:1.030,+1.0 6:1.015,+0.4 8:1.000,+0.0 12:1.001,+0.3 16:1.012,-1.2 20:0.965,-1.6 24:0.956,+4.4  | t0 8-24: 0.9953 +- 0.0250, +0.17 +- 1.69 deg
+linear and quadratic controls	base   N4=5: 4:1.011,+0.2 6:1.000,+0.1 8:1.001,-0.5 12:0.981,-0.2 16:1.011,+1.0 20:1.033,-2.0 24:0.900,-3.3  | t0 8-24: 0.9870 +- 0.0369, -0.21 +- 2.14 deg
+linear and quadratic controls	ot     N4=3: 4:1.092,+2.6 6:1.055,+1.1 8:1.030,+0.6 12:1.012,-0.2 16:0.988,-0.8 20:0.986,+1.0 24:1.041,+0.7  | t0 8-24: 1.0070 +- 0.0193, -0.11 +- 0.88 deg
+linear and quadratic controls	ot     N4=4: 4:1.037,+1.0 6:1.020,+0.4 8:1.004,+0.1 12:1.003,+0.4 16:1.013,-1.2 20:0.965,-1.6 24:0.956,+4.4  | t0 8-24: 0.9967 +- 0.0253, +0.20 +- 1.68 deg
+linear and quadratic controls	ot     N4=5: 4:1.017,+0.2 6:1.004,+0.1 8:1.004,-0.5 12:0.982,-0.2 16:1.012,+1.1 20:1.033,-2.0 24:0.900,-3.3  | t0 8-24: 0.9879 +- 0.0371, -0.18 +- 2.14 deg
+linear and quadratic controls	ab     N4=3: 4:1.081,+3.3 6:1.047,+1.9 8:1.022,+1.3 12:1.010,+0.1 16:0.988,-1.6 20:0.957,+1.3 24:1.056,+5.3  | t0 8-24: 1.0065 +- 0.0269, +0.55 +- 2.16 deg
+linear and quadratic controls	ab     N4=4: 4:1.028,+1.6 6:1.012,+0.9 8:0.994,+0.1 12:0.990,+0.9 16:1.034,-0.3 20:0.989,-3.6 24:0.863,+5.2  | t0 8-24: 0.9896 +- 0.0574, +0.76 +- 2.59 deg
+linear and quadratic controls	ab     N4=5: 4:1.010,+0.6 6:0.994,+0.3 8:1.002,-0.5 12:0.969,-0.8 16:0.994,+3.1 20:1.108,+1.0 24:1.031,-10.5  | t0 8-24: 0.9968 +- 0.0505, -0.25 +- 5.00 deg
+linear and quadratic controls	ab+ot  N4=3: 4:1.093,+3.3 6:1.056,+1.9 8:1.028,+1.3 12:1.013,+0.2 16:0.989,-1.5 20:0.958,+1.3 24:1.057,+5.4  | t0 8-24: 1.0086 +- 0.0270, +0.61 +- 2.16 deg
+linear and quadratic controls	ab+ot  N4=4: 4:1.035,+1.7 6:1.018,+1.0 8:0.998,+0.2 12:0.991,+1.0 16:1.035,-0.2 20:0.990,-3.6 24:0.863,+5.2  | t0 8-24: 0.9908 +- 0.0575, +0.81 +- 2.58 deg
+linear and quadratic controls	ab+ot  N4=5: 4:1.016,+0.6 6:0.998,+0.4 8:1.005,-0.4 12:0.970,-0.8 16:0.994,+3.1 20:1.108,+1.0 24:1.031,-10.4  | t0 8-24: 0.9975 +- 0.0505, -0.21 +- 5.00 deg
+linear and quadratic controls	== 0002 chi_f 0.7464: R00 0.13695@ -0.99  eps01 -0.0228+0.0089i  eps11 +0.0133+0.0484i  A0 1.0753@-143.2 A1 5.4494@+97.2 A2 18.7777@-55.0  B0 0.0273@+93.1 B1 0.2043@-10.3  D0 2.83e-03 D1 4.72e-02
+linear and quadratic controls	base   N4=3: 4:1.115,+4.9 6:1.072,+2.8 8:1.039,+1.4 12:1.006,-0.1 16:0.994,-0.6 20:0.990,-0.4 24:0.987,+0.2  | t0 8-24: 1.0014 +- 0.0162, +0.00 +- 0.58 deg
+linear and quadratic controls	base   N4=4: 4:1.048,+2.6 6:1.021,+1.1 8:1.007,+0.2 12:0.996,-0.5 16:0.991,-0.6 20:0.988,+0.1 24:0.990,+0.4  | t0 8-24: 0.9935 +- 0.0064, -0.15 +- 0.36 deg
+linear and quadratic controls	base   N4=5: 4:1.014,+1.0 6:1.004,+0.1 8:1.000,-0.3 12:0.992,-0.6 16:0.990,-0.3 20:0.987,+0.3 24:0.992,+0.7  | t0 8-24: 0.9915 +- 0.0037, -0.10 +- 0.45 deg
+linear and quadratic controls	ot     N4=3: 4:1.130,+4.9 6:1.082,+2.7 8:1.046,+1.3 12:1.010,-0.1 16:0.996,-0.6 20:0.991,-0.3 24:0.988,+0.2  | t0 8-24: 1.0043 +- 0.0185, -0.00 +- 0.55 deg
+linear and quadratic controls	ot     N4=4: 4:1.057,+2.6 6:1.028,+1.0 8:1.012,+0.2 12:0.998,-0.5 16:0.992,-0.5 20:0.988,+0.1 24:0.990,+0.4  | t0 8-24: 0.9953 +- 0.0078, -0.13 +- 0.35 deg
+linear and quadratic controls	ot     N4=5: 4:1.020,+0.9 6:1.009,+0.0 8:1.003,-0.3 12:0.994,-0.6 16:0.990,-0.3 20:0.987,+0.3 24:0.992,+0.7  | t0 8-24: 0.9927 +- 0.0047, -0.09 +- 0.44 deg
+linear and quadratic controls	ab     N4=3: 4:1.118,+6.0 6:1.069,+4.0 8:1.033,+2.4 12:1.000,+0.5 16:0.995,-0.2 20:0.998,-0.0 24:0.996,+0.1  | t0 8-24: 1.0023 +- 0.0118, +0.45 +- 0.79 deg
+linear and quadratic controls	ab     N4=4: 4:1.043,+3.7 6:1.013,+1.9 8:1.000,+0.7 12:0.994,-0.1 16:0.998,-0.2 20:0.995,+0.2 24:0.999,+0.3  | t0 8-24: 0.9967 +- 0.0021, +0.11 +- 0.28 deg
+linear and quadratic controls	ab     N4=5: 4:1.006,+1.7 6:0.997,+0.4 8:0.995,+0.0 12:0.995,-0.3 16:0.999,+0.0 20:0.994,+0.2 24:0.999,+0.5  | t0 8-24: 0.9965 +- 0.0020, +0.07 +- 0.24 deg
+linear and quadratic controls	ab+ot  N4=3: 4:1.133,+6.1 6:1.080,+4.0 8:1.041,+2.4 12:1.004,+0.5 16:0.997,-0.1 20:0.999,+0.0 24:0.996,+0.2  | t0 8-24: 1.0052 +- 0.0142, +0.49 +- 0.77 deg
+linear and quadratic controls	ab+ot  N4=4: 4:1.052,+3.7 6:1.021,+1.9 8:1.005,+0.7 12:0.996,-0.0 16:0.999,-0.2 20:0.996,+0.2 24:0.999,+0.4  | t0 8-24: 0.9984 +- 0.0029, +0.16 +- 0.27 deg
+linear and quadratic controls	ab+ot  N4=5: 4:1.013,+1.7 6:1.002,+0.5 8:0.999,+0.1 12:0.996,-0.2 16:1.000,+0.0 20:0.995,+0.2 24:0.999,+0.5  | t0 8-24: 0.9975 +- 0.0017, +0.11 +- 0.22 deg
+linear and quadratic controls	== 0003 chi_f 0.8038: R00 0.13358@ -0.91  eps01 -0.0200+0.0133i  eps11 +0.0081+0.0514i  A0 1.1206@+40.9 A1 6.8939@-75.4 A2 27.3411@+138.1  B0 0.0201@-73.4 B1 0.1860@-160.3  D0 2.20e-03 D1 4.22e-02
+linear and quadratic controls	base   N4=3: 4:1.168,+6.7 6:1.117,+4.3 8:1.072,+2.5 12:1.015,+0.3 16:0.994,-0.4 20:0.989,-0.3 24:0.989,+0.3  | t0 8-24: 1.0082 +- 0.0273, +0.36 +- 0.90 deg
+linear and quadratic controls	base   N4=4: 4:1.086,+4.2 6:1.045,+2.4 8:1.017,+1.0 12:0.995,-0.4 16:0.989,-0.4 20:0.987,+0.1 24:0.991,+0.6  | t0 8-24: 0.9944 +- 0.0091, +0.07 +- 0.47 deg
+linear and quadratic controls	base   N4=5: 4:1.033,+2.3 6:1.009,+0.8 8:0.999,-0.1 12:0.990,-0.5 16:0.988,-0.2 20:0.989,+0.4 24:0.993,+0.7  | t0 8-24: 0.9910 +- 0.0033, +0.02 +- 0.43 deg
+linear and quadratic controls	ot     N4=3: 4:1.187,+6.8 6:1.131,+4.2 8:1.082,+2.4 12:1.020,+0.3 16:0.997,-0.4 20:0.990,-0.3 24:0.989,+0.3  | t0 8-24: 1.0121 +- 0.0301, +0.32 +- 0.86 deg
+linear and quadratic controls	ot     N4=4: 4:1.097,+4.2 6:1.052,+2.2 8:1.023,+0.9 12:0.999,-0.4 16:0.990,-0.4 20:0.988,+0.1 24:0.991,+0.6  | t0 8-24: 0.9967 +- 0.0109, +0.06 +- 0.45 deg
+linear and quadratic controls	ot     N4=5: 4:1.040,+2.2 6:1.015,+0.7 8:1.003,-0.1 12:0.993,-0.5 16:0.989,-0.2 20:0.989,+0.4 24:0.993,+0.7  | t0 8-24: 0.9926 +- 0.0044, +0.02 +- 0.44 deg
+linear and quadratic controls	ab     N4=3: 4:1.169,+9.1 6:1.117,+6.2 8:1.069,+4.1 12:1.008,+1.3 16:0.996,+0.0 20:0.997,-0.0 24:0.998,+0.2  | t0 8-24: 1.0098 +- 0.0234, +0.99 +- 1.39 deg
+linear and quadratic controls	ab     N4=4: 4:1.085,+6.0 6:1.039,+3.8 8:1.009,+2.0 12:0.994,+0.1 16:0.997,-0.2 20:0.997,+0.1 24:0.997,+0.4  | t0 8-24: 0.9977 +- 0.0042, +0.35 +- 0.62 deg
+linear and quadratic controls	ab     N4=5: 4:1.026,+3.7 6:1.000,+1.6 8:0.993,+0.4 12:0.995,-0.2 16:0.998,-0.0 20:0.998,+0.2 24:0.999,+0.2  | t0 8-24: 0.9964 +- 0.0020, +0.11 +- 0.22 deg
+linear and quadratic controls	ab+ot  N4=3: 4:1.189,+9.4 6:1.132,+6.3 8:1.080,+4.1 12:1.014,+1.3 16:0.998,+0.1 20:0.999,+0.0 24:0.998,+0.2  | t0 8-24: 1.0139 +- 0.0265, +1.01 +- 1.35 deg
+linear and quadratic controls	ab+ot  N4=4: 4:1.095,+6.0 6:1.048,+3.7 8:1.016,+1.9 12:0.997,+0.2 16:0.998,-0.1 20:0.997,+0.1 24:0.997,+0.4  | t0 8-24: 1.0002 +- 0.0057, +0.39 +- 0.60 deg
+linear and quadratic controls	ab+ot  N4=5: 4:1.034,+3.6 6:1.007,+1.6 8:0.998,+0.5 12:0.997,-0.1 16:0.999,+0.0 20:0.998,+0.2 24:0.999,+0.2  | t0 8-24: 0.9980 +- 0.0009, +0.15 +- 0.21 deg
+linear and quadratic controls	== 0004 chi_f 0.8578: R00 0.12971@ -0.91  eps01 -0.0167+0.0168i  eps11 +0.0035+0.0519i  A0 1.1695@+17.6 A1 9.0594@-94.6 A2 42.3408@+125.8  B0 0.0130@-79.7 B1 0.2263@-149.1  D0 1.57e-03 D1 3.88e-02
+linear and quadratic controls	base   N4=3: 4:1.247,+9.3 6:1.193,+6.4 8:1.137,+4.2 12:1.044,+1.4 16:1.000,-0.0 20:0.989,-0.1 24:0.988,+0.3  | t0 8-24: 1.0262 +- 0.0499, +1.04 +- 1.43 deg
+linear and quadratic controls	base   N4=4: 4:1.153,+6.5 6:1.098,+4.3 8:1.050,+2.6 12:0.998,+0.2 16:0.988,-0.3 20:0.988,+0.2 24:0.992,+0.6  | t0 8-24: 0.9996 +- 0.0197, +0.54 +- 0.85 deg
+linear and quadratic controls	base   N4=5: 4:1.079,+4.5 6:1.032,+2.6 8:1.004,+1.0 12:0.988,-0.3 16:0.987,-0.1 20:0.989,+0.5 24:0.995,+0.7  | t0 8-24: 0.9913 +- 0.0051, +0.26 +- 0.43 deg
+linear and quadratic controls	ot     N4=3: 4:1.268,+9.8 6:1.210,+6.5 8:1.150,+4.1 12:1.051,+1.2 16:1.004,-0.1 20:0.991,-0.2 24:0.990,+0.3  | t0 8-24: 1.0314 +- 0.0536, +0.98 +- 1.39 deg
+linear and quadratic controls	ot     N4=4: 4:1.165,+6.5 6:1.107,+4.2 8:1.057,+2.5 12:1.003,+0.2 16:0.990,-0.3 20:0.989,+0.2 24:0.992,+0.6  | t0 8-24: 1.0028 +- 0.0216, +0.49 +- 0.81 deg
+linear and quadratic controls	ot     N4=5: 4:1.087,+4.4 6:1.039,+2.4 8:1.009,+0.9 12:0.991,-0.3 16:0.989,-0.1 20:0.990,+0.5 24:0.996,+0.7  | t0 8-24: 0.9936 +- 0.0061, +0.24 +- 0.43 deg
+linear and quadratic controls	ab     N4=3: 4:1.137,+14.0 6:1.144,+11.2 8:1.127,+8.0 12:1.043,+3.3 16:1.000,+0.7 20:0.997,+0.0 24:0.997,+0.1  | t0 8-24: 1.0274 +- 0.0449, +2.28 +- 2.67 deg
+linear and quadratic controls	ab     N4=4: 4:1.123,+10.6 6:1.095,+7.4 8:1.049,+4.8 12:0.995,+1.0 16:0.996,-0.1 20:0.998,+0.1 24:0.998,+0.3  | t0 8-24: 1.0035 +- 0.0168, +1.02 +- 1.57 deg
+linear and quadratic controls	ab     N4=5: 4:1.078,+7.4 6:1.031,+4.6 8:0.998,+2.1 12:0.993,-0.1 16:0.997,-0.1 20:0.997,+0.2 24:0.998,+0.4  | t0 8-24: 0.9961 +- 0.0025, +0.36 +- 0.65 deg
+linear and quadratic controls	ab+ot  N4=3: 4:1.143,+14.7 6:1.156,+11.6 8:1.140,+8.1 12:1.051,+3.3 16:1.005,+0.7 20:1.000,+0.1 24:0.998,+0.2  | t0 8-24: 1.0332 +- 0.0487, +2.31 +- 2.67 deg
+linear and quadratic controls	ab+ot  N4=4: 4:1.133,+10.8 6:1.105,+7.4 8:1.058,+4.7 12:1.001,+1.0 16:0.998,-0.0 20:0.999,+0.1 24:0.999,+0.3  | t0 8-24: 1.0071 +- 0.0190, +1.04 +- 1.53 deg
+linear and quadratic controls	ab+ot  N4=5: 4:1.086,+7.3 6:1.038,+4.5 8:1.004,+2.1 12:0.996,-0.0 16:0.999,-0.0 20:0.998,+0.3 24:0.999,+0.4  | t0 8-24: 0.9986 +- 0.0023, +0.39 +- 0.62 deg
+linear and quadratic controls	0001 base   0.9990+-0.0109,-0.18 | 0.9939+-0.0059,-0.25 | 0.9923+-0.0046,-0.18
+linear and quadratic controls	0001 ot     1.0012+-0.0127,-0.16 | 0.9953+-0.0071,-0.22 | 0.9932+-0.0054,-0.16
+linear and quadratic controls	0001 ab     0.9993+-0.0069,+0.17 | 0.9966+-0.0031,+0.00 | 0.9966+-0.0035,+0.04
+linear and quadratic controls	0001 ab+ot  1.0014+-0.0088,+0.23 | 0.9977+-0.0034,+0.06 | 0.9973+-0.0034,+0.08
+linear and quadratic controls	0005 base   0.9991+-0.0112,-0.19 | 0.9938+-0.0062,-0.26 | 0.9919+-0.0049,-0.19
+linear and quadratic controls	0005 ot     1.0013+-0.0130,-0.17 | 0.9952+-0.0074,-0.23 | 0.9929+-0.0056,-0.16
+linear and quadratic controls	0005 ab     0.9994+-0.0073,+0.18 | 0.9964+-0.0030,+0.01 | 0.9964+-0.0033,+0.04
+linear and quadratic controls	0005 ab+ot  1.0015+-0.0091,+0.24 | 0.9976+-0.0034,+0.07 | 0.9970+-0.0032,+0.08
+linear and quadratic controls	0006 base   0.9993+-0.0121,-0.22 | 0.9934+-0.0070,-0.29 | 0.9912+-0.0056,-0.21
+linear and quadratic controls	0006 ot     1.0015+-0.0139,-0.19 | 0.9947+-0.0081,-0.26 | 0.9921+-0.0064,-0.19
+linear and quadratic controls	0006 ab     0.9994+-0.0083,+0.19 | 0.9960+-0.0031,+0.02 | 0.9957+-0.0033,+0.03
+linear and quadratic controls	0006 ab+ot  1.0015+-0.0102,+0.25 | 0.9971+-0.0037,+0.07 | 0.9964+-0.0032,+0.08
+linear and quadratic controls	0007 base   0.9994+-0.0135,-0.25 | 0.9926+-0.0083,-0.34 | 0.9900+-0.0069,-0.26
+linear and quadratic controls	0007 ot     1.0016+-0.0153,-0.23 | 0.9939+-0.0094,-0.31 | 0.9909+-0.0076,-0.24
+linear and quadratic controls	0007 ab     0.9991+-0.0099,+0.20 | 0.9951+-0.0036,+0.01 | 0.9947+-0.0034,+0.02
+linear and quadratic controls	0007 ab+ot  1.0012+-0.0118,+0.26 | 0.9962+-0.0043,+0.06 | 0.9954+-0.0034,+0.07
+linear and quadratic controls	0305 base   1.0048+-0.0187,-0.13 | 0.9953+-0.0250,+0.17 | 0.9870+-0.0369,-0.21
+linear and quadratic controls	0305 ot     1.0070+-0.0193,-0.11 | 0.9967+-0.0253,+0.20 | 0.9879+-0.0371,-0.18
+linear and quadratic controls	0305 ab     1.0065+-0.0269,+0.55 | 0.9896+-0.0574,+0.76 | 0.9968+-0.0505,-0.25
+linear and quadratic controls	0305 ab+ot  1.0086+-0.0270,+0.61 | 0.9908+-0.0575,+0.81 | 0.9975+-0.0505,-0.21
+linear and quadratic controls	0002 base   1.0014+-0.0162,+0.00 | 0.9935+-0.0064,-0.15 | 0.9915+-0.0037,-0.10
+linear and quadratic controls	0002 ot     1.0043+-0.0185,-0.00 | 0.9953+-0.0078,-0.13 | 0.9927+-0.0047,-0.09
+linear and quadratic controls	0002 ab     1.0023+-0.0118,+0.45 | 0.9967+-0.0021,+0.11 | 0.9965+-0.0020,+0.07
+linear and quadratic controls	0002 ab+ot  1.0052+-0.0142,+0.49 | 0.9984+-0.0029,+0.16 | 0.9975+-0.0017,+0.11
+linear and quadratic controls	0003 base   1.0082+-0.0273,+0.36 | 0.9944+-0.0091,+0.07 | 0.9910+-0.0033,+0.02
+linear and quadratic controls	0003 ot     1.0121+-0.0301,+0.32 | 0.9967+-0.0109,+0.06 | 0.9926+-0.0044,+0.02
+linear and quadratic controls	0003 ab     1.0098+-0.0234,+0.99 | 0.9977+-0.0042,+0.35 | 0.9964+-0.0020,+0.11
+linear and quadratic controls	0003 ab+ot  1.0139+-0.0265,+1.01 | 1.0002+-0.0057,+0.39 | 0.9980+-0.0009,+0.15
+linear and quadratic controls	0004 base   1.0262+-0.0499,+1.04 | 0.9996+-0.0197,+0.54 | 0.9913+-0.0051,+0.26
+linear and quadratic controls	0004 ot     1.0314+-0.0536,+0.98 | 1.0028+-0.0216,+0.49 | 0.9936+-0.0061,+0.24
+linear and quadratic controls	0004 ab     1.0274+-0.0449,+2.28 | 1.0035+-0.0168,+1.02 | 0.9961+-0.0025,+0.36
+linear and quadratic controls	0004 ab+ot  1.0332+-0.0487,+2.31 | 1.0071+-0.0190,+1.04 | 0.9986+-0.0023,+0.39
+remnant-frame comparison	E0001_N4_SR      chi 0.6864: R44/R00 1.1168 +- 0.5552, +11.17 deg | Z66/th 0.908, +7.76; 68% 0.771-2.796 (101.3%), -23.5..+43.8 (33.6 deg); M6=2: 0.759; var0: 0.937,+7.6
+remnant-frame comparison	X2420_SR         chi 0.7464: R44/R00 1.0549 +- 0.2159, +3.68 deg | Z66/th 1.024, +7.35; 68% 0.874-1.682 (40.4%), -12.0..+10.5 (11.2 deg); M6=2: 1.010
+remnant-frame comparison	X2509_SR         chi 0.8578: R44/R00 1.0103 +- 0.0309, +0.15 deg | Z66/th 0.998, +6.00; 68% 0.918-1.135 (10.9%), -1.1..+12.1 (6.6 deg); M6=2: 0.957
+sixth harmonic and overtone model	== 0001 chi_f 0.6864: Z66/theory, t0 = [8, 10, 12, 14, 16, 18, 20]
+sixth harmonic and overtone model	M6=0 Q free  : median 1.003, -1.29; 68% 0.907-1.041 (6.7%), -7.9..+3.5 deg (5.7) | N6=4: 1.004, +3.7 1.038, +2.5 1.052, +1.3 1.015, -1.3 0.962, -5.8 0.914, -9.2 0.852, -7.5
+sixth harmonic and overtone model	M6=0 Q=theory: median 0.953, +0.69; 68% 0.915-1.023 (5.4%), -0.5..+4.7 deg (2.6) | N6=4: 1.024, +1.4 1.007, -0.1 0.977, -0.6 0.937, -0.2 0.910, +0.7 0.915, +2.8 0.953, +5.4
+sixth harmonic and overtone model	M6=1 Q free  : median 0.976, +1.72; 68% 0.905-0.999 (4.7%), -2.2..+2.7 deg (2.5) | N6=4: 0.995, +2.6 1.010, +1.7 0.983, +2.5 0.904, +2.0 0.885, -0.9 0.941, -2.0 0.977, -2.4
+sixth harmonic and overtone model	M6=1 Q=theory: median 0.989, +1.93; 68% 0.966-1.008 (2.1%), +1.1..+2.7 deg (0.8) | N6=4: 0.995, +2.1 0.989, +1.8 0.973, +2.5 0.958, +2.7 0.970, +1.9 1.004, +1.2 1.027, +1.0
+sixth harmonic and overtone model	M6=2 Q free  : median 0.928, +0.62; 68% 0.898-0.991 (4.6%), -5.7..+3.9 deg (4.8) | N6=4: 0.975, +1.9 1.000, +3.1 0.913, +7.6 0.841, +0.7 0.919, -5.9 0.977, -6.0 0.930, -5.0
+sixth harmonic and overtone model	M6=2 Q=theory: median 0.988, +1.38; 68% 0.972-1.033 (3.1%), -0.3..+3.5 deg (1.9) | N6=4: 0.980, +2.5 0.990, +3.3 0.972, +3.6 0.965, +1.3 0.996, -0.7 1.030, -0.4 1.047, +0.2
+sixth harmonic and overtone model	variant 0: shift of the median: M6=0 Qfree 0.12%; M6=0 Qth 0.03%; M6=1 Qfree 1.09%; M6=1 Qth 0.10%; M6=2 Qfree 1.80%; M6=2 Qth 0.15%
+sixth harmonic and overtone model	variant 1: shift of the median: M6=0 Qfree 0.32%; M6=0 Qth 0.14%; M6=1 Qfree 0.71%; M6=1 Qth 0.03%; M6=2 Qfree 0.09%; M6=2 Qth 0.22%

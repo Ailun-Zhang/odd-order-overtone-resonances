@@ -36,7 +36,7 @@ that measures a product coefficient in strain data.
 | [figures/](figures/) | Seven placed figures and the scripts that draw them | Figs. 1–4, S1–S3 |
 | [couplings/](couplings/) | Complex spin tables, stable pair basis and a reusable strain regression | Eqs. (5)–(7) · S5, S9, S11–S12 |
 
-The checkout is 41.4 MB. The full atlases and evolution histories can be regenerated locally.
+The checkout is 41.9 MB. The full atlases and evolution histories can be regenerated locally.
 [REPRODUCING.md](REPRODUCING.md) gives the commands and SHA-256 checks.
 
 ## Requirements
@@ -72,7 +72,7 @@ the complex couplings and their numerical errors. The injection returns
 
 ## Reproducing a result
 
-[REPRODUCING.md](REPRODUCING.md) lists, for every table and figure, the script that
+[PAPER_NUMBERS.md](PAPER_NUMBERS.md) indexes individual numbers. [REPRODUCING.md](REPRODUCING.md) lists, for every table and figure, the script that
 produces it, the stored records it reads and the expected output. For example,
 `python -B results.py schwarzschild` rebuilds the third-order Schwarzschild coupling
 from its seven contributions. `python -I make_manifest.py --check` verifies the files

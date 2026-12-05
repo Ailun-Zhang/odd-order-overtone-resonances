@@ -1,0 +1,6 @@
+quantity	fields	values
+zero_spin	Kerr native plus half jump, independent helicity result, complex difference, relative difference	0.1349048+0.0169720i ; 0.1349724+0.0172575i ; 2.9e-4 ; 0.21%
+neutral_strain	Benchmark spin: full neutral strain, imaginary leakage, self pair strain	-0.070779968 ; 4.6e-9 ; -0.035409951+0.026292809i
+cross_pairs	Two cross terms in the neutral strain	+3.99e-5 ; 0
+Kerr_family	Largest mixed mass/spin family residual at real and complex radii	1.5e-12
+gauge_family	Pure gauge family residual in the third variation of the Einstein tensor	2.3e-14

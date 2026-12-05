@@ -39,7 +39,7 @@ Use the command in the last column to display a numerical readout. For source-on
 | S10 | Smooth angular coefficient | [smooth_coefficients.csv](spectrum/ladder/data/smooth_coefficients.csv) | `python -B paper_tables.py S10` |
 | S11 | Near-extremal detuning | [zdm_mst.csv](spectrum/ladder/data/zdm_mst.csv) | `python -B paper_tables.py S11` |
 | S12 | Deep MST solution | [zdm_mst.csv](spectrum/ladder/data/zdm_mst.csv) | `python -B paper_tables.py S12` |
-| S13 | Template condition numbers | [multiple_overtone_basis.py](pair_and_models/pair/multiple_overtone_basis.py) | Indexed source |
+| S13 | Template condition numbers | [multiple_overtone_basis.py](pair_and_models/pair/multiple_overtone_basis.py) | `python -B paper_tables.py S13` |
 | S14 | Barrier detuning scan | [detuning_scan.csv](pair_and_models/barrier/data/detuning_scan.csv) | `python -B paper_tables.py S14` |
 | S15 | Scalar time-domain extraction | [observer_comparison.csv](pair_and_models/barrier/data/observer_comparison.csv) | `python -B paper_tables.py S15` |
 | S16 | Scalar Kerr pole fractions | [physical_response.csv](pair_and_models/scalar_kerr/data/physical_response.csv) | `python -B paper_tables.py S16` |
@@ -181,5 +181,5 @@ Decimal MB are used throughout. Parent rows include their subfolders.
 | `spectrum/` | 8.99 | Continued-fraction tracks, angular data and interval refinements support both S2 checks and atlas regeneration. |
 | `spectrum/continued_fractions/` | 8.24 | The two search conventions use the original mode tracks, refinement records and independent radial checks. |
 | `spectrum/continued_fractions/data/` | 8.07 | Frequency tracks, validation nodes and all retained interval minima let readers check and reproduce the search. |
-| `third_order_kerr/` | 10.60 | The channel records, resolution ladders, contour moments and spherical source samples support the published cubic and quadratic checks. |
+| `third_order_kerr/` | 10.75 | The channel records, resolution ladders, contour moments and spherical source samples support the published cubic and quadratic checks. |
 | `third_order_schwarzschild/` | 8.86 | Independent Bondi and time-domain calculations, fit inputs and lossless lower-order fields support the S8 cross-check. |
