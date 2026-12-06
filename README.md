@@ -21,6 +21,16 @@ Letter and its Supplemental Material, and three small interfaces for reuse: the 
 tables, a well-conditioned basis for a near-degenerate pair of tones, and the regression
 that measures a product coefficient in strain data.
 
+Three ways in:
+
+- **Comparison with Khera and Yang.** `python -B paper_tables.py S24` prints the helicity
+  channels at spin 0.692085: their sum, the sum without the two mirror-pair groups, and
+  Table I of Khera and Yang, which the second sum reproduces.
+- **Fig. 4 from public SXS waveforms.** `python -B results.py nr` prints the stored fits;
+  [REPRODUCING.md](REPRODUCING.md) shows how to download a simulation and refit it.
+- **Coupling tables.** `couplings/mixed.csv` (24 spins) and `couplings/same_sign.csv` list
+  the third-order couplings with their errors; conventions in [couplings/README.md](couplings/README.md).
+
 ## Where to look
 
 | Folder | Contents | Where in the paper |
