@@ -15,3 +15,8 @@ preferred-citation:
     - family-names: Zhang
       given-names: Alan
   year: 2026
+  url: "https://arxiv.org/abs/2612.07949"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.07949"
+      description: "arXiv identifier"

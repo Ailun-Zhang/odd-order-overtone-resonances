@@ -1,6 +1,6 @@
 # Odd-Order Nonlinear Overtone Resonances in Black Hole Ringdown
 
-Code and numerical results for the Letter by **Alan Zhang**.
+Code and numerical results for the Letter by **Alan Zhang**, [arXiv:2612.07949](https://arxiv.org/abs/2612.07949).
 
 The damping rates of the overtones of a Kerr black hole are nearly proportional to
 half-integers. A nonlinear product of modes of one family can therefore land on an
@@ -109,5 +109,22 @@ spin range. The modules and CSV columns are described in
 The original code and numerical results are released under the [MIT License](LICENSE).
 Waveforms, population catalogs and external comparison inputs keep the terms of their archives.
 
-Please cite Alan Zhang, *Odd-Order Nonlinear Overtone Resonances in Black Hole Ringdown* (2026); the arXiv identifier will be added here.
-The preferred citation is in [CITATION.cff](CITATION.cff).
+If you use the code or data, please cite the Letter and this repository; [CITATION.cff](CITATION.cff) has the same information in machine-readable form.
+
+```bibtex
+@article{Zhang2026OddOrder,
+  author        = {Zhang, Alan},
+  title         = {Odd-Order Nonlinear Overtone Resonances in Black Hole Ringdown},
+  year          = {2026},
+  eprint        = {2612.07949},
+  archivePrefix = {arXiv},
+  primaryClass  = {gr-qc}
+}
+
+@software{Zhang2026OddOrderCode,
+  author = {Zhang, Alan},
+  title  = {Odd-Order Nonlinear Overtone Resonances in Black Hole Ringdown --- code and data},
+  year   = {2026},
+  url    = {https://github.com/Ailun-Zhang/odd-order-overtone-resonances}
+}
+```
